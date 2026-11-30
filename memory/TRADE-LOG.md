@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-11-30 midday
+- 1:12 PM ET: market open. No positions and no open orders, so no stops to tighten, no losers to cut and no news to check. No BUY-AT-OPEN ideas today (TSLA was WATCH only). Nothing needed doing; no orders placed.
+
 ## 2026-11-30 market-open
 - 9:35 AM ET: market open. No positions and no open orders, so no stops to fix and no losers to cut.
 - No BUY-AT-OPEN ideas in today's research (tech still below its 20-day average; TSLA merger is only a rumor, on WATCH). No orders placed.
