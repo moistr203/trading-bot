@@ -1,6 +1,24 @@
 # Research Log
 (newest at top)
 
+## 2026-11-30 pre-market
+**Market mood:** Mildly positive. Headlines this morning say US futures are up on renewed AI optimism, after a strong rally Friday (SPY +1.7% on the half day). I could not open the futures stories (the site is blocked from here), so no exact numbers. Big data this week is likely the November jobs report on Friday; I could not confirm today's calendar by web search. Sectors vs their 20-day averages (11/27 closes): **above:** Consumer Discretionary XLY 119.88/118.34, Communication XLC 107.50/104.85, Staples XLP 92.70/91.12, Materials XLB 52.17/51.72. **Below:** Tech XLK 160.22/166.46, Industrials XLI, Healthcare XLV, Financials XLF, Energy XLE, and SPY itself (728.86/738.40).
+
+**Risks to current positions:** None. No positions, no open orders, no stops to fix.
+
+**Scanner:** 5,924 symbols, 862 charts scanned (closes through 11/27). 234 matched a setup; 205 were swing setups (111 breakout_20d, 5 bull_flag, 89 reclaim_ma20). Top 15 kept by dollar volume: TSLA AAPL META AVGO PLTR COHR WMT HD ABNB INSM MRNA DIS LIN PDD GE.
+
+**Ideas:**
+- **TSLA**, reclaimed the 20-day average ($400.30 vs 20-day $382.00, +5.3% Friday). Lead: reports (citing the WSJ) that SpaceX and Tesla are near an all-stock merger, with analysts guessing a 20-35% premium. Sources: https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html , https://247wallst.com/investing/2026/11/13/tesla-and-spacex-could-announce-a-merger-as-soon-as-december/ . Sector XLY above its 20-day ✅. But nothing is signed, no price or terms are disclosed, and Musk himself has said a deal is not certain. An unconfirmed rumor is not a specific catalyst (rule 1 ❌), and a no-deal headline could drop it sharply. **Verdict: WATCH** (only if a signed deal with terms is announced and the stock is not up more than 8% that day).
+- **AVGO**, bull flag. Morgan Stanley named it a new Top Pick (headline: https://finance.yahoo.com/technology/ai/articles/morgan-stanley-just-picked-ai-115826629.html). But tech XLK is below its 20-day ❌ and AVGO itself ($312.06) is below its 20-day ($325.35) ❌. **PASS.**
+- **COHR** (+14% Friday), **PLTR**, **AAPL**: tech sector below its 20-day ❌, and COHR would be chasing. **PASS.**
+- **META** (XLC up ✅, above its 20-day): only minor news (EU complaint-process deal avoids a fine; JPMorgan worried about 2027 capex). No specific catalyst. **PASS.**
+- **DLTR** (on WATCH since 11/25): fell to $148.53 on Friday, below the $150 level I wanted it to hold, and the earnings news is now 6 days old. **Removed from watch.**
+- Others (WMT, HD, ABNB, INSM, MRNA, DIS, LIN, PDD, GE): only opinion pieces, holiday-sales stories or a pending buyout (INSM). No fresh specific catalyst. **PASS.**
+
+**Today:** No BUY-AT-OPEN ideas. Weekcount 0 of 3 (new week). Doing nothing is fine.
+**Tool notes:** Scanner and news tools worked. WebFetch could not reach investorshub.advfn.com (blocked by the network allow-list), so market mood comes from headlines only. Skipped facts.py since no idea passed the sector/catalyst checks.
+
 ## 2026-11-27 pre-market
 **Market mood:** Half day today (closes 1 PM ET), Black Friday, usually thin volume. No major US economic data today. I could not find live futures numbers for today in web search (results were from past years), so mood is unknown; treat it as cautious. Tech is weak: XLK closed at 155.82 on 11/25, well below its 20-day average of 167.89 (Nasdaq in a correction per headlines). Staples are strong: XLP 92.28 vs 20-day 90.89.
 

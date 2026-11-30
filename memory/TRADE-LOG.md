@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-11-30 pre-market
+- 7:10 AM ET: no positions, no open orders, so no stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-11-27 midday
 - 1:12 PM ET: market already closed (half day ended 1 PM ET). No positions, no open orders. Nothing needed doing. Next open Mon Nov 30, 9:30 AM ET.
 
