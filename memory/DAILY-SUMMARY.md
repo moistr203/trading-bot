@@ -1,6 +1,14 @@
 # Daily Summary
 (newest at top)
 
+## 2026-11-30 daily-summary
+- **Equity:** $100,000.00. Change today: $0.00 (0.00%). Since Day 0 ($100,000.00): $0.00 (0.00%).
+- **Cash:** $100,000.00 (100% cash, 0% invested).
+- **Positions:** none, so no stops to check. No open or filled orders.
+- **What the bot did today:** No trades today. Tech (XLK) and the S&P 500 (SPY) were still below their 20-day averages, and the only interesting idea (TSLA, SpaceX merger talk) is just a rumor with no signed deal, so it stayed on watch. No stock had a real, sourced catalyst that passed the full checklist.
+- **Buys this week:** 0 of 3 used.
+- **Watch tomorrow (Tue Dec 1):** Check if tech and SPY get back above their 20-day averages. TSLA stays on watch; only buy if a signed merger with terms is announced and it is not up more than 8% that day. Jobs report likely Friday.
+
 ## 2026-11-27 daily-summary
 - **Equity:** $100,000.00. Change today: $0.00 (0.00%). Since Day 0 ($100,000.00): $0.00 (0.00%).
 - **Cash:** $100,000.00 (100% cash, 0% invested).
