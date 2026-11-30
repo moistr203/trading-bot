@@ -1,10 +1,10 @@
-# Trading Bot (Alpaca PAPER + Claude Code routines)
+# Trading Bot (Alpaca paper or live + Claude Code routines)
 
 An AI agent that practice-trades US stocks with fake money. Claude wakes up 5 times a
 weekday, researches, trades by strict rules, and writes everything it did into `memory/`.
 
-**Paper only.** `scripts/alpaca.py` refuses any non-paper endpoint, and enforces the risk
-limits in code (max 6 positions, max 20% per position, max 3 buys/week, no margin, no shorting,
+**Paper or live.** `scripts/alpaca.py` only talks to the official Alpaca paper or live endpoint (`ALPACA_ENDPOINT`), and enforces the risk
+limits in code (max 6 positions, max 20% per position, max 5 buys/week, no margin, no shorting,
 stocks only, stops 5-10%). The agent cannot edit the scripts or rules (`.claude/settings.json`).
 
 ## Setup (one time)
@@ -18,7 +18,7 @@ stocks only, stops 5-10%). The agent cannot edit the scripts or rules (`.claude/
      ```
      ALPACA_API_KEY=<your paper key>
      ALPACA_SECRET_KEY=<your paper secret>
-     ALPACA_ENDPOINT=https://paper-api.alpaca.markets/v2
+     ALPACA_ENDPOINT=https://paper-api.alpaca.markets/v2   (live: https://api.alpaca.markets/v2)
      SEC_USER_AGENT=Your Name you@example.com
      ```
      (SEC requires a real name + email to read filings. Without it the bot skips SEC data.)

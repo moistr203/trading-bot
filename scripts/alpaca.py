@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Paper-only Alpaca wrapper with hard guardrails.
+"""Alpaca wrapper with hard guardrails (paper or live).
 
-This is the ONLY way the agent talks to Alpaca. It refuses to run against
-anything but the paper endpoint, and it enforces the risk rules in code so a
+This is the ONLY way the agent talks to Alpaca. It runs only against the
+official paper or live Alpaca endpoint (set by ALPACA_ENDPOINT), and it enforces the risk rules in code so a
 bad decision by the model cannot get past them.
 
 Usage: bash scripts/alpaca.sh <command> [args]
@@ -33,7 +33,7 @@ from zoneinfo import ZoneInfo
 # ---- Hard limits (mirror CLAUDE.md; code wins if they ever disagree) ----
 MAX_POSITIONS = 6
 MAX_POSITION_PCT = 0.20
-MAX_BUYS_PER_WEEK = 3
+MAX_BUYS_PER_WEEK = 5
 TRAIL_MIN, TRAIL_MAX = 5.0, 10.0
 PDT_EQUITY = 25000
 TZ = ZoneInfo("America/Chicago")
@@ -58,9 +58,10 @@ SECRET = need_env("ALPACA_SECRET_KEY")
 _base = os.environ.get("ALPACA_ENDPOINT", "https://paper-api.alpaca.markets/v2").strip().rstrip("/")
 if _base.endswith("/v2"):
     _base = _base[:-3]
-if _base != "https://paper-api.alpaca.markets":
-    die(f"REFUSED: ALPACA_ENDPOINT={_base} is not the paper endpoint. "
-        "This bot is paper-only.", 2)
+ALLOWED = {"https://paper-api.alpaca.markets": "paper", "https://api.alpaca.markets": "live"}
+if _base not in ALLOWED:
+    die(f"REFUSED: ALPACA_ENDPOINT={_base} is not an official Alpaca endpoint.", 2)
+MODE = ALLOWED[_base]
 TRADE = _base + "/v2"
 DATA = os.environ.get("ALPACA_DATA_ENDPOINT", "https://data.alpaca.markets").strip().rstrip("/")
 if DATA.endswith("/v2"):
@@ -87,7 +88,7 @@ def call(method, url, body=None, ok404=False):
     except urllib.error.URLError as e:
         die(f"NETWORK_ERROR {method} {url.split('?')[0]}: {e.reason}. "
             "Check the environment's network allowlist includes "
-            "paper-api.alpaca.markets and data.alpaca.markets.")
+            "paper-api.alpaca.markets (or api.alpaca.markets for live) and data.alpaca.markets.")
 
 
 def t(path, method="GET", body=None, ok404=False):
