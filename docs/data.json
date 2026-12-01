@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T08:37-06:00",
+ "generated_at": "2026-12-01T12:12-06:00",
  "account": {
-  "equity": "100003.73",
+  "equity": "100154.9",
   "last_equity": "100000",
   "cash": "90224.34",
-  "long_market_value": "9779.39",
-  "buying_power": "190228.07",
+  "long_market_value": "9930.56",
+  "buying_power": "190379.24",
   "daytrade_count": null
  },
  "positions": [
@@ -13,14 +13,14 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "296.345",
-   "market_value": "9779.385",
-   "pl": "3.725007",
-   "pl_pct": 0.04,
+   "price": "300.926",
+   "market_value": "9930.558",
+   "pl": "154.898007",
+   "pl_pct": 1.58,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "266.7015"
+    "stop_price": "271.512"
    }
   }
  ],
@@ -31,9 +31,9 @@
    "type": "trailing_stop",
    "qty": "33",
    "trail_percent": "10",
-   "stop_price": "266.7015",
+   "stop_price": "271.512",
    "status": "new",
-   "submitted_at": "2026-12-01T14:37:31.918817986Z"
+   "submitted_at": "2026-12-01T14:37:31.918818Z"
   }
  ],
  "recent_orders": [
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-01",
-   "close": 735.015
+   "close": 738.58
   }
  ],
  "buys_this_week": 1,

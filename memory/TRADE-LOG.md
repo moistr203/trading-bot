@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-01 midday
+- 1:12 PM ET: market open. GOOGL 33 @ $300.98, +1.6% from the $296.23 entry (well above the -7% cut, below the +15% tighten level). 10% trailing stop is in place (stop now about $271.51). News in the last 6 hours: only opinion pieces and partner stories (AMD-Waymo, Broadcom chip win), nothing bad. No BUY-AT-OPEN idea was left unbought. Nothing needed doing; no orders placed.
+
 ## 2026-12-01 market-open
 - 9:36 AM ET: market open. No positions and no open orders before this run, so no stops to fix and no losers to cut.
 - 9:36 AM ET: **BUY GOOGL 33 shares** (market). Re-check: quote $295.69, only +0.3% vs Monday's close $294.89 (not chasing, below the $305 limit, above the $271 planned stop). Weekcount 0 of 5. Size: 10% of $100,000 equity / $295.69 = 33 shares. **Filled 33 @ $296.23** (cost about $9,776).
