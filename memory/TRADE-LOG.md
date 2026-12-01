@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-01 pre-market
+- 7:05 AM ET: no positions, no open orders, so no stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-11-30 midday
 - 1:12 PM ET: market open. No positions and no open orders, so no stops to tighten, no losers to cut and no news to check. No BUY-AT-OPEN ideas today (TSLA was WATCH only). Nothing needed doing; no orders placed.
 

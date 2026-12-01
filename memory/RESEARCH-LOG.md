@@ -1,6 +1,27 @@
 # Research Log
 (newest at top)
 
+## 2026-12-01 pre-market
+**Market mood:** Mildly positive. Headlines say US futures are a little higher after Monday's AI rebound (GOOGL +7%, cyber stocks +4-10%). I could not get exact futures numbers or confirm today's data calendar by web search; ISM manufacturing is usually out on the first business day of the month (10 AM ET). Tesla's annual meeting is Thu Dec 3. Jobs report likely Friday. 20-day averages (11/30 closes): **SPY 732.13 below** 737.22; **Tech XLK 161.74 below** 165.57; **Communication XLC 109.26 above** 105.32.
+
+**Risks to current positions:** None. No positions, no open orders, no stops to fix.
+
+**Scanner:** 5,924 symbols, 1,635 charts scanned (closes through 11/30). 311 matched a setup; 273 were swing setups (112 breakout_20d, 14 bull_flag, 147 reclaim_ma20). Top 15 kept by dollar volume: GOOGL TSLA SPCX AMZN INTC PANW BE WDC CRWD CSCO CAT STX COHR SNOW DIS.
+
+**Ideas:**
+- **GOOGL**, reclaimed the 20-day average (close $294.89 vs 20-day $283.36; 20-day high $298.70). Catalyst (analyst action, 11/30): Jefferies reiterated Buy, $400 target, citing fast-growing use of Gemini 4 Neon; Morgan Stanley added GOOGL to its "Fresh Money Buy List". Sources: https://www.gurufocus.com/news/9230403/alphabet-googl-jumps-56-as-jefferies-says-gemini-neon-puts-google-at-ai-front , https://www.tradingview.com/news/tradingview:1178bc5aa094b:0-googl-alphabet-stock-soars-7-4-as-wall-street-bets-the-ai-selloff-is-over/ , https://benzinga.com/markets/equities/26/11/63718705/stock-market-today-anthropic-alphabet-ai-rebound-cybersecurity . Earnings (SEC): Q3 revenue +24.7% YoY, but EPS $2.12 was -26% YoY (Q2 had a large one-off gain). Next earnings around early Feb, so no earnings conflict. Sector XLC above its 20-day; SPY below.
+  Checklist: (1) analyst catalyst ✅ (a reiteration plus a buy-list add; not a rating upgrade, so a medium-strength catalyst). (2) noted above. (3) must not be up >8% at the open (check at market-open). (4) Plan: entry about $294, stop $271 (-8%, below the 20-day average), target $340 (+16%, 2:1) ✅. (5) weekcount 0 of 5 ✅.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 34 shares),** only if it opens below about $305 (not chasing another big gap) and is not up >8% on the day. Skip if it gaps above that.
+- **BE (Bloom Energy)**, +18% Monday to $192.42 and about +8% more after hours. The "SpaceX order" is really a SpaceX air-permit filing listing 4.3 GW of Bloom fuel cells at Starbase; no signed order or value has been disclosed. Sources: https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/ , https://www.tipranks.com/news/bloom-energy-stock-be-jumped-18-on-4-3-gw-spacex-ai-data-center-plan . Chasing a ~27% two-day move on a permit filing. **PASS.**
+- **TSLA**, 20-day breakout ($413.73). Merger talk with SpaceX continues (reports of a five-director committee team), but still no terms, and the annual shareholder meeting is Thu Dec 3. Nothing new and specific enough today. **WATCH** (same rule: act on a signed deal with terms, not up >8% that day).
+- **CRWD**: reports earnings after the close TODAY (Dec 1) per https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial . No-earnings rule. **PASS.**
+- **PANW** (+10%): rally came from an unproven online "RSA encryption cracked" rumor and the sector move; no company news. https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven/ **PASS.**
+- **WDC, STX** (+10% each), **COHR** (+8%): big one-day jumps with no specific company catalyst found. **PASS.**
+- Others (AMZN, INTC, CSCO, CAT, SNOW, DIS, SPCX): only opinion pieces, minor product news or second-hand Nvidia/policy stories. **PASS.**
+
+**Today:** One BUY-AT-OPEN (GOOGL, 10% size, conditions above). Weekcount 0 of 5.
+**Tool notes:** Scanner, news and SEC facts tools worked. WebFetch cannot reach finance.yahoo.com or trefis.com (not on the network allow-list), so stories were confirmed through web search results instead.
+
 ## 2026-11-30 pre-market
 **Market mood:** Mildly positive. Headlines this morning say US futures are up on renewed AI optimism, after a strong rally Friday (SPY +1.7% on the half day). I could not open the futures stories (the site is blocked from here), so no exact numbers. Big data this week is likely the November jobs report on Friday; I could not confirm today's calendar by web search. Sectors vs their 20-day averages (11/27 closes): **above:** Consumer Discretionary XLY 119.88/118.34, Communication XLC 107.50/104.85, Staples XLP 92.70/91.12, Materials XLB 52.17/51.72. **Below:** Tech XLK 160.22/166.46, Industrials XLI, Healthcare XLV, Financials XLF, Energy XLE, and SPY itself (728.86/738.40).
 
