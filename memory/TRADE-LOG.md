@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-01 market-open
+- 9:36 AM ET: market open. No positions and no open orders before this run, so no stops to fix and no losers to cut.
+- 9:36 AM ET: **BUY GOOGL 33 shares** (market). Re-check: quote $295.69, only +0.3% vs Monday's close $294.89 (not chasing, below the $305 limit, above the $271 planned stop). Weekcount 0 of 5. Size: 10% of $100,000 equity / $295.69 = 33 shares. **Filled 33 @ $296.23** (cost about $9,776).
+  Reason: Jefferies reiterated Buy ($400 target) on Gemini 4 Neon use; Morgan Stanley added GOOGL to its Fresh Money Buy List (see 2026-12-01 research).
+  Plan: cut at -7% ($275.50) if the stop hasn't hit; target about $345-355 (2:1 vs the 10% trail).
+- 9:37 AM ET: **TRAILING STOP GOOGL 33 shares, 10% GTC** placed (starts near $266.6 and rises with the price). Order accepted.
+
 ## 2026-12-01 pre-market
 - 7:05 AM ET: no positions, no open orders, so no stops to fix. No orders placed (pre-market never trades).
 

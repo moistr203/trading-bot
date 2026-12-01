@@ -1,16 +1,54 @@
 {
- "generated_at": "2026-12-01T06:08-06:00",
+ "generated_at": "2026-12-01T08:37-06:00",
  "account": {
-  "equity": "100000",
+  "equity": "100003.73",
   "last_equity": "100000",
-  "cash": "100000",
-  "long_market_value": "0",
-  "buying_power": "200000",
+  "cash": "90224.34",
+  "long_market_value": "9779.39",
+  "buying_power": "190228.07",
   "daytrade_count": null
  },
- "positions": [],
- "open_orders": [],
- "recent_orders": [],
+ "positions": [
+  {
+   "symbol": "GOOGL",
+   "qty": "33",
+   "avg_entry": "296.232121",
+   "price": "296.345",
+   "market_value": "9779.385",
+   "pl": "3.725007",
+   "pl_pct": 0.04,
+   "stop": {
+    "type": "trailing_stop",
+    "trail_percent": "10",
+    "stop_price": "266.7015"
+   }
+  }
+ ],
+ "open_orders": [
+  {
+   "symbol": "GOOGL",
+   "side": "sell",
+   "type": "trailing_stop",
+   "qty": "33",
+   "trail_percent": "10",
+   "stop_price": "266.7015",
+   "status": "new",
+   "submitted_at": "2026-12-01T14:37:31.918817986Z"
+  }
+ ],
+ "recent_orders": [
+  {
+   "symbol": "GOOGL",
+   "side": "buy",
+   "type": "market",
+   "qty": "33",
+   "filled_qty": "33",
+   "filled_avg_price": "296.232121",
+   "status": "filled",
+   "filled_at": "2026-12-01T14:37:17.190178Z",
+   "submitted_at": "2026-12-01T14:36:22.979914Z"
+  }
+ ],
  "equity_history": [
   {
    "date": "2026-11-24",
@@ -49,9 +87,13 @@
   {
    "date": "2026-11-30",
    "close": 732.13
+  },
+  {
+   "date": "2026-12-01",
+   "close": 735.015
   }
  ],
- "buys_this_week": 0,
+ "buys_this_week": 1,
  "limits": {
   "max_positions": 6,
   "max_position_pct": 20.0,
