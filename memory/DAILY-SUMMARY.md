@@ -1,6 +1,16 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-01 daily-summary
+- **Equity:** $100,120.41. Change today: +$120.41 (+0.12%). Since Day 0 ($100,000.00): +$120.41 (+0.12%).
+- **Cash:** $90,224.34 (about 90% cash, 10% invested).
+- **Positions:**
+  - **GOOGL** 33 shares, entry $296.23, now $299.88, P/L +1.23%. 10% trailing stop (GTC) in place, stop level now $271.51.
+- **What the bot did today:** Bought 33 shares of GOOGL at the open ($296.23, about 10% of equity). Reason: Jefferies reiterated its Buy rating ($400 target) on strong Gemini 4 Neon use, and Morgan Stanley put GOOGL on its "Fresh Money Buy List". It opened calmly (+0.3%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used (GOOGL).
+- **Watch tomorrow (Wed Dec 2):** GOOGL: cut if it falls to $275.50 (-7%); tighten the trail to 7% if it reaches about $340.67 (+15%). CrowdStrike reports earnings tonight, which may move cyber/tech stocks. TSLA stays on watch (annual meeting Thu Dec 3; only buy on a signed SpaceX deal with terms). Jobs report likely Friday.
+
 ## 2026-11-30 daily-summary
 - **Equity:** $100,000.00. Change today: $0.00 (0.00%). Since Day 0 ($100,000.00): $0.00 (0.00%).
 - **Cash:** $100,000.00 (100% cash, 0% invested).

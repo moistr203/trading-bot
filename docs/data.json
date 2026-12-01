@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T12:12-06:00",
+ "generated_at": "2026-12-01T15:10-06:00",
  "account": {
-  "equity": "100154.9",
+  "equity": "100120.41",
   "last_equity": "100000",
   "cash": "90224.34",
-  "long_market_value": "9930.56",
-  "buying_power": "190379.24",
+  "long_market_value": "9896.07",
+  "buying_power": "190344.75",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "300.926",
-   "market_value": "9930.558",
-   "pl": "154.898007",
-   "pl_pct": 1.58,
+   "price": "299.881",
+   "market_value": "9896.073",
+   "pl": "120.413007",
+   "pl_pct": 1.23,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-01",
-   "close": 738.58
+   "close": 739.16
   }
  ],
  "buys_this_week": 1,
@@ -100,7 +100,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-11-30 daily-summary\n- **Equity:** $100,000.00. Change today: $0.00 (0.00%). Since Day 0 ($100,000.00): $0.00 (0.00%).\n- **Cash:** $100,000.00 (100% cash, 0% invested).\n- **Positions:** none, so no stops to check. No open or filled orders.\n- **What the bot did today:** No trades today. Tech (XLK) and the S&P 500 (SPY) were still below their 20-day averages, and the only interesting idea (TSLA, SpaceX merger talk) is just a rumor with no signed deal, so it stayed on watch. No stock had a real, sourced catalyst that passed the full checklist.\n- **Buys this week:** 0 of 3 used.\n- **Watch tomorrow (Tue Dec 1):** Check if tech and SPY get back above their 20-day averages. TSLA stays on watch; only buy if a signed merger with terms is announced and it is not up more than 8% that day. Jobs report likely Friday.",
+  "daily_summary": "## 2026-12-01 daily-summary\n- **Equity:** $100,120.41. Change today: +$120.41 (+0.12%). Since Day 0 ($100,000.00): +$120.41 (+0.12%).\n- **Cash:** $90,224.34 (about 90% cash, 10% invested).\n- **Positions:**\n  - **GOOGL** 33 shares, entry $296.23, now $299.88, P/L +1.23%. 10% trailing stop (GTC) in place, stop level now $271.51.\n- **What the bot did today:** Bought 33 shares of GOOGL at the open ($296.23, about 10% of equity). Reason: Jefferies reiterated its Buy rating ($400 target) on strong Gemini 4 Neon use, and Morgan Stanley put GOOGL on its \"Fresh Money Buy List\". It opened calmly (+0.3%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 1 of 5 used (GOOGL).\n- **Watch tomorrow (Wed Dec 2):** GOOGL: cut if it falls to $275.50 (-7%); tighten the trail to 7% if it reaches about $340.67 (+15%). CrowdStrike reports earnings tonight, which may move cyber/tech stocks. TSLA stays on watch (annual meeting Thu Dec 3; only buy on a signed SpaceX deal with terms). Jobs report likely Friday.",
   "research": "## 2026-12-01 pre-market\n**Market mood:** Mildly positive. Headlines say US futures are a little higher after Monday's AI rebound (GOOGL +7%, cyber stocks +4-10%). I could not get exact futures numbers or confirm today's data calendar by web search; ISM manufacturing is usually out on the first business day of the month (10 AM ET). Tesla's annual meeting is Thu Dec 3. Jobs report likely Friday. 20-day averages (11/30 closes): **SPY 732.13 below** 737.22; **Tech XLK 161.74 below** 165.57; **Communication XLC 109.26 above** 105.32.\n\n**Risks to current positions:** None. No positions, no open orders, no stops to fix.\n\n**Scanner:** 5,924 symbols, 1,635 charts scanned (closes through 11/30). 311 matched a setup; 273 were swing setups (112 breakout_20d, 14 bull_flag, 147 reclaim_ma20). Top 15 kept by dollar volume: GOOGL TSLA SPCX AMZN INTC PANW BE WDC CRWD CSCO CAT STX COHR SNOW DIS.\n\n**Ideas:**\n- **GOOGL**, reclaimed the 20-day average (close $294.89 vs 20-day $283.36; 20-day high $298.70). Catalyst (analyst action, 11/30): Jefferies reiterated Buy, $400 target, citing fast-growing use of Gemini 4 Neon; Morgan Stanley added GOOGL to its \"Fresh Money Buy List\". Sources: https://www.gurufocus.com/news/9230403/alphabet-googl-jumps-56-as-jefferies-says-gemini-neon-puts-google-at-ai-front , https://www.tradingview.com/news/tradingview:1178bc5aa094b:0-googl-alphabet-stock-soars-7-4-as-wall-street-bets-the-ai-selloff-is-over/ , https://benzinga.com/markets/equities/26/11/63718705/stock-market-today-anthropic-alphabet-ai-rebound-cybersecurity . Earnings (SEC): Q3 revenue +24.7% YoY, but EPS $2.12 was -26% YoY (Q2 had a large one-off gain). Next earnings around early Feb, so no earnings conflict. Sector XLC above its 20-day; SPY below.\n  Checklist: (1) analyst catalyst \u2705 (a reiteration plus a buy-list add; not a rating upgrade, so a medium-strength catalyst). (2) noted above. (3) must not be up >8% at the open (check at market-open). (4) Plan: entry about $294, stop $271 (-8%, below the 20-day average), target $340 (+16%, 2:1) \u2705. (5) weekcount 0 of 5 \u2705.\n  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 34 shares),** only if it opens below about $305 (not chasing another big gap) and is not up >8% on the day. Skip if it gaps above that.\n- **BE (Bloom Energy)**, +18% Monday to $192.42 and about +8% more after hours. The \"SpaceX order\" is really a SpaceX air-permit filing listing 4.3 GW of Bloom fuel cells at Starbase; no signed order or value has been disclosed. Sources: https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/ , https://www.tipranks.com/news/bloom-energy-stock-be-jumped-18-on-4-3-gw-spacex-ai-data-center-plan . Chasing a ~27% two-day move on a permit filing. **PASS.**\n- **TSLA**, 20-day breakout ($413.73). Merger talk with SpaceX continues (reports of a five-director committee team), but still no terms, and the annual shareholder meeting is Thu Dec 3. Nothing new and specific enough today. **WATCH** (same rule: act on a signed deal with terms, not up >8% that day).\n- **CRWD**: reports earnings after the close TODAY (Dec 1) per https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial . No-earnings rule. **PASS.**\n- **PANW** (+10%): rally came from an unproven online \"RSA encryption cracked\" rumor and the sector move; no company news. https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven/ **PASS.**\n- **WDC, STX** (+10% each), **COHR** (+8%): big one-day jumps with no specific company catalyst found. **PASS.**\n- Others (AMZN, INTC, CSCO, CAT, SNOW, DIS, SPCX): only opinion pieces, minor product news or second-hand Nvidia/policy stories. **PASS.**\n\n**Today:** One BUY-AT-OPEN (GOOGL, 10% size, conditions above). Weekcount 0 of 5.\n**Tool notes:** Scanner, news and SEC facts tools worked. WebFetch cannot reach finance.yahoo.com or trefis.com (not on the network allow-list), so stories were confirmed ",
   "weekly_review": "## 2026-11-27 weekly-review\n**First (short) week.** The bot started Tue Nov 24. Thanksgiving closed the market Thu, and Fri was a half day.\n\n- **Equity:** start of week $100,000.00, now $100,000.00. Change: $0.00 (0.00%).\n- **SPY same week:** $690.68 (Fri Nov 20 close) to $728.86 (Fri Nov 27 close) = **+5.53%**. Since the bot's Day 0 (Mon Nov 23 close $722.56): +0.87%. We stayed 100% cash, so we missed the rebound, but we took no risk.\n- **Closed trades:** none. No buys, no sells, no stops placed.\n- **Win rate / average win / average loss:** n/a (0 trades).\n- **Rules broken / REFUSED messages:** none. Buys used: 0 of 3.\n- **Sector losing streaks:** none. No sectors paused.\n- **Why no trades:** DLTR (Nov 25) had a real earnings catalyst but had already jumped 11%, so buying would have been chasing. HPQ and IBM (Nov 27) are tech stocks, and the tech sector (XLK) was below its 20-day average, so they failed the checklist. Other scanner hits had no fresh catalyst.\n\n**Lessons:**\n1. Sitting in cash during a holiday week is fine. The checklist did its job by blocking chases and weak-sector buys, even though SPY rose.\n2. A catalyst ages fast. DLTR's earnings news was \"today's catalyst\" only on day one; by Friday it no longer counted. If a good idea is only blocked by chasing, re-check it the next day or two for a calmer entry.\n3. When a whole sector (tech) is below its 20-day average, look for ideas in the sectors that are trending up (staples, healthcare) instead of forcing tech names."
  }
