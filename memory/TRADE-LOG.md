@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-02 market-open
+- 9:35 AM ET: market open. GOOGL 33 @ $296.35, +0.04% from the $296.23 entry (no -7% cut needed). Its 10% trailing stop is in place (stop $271.51). No stops to fix.
+- 9:36 AM ET: **BUY META 15 shares** (market). Re-check: quote $650.84, only +0.4% vs Tuesday's close $648.19 (not chasing, below the $665 limit, above the $596 planned stop). Weekcount 1 of 5. Size: 10% of $100,000 equity / $650.84 = 15 shares. **Filled 15 @ $649.43** (cost about $9,741).
+  Reason: Scotiabank upgraded META to Outperform, target $750 (see 2026-12-02 research).
+  Plan: cut at -7% ($603.97) if the stop hasn't hit; target about $752 (+16%).
+- 9:36 AM ET: **TRAILING STOP META 15 shares, 10% GTC** placed (starts near $585 and rises with the price). Order accepted.
+
 ## 2026-12-02 pre-market
 - 7:05 AM ET: GOOGL 33 sh has its 10% GTC trailing stop (stop $271.51). No stops to fix. No orders placed (pre-market never trades).
 
