@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-02 midday
+- 1:13 PM ET: market open. GOOGL 33 @ $293.31, -1.0% from the $296.23 entry; META 15 @ $644.52, -0.8% from the $649.43 entry. Neither is near the -7% cut or the +15% tighten level. Both 10% GTC trailing stops are in place (GOOGL stop $271.51, META stop $586.70). News in the last 6 hours: opinion pieces only (AI spending, Buffett). A "Scotiabank U-turn on Meta" headline is the upgrade we bought on (Sector Perform to Outperform), not a reversal. No bad news. Today's only BUY-AT-OPEN (META) was already bought. Nothing needed doing; no orders placed.
+
 ## 2026-12-02 market-open
 - 9:35 AM ET: market open. GOOGL 33 @ $296.35, +0.04% from the $296.23 entry (no -7% cut needed). Its 10% trailing stop is in place (stop $271.51). No stops to fix.
 - 9:36 AM ET: **BUY META 15 shares** (market). Re-check: quote $650.84, only +0.4% vs Tuesday's close $648.19 (not chasing, below the $665 limit, above the $596 planned stop). Weekcount 1 of 5. Size: 10% of $100,000 equity / $650.84 = 15 shares. **Filled 15 @ $649.43** (cost about $9,741).
