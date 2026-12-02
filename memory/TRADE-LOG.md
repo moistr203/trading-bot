@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-02 pre-market
+- 7:05 AM ET: GOOGL 33 sh has its 10% GTC trailing stop (stop $271.51). No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-01 midday
 - 1:12 PM ET: market open. GOOGL 33 @ $300.98, +1.6% from the $296.23 entry (well above the -7% cut, below the +15% tighten level). 10% trailing stop is in place (stop now about $271.51). News in the last 6 hours: only opinion pieces and partner stories (AMD-Waymo, Broadcom chip win), nothing bad. No BUY-AT-OPEN idea was left unbought. Nothing needed doing; no orders placed.
 

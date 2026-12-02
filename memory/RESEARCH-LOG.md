@@ -1,6 +1,26 @@
 # Research Log
 (newest at top)
 
+## 2026-12-02 pre-market
+**Market mood:** Mixed to cautious. Overnight headlines: US futures mixed/lower, tech weaker, as markets digest Warren Buffett's reported death (age 96), lawmakers criticising Nvidia's CEO, a reported DOJ subpoena of Nvidia in China chip-smuggling probes, and a Marvell slide after earnings. I could not open the futures stories (investorshub.advfn.com and tikr.com are blocked from here), so no exact numbers, and I could not confirm today's data calendar. Jobs report likely Friday; Tesla annual meeting Thu Dec 3. 20-day averages (12/1 closes): **SPY 739.16 above** 736.57; **Tech XLK 165.62 above** 165.14 (just); **Communication XLC 110.90 above** 105.85.
+
+**Risks to current positions:** GOOGL 33 sh, entry $296.23, last $297.65 (+0.5%). 10% GTC trailing stop in place (stop $271.51). News in the last 24h: Cathie Wood/ARK reportedly bought about $8M of GOOGL; a Google-wants-more-compute story; general AI-spending opinion pieces. No 8-K, no downgrade, no lawsuit, earnings not until about early Feb. Tech-weak futures are the only mild risk. **No stops to fix.**
+
+**Scanner:** 5,924 symbols, 1,553 charts scanned (closes through 12/1). 391 matched a setup; 360 were swing setups (162 breakout_20d, 11 bull_flag, 187 reclaim_ma20). Top 15 kept by dollar volume (skipping GOOGL/GOOG, already held): MU TSLA META BE AVGO MRVL INTC TSM PLTR SN CBRS DELL LITE SKHY GEV.
+
+**Ideas:**
+- **META**, 20-day closing-high breakout (close $648.19 vs 20-day avg $618.57). Catalyst (analyst upgrade, 12/1): Scotiabank upgraded Meta to Outperform from Sector Perform and raised its target to $750 from $650 (analyst Nat Schindler), saying the market already prices in AI spending costs but not the payoff. Sources: https://www.investing.com/news/analyst-ratings/meta-platforms-stock-rating-upgraded-by-scotiabank-on-improved-ai-riskreward-93CH-5058287 , https://www.marketbeat.com/instant-alerts/analyst-meta-platforms-nasdaq-meta-stock-bumped-up-to-sector-outperform-by-scotiabank-2026-12-01/ , https://www.tipranks.com/news/the-fly/meta-platforms-upgraded-to-outperform-from-sector-perform-at-scotiabank-thefly-news . Earnings (SEC): Q3 revenue +26.1% YoY, EPS $3.83 +265% YoY (easy comparison: Q3 2025 had a big one-off charge); operating margin fell to 20% on AI spending. Next earnings about late Jan, so no earnings conflict. Sector XLC above its 20-day; SPY above.
+  Checklist: (1) real rating upgrade ✅. (2) noted above. (3) only +2.3% on 12/1; must not be up >8% today (check at open). (4) Plan: entry about $648, stop $596 (-8%, below the 20-day avg), target $752 (+16%, 2:1, about Scotiabank's $750) ✅. (5) weekcount 1 of 5 ✅. Note: this would be a second Communication-sector stock next to GOOGL.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 15 shares),** only if it opens below about $665 and is not up >8% on the day.
+- **TSLA**, 20-day breakout ($424.46). Merger talk with SpaceX still only reports and opinion; annual meeting is tomorrow. **WATCH** (same rule: signed deal with terms, not up >8% that day).
+- **CBRS** (+17% on an Nvidia partnership story) and **BE** (+18% more, SpaceX Starbase fuel-cell buzz, still no signed order): chasing big moves. **PASS.**
+- **MRVL**: fell after earnings, Morgan Stanley cut its target to $196, details of a large Lumentum deal still being digested. **LITE** moved with it; I could not confirm the deal terms. **PASS.**
+- **PLTR**: a "first multi-year AI deal in pharma manufacturing" headline, but I could not find the press release or partner name to confirm it. **PASS.**
+- **MU** (earnings Dec 17), **AVGO**, **INTC**, **TSM**, **SN**, **DELL** (+7.5%, no confirmed company news), **SKHY**, **GEV**: opinion pieces, CEO comments or sector moves; no fresh specific catalyst. **PASS.**
+
+**Today:** One BUY-AT-OPEN (META, 10% size, conditions above). Weekcount 1 of 5.
+**Tool notes:** Scanner, news and SEC facts tools worked. WebFetch cannot reach tikr.com or investorshub.advfn.com (network allow-list), so stories were confirmed through web search results.
+
 ## 2026-12-01 pre-market
 **Market mood:** Mildly positive. Headlines say US futures are a little higher after Monday's AI rebound (GOOGL +7%, cyber stocks +4-10%). I could not get exact futures numbers or confirm today's data calendar by web search; ISM manufacturing is usually out on the first business day of the month (10 AM ET). Tesla's annual meeting is Thu Dec 3. Jobs report likely Friday. 20-day averages (11/30 closes): **SPY 732.13 below** 737.22; **Tech XLK 161.74 below** 165.57; **Communication XLC 109.26 above** 105.32.
 
