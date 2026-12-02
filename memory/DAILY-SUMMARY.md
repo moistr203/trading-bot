@@ -1,6 +1,17 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-02 daily-summary
+- **Equity:** $99,775.04. Change today: -$348.47 (-0.35%). Since Day 0 ($100,000.00): -$224.96 (-0.22%).
+- **Cash:** $80,482.88 (about 81% cash, 19% invested).
+- **Positions:**
+  - **GOOGL** 33 shares, entry $296.23, now $291.02, P/L -1.76% (down about 3% today). 10% trailing stop (GTC) in place, stop level $271.51.
+  - **META** 15 shares, entry $649.43, now $645.90, P/L -0.54%. 10% trailing stop (GTC) in place, stop level $586.70.
+- **What the bot did today:** Bought 15 shares of META at the open ($649.43, about 10% of equity). Reason: Scotiabank upgraded Meta to Outperform with a $750 target, and the stock opened calmly (+0.4%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades. Both stocks slipped with weaker tech today; neither is near its -7% cut.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 2 of 5 used (GOOGL, META).
+- **Watch tomorrow (Thu Dec 3):** GOOGL: cut if it falls to $275.50 (-7%); tighten trail at about $340.67 (+15%). META: cut at $603.97 (-7%); tighten trail at about $746.84 (+15%). Both are Communication-sector stocks, so avoid adding a third from that sector. Tesla annual meeting is Thursday (TSLA stays on watch). Jobs report likely Friday.
+
 ## 2026-12-01 daily-summary
 - **Equity:** $100,120.41. Change today: +$120.41 (+0.12%). Since Day 0 ($100,000.00): +$120.41 (+0.12%).
 - **Cash:** $90,224.34 (about 90% cash, 10% invested).
