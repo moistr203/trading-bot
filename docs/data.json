@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T12:12-06:00",
+ "generated_at": "2026-12-03T15:11-06:00",
  "account": {
-  "equity": "99458.32",
+  "equity": "99416.55",
   "last_equity": "99801.16",
   "cash": "70842.67",
-  "long_market_value": "28615.65",
-  "buying_power": "170300.99",
+  "long_market_value": "28573.88",
+  "buying_power": "170259.22",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "476.78",
-   "market_value": "9535.6",
-   "pl": "-104.6",
-   "pl_pct": -1.08,
+   "price": "477.52",
+   "market_value": "9550.4",
+   "pl": "-89.8",
+   "pl_pct": -0.93,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "290.99",
-   "market_value": "9602.67",
-   "pl": "-172.989993",
-   "pl_pct": -1.77,
+   "price": "291.3",
+   "market_value": "9612.9",
+   "pl": "-162.759993",
+   "pl_pct": -1.67,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "631.825",
-   "market_value": "9477.375",
-   "pl": "-264.075",
-   "pl_pct": -2.71,
+   "price": "627.3717",
+   "market_value": "9410.5755",
+   "pl": "-330.8745",
+   "pl_pct": -3.4,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -176,7 +176,7 @@
   },
   {
    "date": "2026-12-03",
-   "close": 739.655
+   "close": 739.03
   }
  ],
  "buys_this_week": 3,
@@ -186,7 +186,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-02 daily-summary\n- **Equity:** $99,775.04. Change today: -$348.47 (-0.35%). Since Day 0 ($100,000.00): -$224.96 (-0.22%).\n- **Cash:** $80,482.88 (about 81% cash, 19% invested).\n- **Positions:**\n  - **GOOGL** 33 shares, entry $296.23, now $291.02, P/L -1.76% (down about 3% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **META** 15 shares, entry $649.43, now $645.90, P/L -0.54%. 10% trailing stop (GTC) in place, stop level $586.70.\n- **What the bot did today:** Bought 15 shares of META at the open ($649.43, about 10% of equity). Reason: Scotiabank upgraded Meta to Outperform with a $750 target, and the stock opened calmly (+0.4%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades. Both stocks slipped with weaker tech today; neither is near its -7% cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 2 of 5 used (GOOGL, META).\n- **Watch tomorrow (Thu Dec 3):** GOOGL: cut if it falls to $275.50 (-7%); tighten trail at about $340.67 (+15%). META: cut at $603.97 (-7%); tighten trail at about $746.84 (+15%). Both are Communication-sector stocks, so avoid adding a third from that sector. Tesla annual meeting is Thursday (TSLA stays on watch). Jobs report likely Friday.",
+  "daily_summary": "## 2026-12-03 daily-summary\n- **Equity:** $99,416.55. Change today: -$384.61 (-0.39%). Since Day 0 ($100,000.00): -$583.45 (-0.58%).\n- **Cash:** $70,842.67 (about 71% cash, 29% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $477.52, P/L -0.93%. 10% trailing stop (GTC) in place, stop level $436.00.\n  - **GOOGL** 33 shares, entry $296.23, now $291.30, P/L -1.67%. 10% trailing stop (GTC) in place, stop level $271.51.\n  - **META** 15 shares, entry $649.43, now $627.37, P/L -3.40% (down about 3% today). 10% trailing stop (GTC) in place, stop level $586.70.\n- **What the bot did today:** Bought 20 shares of AMGN at the open ($482.01, about 10% of equity). Reason: Wells Fargo upgraded Amgen to Overweight with a $550 target, and the stock opened flat (not a chase). A 10% trailing stop was placed right after the fill. No other trades. META slipped on its EU scam-ads issue (a preliminary finding, not a fine); none of the three is near its -7% cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 3 of 5 used (GOOGL, META, AMGN).\n- **Watch tomorrow (Fri Dec 4):** META is the weakest: cut at $603.97 (-7%), about 3.7% below today's close. AMGN: cut at $448.27, tighten trail at about $554.31 (+15%). GOOGL: cut at $275.50, tighten at about $340.67. Jobs report likely Friday morning, which can move the whole market. Friday weekly review is due.",
   "research": "## 2026-12-03 pre-market\n**Market mood:** Cautious, tech-weak. Headlines this morning: \"Dow's winning streak in danger as tech triple threat spooks the market\", bitcoin crashed below $54K (2-year low) on quantum-encryption worries, cybersecurity stocks surging on an NSA post-quantum warning, Nvidia CEO testifies to the Senate. Yesterday Salesforce fell 13% on a weak outlook while the Dow rose 300 points (money moving from tech to healthcare and defensives). I could not find live futures numbers by web search. Today's data (TD calendar, pre-release): jobless claims 8:30 AM ET, ISM Services 10 AM ET (consensus 54.5). November jobs report Fri Dec 4, 8:30 AM ET. Tesla annual meeting today. 20-day averages (12/2 closes): **SPY 738.85 above** 735.80; **Communication XLC 110.54 above** 106.30; **Healthcare XLV 183.81 just below** 184.58.\n\n**Risks to current positions:** Pre-market both are weaker. **GOOGL** 33 sh, entry $296.23, ~$287 (-3.1%); cut level $275.50 (-7%); 10% GTC trailing stop in place (stop $271.51). News: post-quantum encryption push (Google among backers), \"Google expects more partners to sell its AI chips\" opinion; nothing company-specific bad. **META** 15 sh, entry $649.43, ~$632 (-2.6%); cut level $603.97; 10% GTC trailing stop in place (stop $586.70). News: **EU says Meta is failing to protect Facebook/Instagram users from scam ads** (regulatory, tagged legal; a possible fine risk, not a direct earnings hit), plus AI-spending opinion pieces. No 8-K, no downgrade, no earnings soon for either. Not urgent; market-open should watch the -7% cut levels. **No stops to fix.**\n\n**Scanner:** universe refreshed today (5,914 symbols; old list was 8 days old). Daily scan: 5,924 charts fetched, 1,462 scanned (closes through 12/2). 369 matched; 343 were swing setups (186 breakout_20d, 21 bull_flag, 136 reclaim_ma20). Top 15 kept by dollar volume (skipping GOOGL/META, held): TSLA LLY PLTR COST PANW RKT AMGN DIS CBRS TMO INSM PG ARGX HOOD PWR.\n\n**Ideas:**\n- **AMGN (Amgen)**, 20-day closing-high breakout and all-time high (close $482.45 vs 20-day avg $462.56). Catalyst (analyst upgrade, 12/2): Wells Fargo (Mohit Bansal) upgraded Amgen to Overweight from Equal Weight and raised its target to $550 from $460, calling the base business \"the gift that continues to give\" and expecting ~8% yearly revenue growth through 2031 (Street ~4.5%); obesity drug MariTide Phase 3 readout in H1 2027 is extra upside. Sources: https://www.gurufocus.com/news/9234964/wells-fargo-upgrades-amgen-amgn-to-overweight-raises-price-target-to-550 , https://www.tradingview.com/news/seekingalpha:a7e277bb1094b:0-amgen-upgraded-at-wells-fargo-on-base-business-pipeline/ , https://www.marketbeat.com/instant-alerts/price-amgen-nasdaq-amgn-hits-new-12-month-high-on-analyst-upgrade-2026-12-02/ . Earnings (SEC): Q3 revenue $10.37B +8.5% YoY, diluted EPS $7.08 +19.4% YoY (net income helped by non-operating gains; operating margin also up to 35.8%). Last reported Nov 3, next earnings about early Feb, so no earnings conflict. Healthcare sector (new for us, spreads risk away from Communication). XLV just below its 20-day; SPY above.\n  Checklist: (1) real rating upgrade \u2705. (2) noted above. (3) only +3.4% on 12/2; must not be up >8% today (check at open). (4) Plan: entry about $482, stop $444 (-8%, below the 20-day avg), target $559 (+16%, 2:1; near Wells Fargo's $550) \u2705. (5) weekcount 2 of 5 \u2705.\n  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 20 shares),** only if it opens below about $495 and is not up >8% on the day.\n- **ARGX (argenx, US-listed ADR)**, breakout, +16% on 12/2 to a record $1,144.69. Catalyst confirmed (12/2 press release): Phase 3 EMPASSION study of empasiprubart in multifocal motor neuropathy met its primary endpoint (non-inferior to IVIg) and beat IVIg on all key secondary endpoints (p<0.0001). Jefferies target raised to $1,257 (Buy). Sources: https://argenx.com/news/2026/press-release-3413643 , https://www.stocktitan.net/news/ARGX/argenx-announces",
   "weekly_review": "## 2026-11-27 weekly-review\n**First (short) week.** The bot started Tue Nov 24. Thanksgiving closed the market Thu, and Fri was a half day.\n\n- **Equity:** start of week $100,000.00, now $100,000.00. Change: $0.00 (0.00%).\n- **SPY same week:** $690.68 (Fri Nov 20 close) to $728.86 (Fri Nov 27 close) = **+5.53%**. Since the bot's Day 0 (Mon Nov 23 close $722.56): +0.87%. We stayed 100% cash, so we missed the rebound, but we took no risk.\n- **Closed trades:** none. No buys, no sells, no stops placed.\n- **Win rate / average win / average loss:** n/a (0 trades).\n- **Rules broken / REFUSED messages:** none. Buys used: 0 of 3.\n- **Sector losing streaks:** none. No sectors paused.\n- **Why no trades:** DLTR (Nov 25) had a real earnings catalyst but had already jumped 11%, so buying would have been chasing. HPQ and IBM (Nov 27) are tech stocks, and the tech sector (XLK) was below its 20-day average, so they failed the checklist. Other scanner hits had no fresh catalyst.\n\n**Lessons:**\n1. Sitting in cash during a holiday week is fine. The checklist did its job by blocking chases and weak-sector buys, even though SPY rose.\n2. A catalyst ages fast. DLTR's earnings news was \"today's catalyst\" only on day one; by Friday it no longer counted. If a good idea is only blocked by chasing, re-check it the next day or two for a calmer entry.\n3. When a whole sector (tech) is below its 20-day average, look for ideas in the sectors that are trending up (staples, healthcare) instead of forcing tech names."
  }

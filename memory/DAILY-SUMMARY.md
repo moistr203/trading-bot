@@ -1,6 +1,18 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-03 daily-summary
+- **Equity:** $99,416.55. Change today: -$384.61 (-0.39%). Since Day 0 ($100,000.00): -$583.45 (-0.58%).
+- **Cash:** $70,842.67 (about 71% cash, 29% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $477.52, P/L -0.93%. 10% trailing stop (GTC) in place, stop level $436.00.
+  - **GOOGL** 33 shares, entry $296.23, now $291.30, P/L -1.67%. 10% trailing stop (GTC) in place, stop level $271.51.
+  - **META** 15 shares, entry $649.43, now $627.37, P/L -3.40% (down about 3% today). 10% trailing stop (GTC) in place, stop level $586.70.
+- **What the bot did today:** Bought 20 shares of AMGN at the open ($482.01, about 10% of equity). Reason: Wells Fargo upgraded Amgen to Overweight with a $550 target, and the stock opened flat (not a chase). A 10% trailing stop was placed right after the fill. No other trades. META slipped on its EU scam-ads issue (a preliminary finding, not a fine); none of the three is near its -7% cut.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 3 of 5 used (GOOGL, META, AMGN).
+- **Watch tomorrow (Fri Dec 4):** META is the weakest: cut at $603.97 (-7%), about 3.7% below today's close. AMGN: cut at $448.27, tighten trail at about $554.31 (+15%). GOOGL: cut at $275.50, tighten at about $340.67. Jobs report likely Friday morning, which can move the whole market. Friday weekly review is due.
+
 ## 2026-12-02 daily-summary
 - **Equity:** $99,775.04. Change today: -$348.47 (-0.35%). Since Day 0 ($100,000.00): -$224.96 (-0.22%).
 - **Cash:** $80,482.88 (about 81% cash, 19% invested).
