@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-03 market-open
+- 9:36 AM ET: market open. GOOGL 33 @ $288.99, -2.4% from the $296.23 entry; META 15 @ $630.49, -2.9% from the $649.43 entry. Neither is at the -7% cut ($275.50 / $603.97). Both 10% GTC trailing stops are in place (GOOGL stop $271.51, META stop $586.70). No stops to fix.
+- 9:36 AM ET: **BUY AMGN 20 shares** (market). Re-check: quote $481.17, -0.3% vs Wednesday's close $482.45 (not chasing, below the $495 limit, above the $444 planned stop). Weekcount 2 of 5 before this buy. Size: 10% of $99,477 equity / $481.17 = 20 shares. **Filled 20 @ $482.01** (cost about $9,640).
+  Reason: Wells Fargo upgraded Amgen to Overweight, target $550 (see 2026-12-03 research).
+  Plan: cut at -7% ($448.27) if the stop hasn't hit; target about $559 (+16%).
+- 9:36 AM ET: **TRAILING STOP AMGN 20 shares, 10% GTC** placed (starts near $434 and rises with the price). Order accepted.
+
 ## 2026-12-03 pre-market
 - 7:15 AM ET: GOOGL 33 sh (stop $271.51) and META 15 sh (stop $586.70) both have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 

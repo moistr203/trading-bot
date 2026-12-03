@@ -1,22 +1,36 @@
 {
- "generated_at": "2026-12-03T06:09-06:00",
+ "generated_at": "2026-12-03T08:36-06:00",
  "account": {
-  "equity": "99447",
+  "equity": "99514.08",
   "last_equity": "99801.16",
-  "cash": "80482.87",
-  "long_market_value": "18964.13",
-  "buying_power": "179929.87",
+  "cash": "70842.67",
+  "long_market_value": "28671.41",
+  "buying_power": "170356.75",
   "daytrade_count": null
  },
  "positions": [
   {
+   "symbol": "AMGN",
+   "qty": "20",
+   "avg_entry": "482.01",
+   "price": "481.99",
+   "market_value": "9639.8",
+   "pl": "-0.4",
+   "pl_pct": -0.0,
+   "stop": {
+    "type": "trailing_stop",
+    "trail_percent": "10",
+    "stop_price": "433.791"
+   }
+  },
+  {
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "287.0079",
-   "market_value": "9471.2607",
-   "pl": "-304.399293",
-   "pl_pct": -3.11,
+   "price": "289.145",
+   "market_value": "9541.785",
+   "pl": "-233.874993",
+   "pl_pct": -2.39,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +41,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "632.8577",
-   "market_value": "9492.8655",
-   "pl": "-248.5845",
-   "pl_pct": -2.55,
+   "price": "632.655",
+   "market_value": "9489.825",
+   "pl": "-251.625",
+   "pl_pct": -2.58,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -39,6 +53,16 @@
   }
  ],
  "open_orders": [
+  {
+   "symbol": "AMGN",
+   "side": "sell",
+   "type": "trailing_stop",
+   "qty": "20",
+   "trail_percent": "10",
+   "stop_price": "433.791",
+   "status": "new",
+   "submitted_at": "2026-12-03T14:36:35.787897Z"
+  },
   {
    "symbol": "META",
    "side": "sell",
@@ -61,6 +85,17 @@
   }
  ],
  "recent_orders": [
+  {
+   "symbol": "AMGN",
+   "side": "buy",
+   "type": "market",
+   "qty": "20",
+   "filled_qty": "20",
+   "filled_avg_price": "482.01",
+   "status": "filled",
+   "filled_at": "2026-12-03T14:36:21.948994Z",
+   "submitted_at": "2026-12-03T14:36:11.995764Z"
+  },
   {
    "symbol": "META",
    "side": "buy",
@@ -138,9 +173,13 @@
   {
    "date": "2026-12-02",
    "close": 738.845
+  },
+  {
+   "date": "2026-12-03",
+   "close": 733.8
   }
  ],
- "buys_this_week": 2,
+ "buys_this_week": 3,
  "limits": {
   "max_positions": 6,
   "max_position_pct": 20.0,
