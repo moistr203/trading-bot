@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-03 midday
+- 1:12 PM ET: market open. AMGN 20 @ $476.67 (-1.1% from $482.01 entry), GOOGL 33 @ $291.08 (-1.7% from $296.23), META 15 @ $631.99 (-2.7% from $649.43). None near the -7% cut (AMGN $448.27, GOOGL $275.50, META $603.97) or the +15% tighten level. All three 10% GTC trailing stops are in place (AMGN stop $436.00, GOOGL $271.51, META $586.70). News in the last 6 hours: META's EU scam-ads issue ("potential $12B headache" is the maximum possible EU fine, 6% of revenue; it is a preliminary finding, not a fine, and was already known pre-market); AMGN investor comments on MariTide/cancer pipeline; opinion pieces for GOOGL. No fraud, guidance cut or downgrade, so no closes. Today's only BUY-AT-OPEN (AMGN) was already bought. Nothing needed doing; no orders placed.
+
 ## 2026-12-03 market-open
 - 9:36 AM ET: market open. GOOGL 33 @ $288.99, -2.4% from the $296.23 entry; META 15 @ $630.49, -2.9% from the $649.43 entry. Neither is at the -7% cut ($275.50 / $603.97). Both 10% GTC trailing stops are in place (GOOGL stop $271.51, META stop $586.70). No stops to fix.
 - 9:36 AM ET: **BUY AMGN 20 shares** (market). Re-check: quote $481.17, -0.3% vs Wednesday's close $482.45 (not chasing, below the $495 limit, above the $444 planned stop). Weekcount 2 of 5 before this buy. Size: 10% of $99,477 equity / $481.17 = 20 shares. **Filled 20 @ $482.01** (cost about $9,640).
