@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-03 pre-market
+- 7:15 AM ET: GOOGL 33 sh (stop $271.51) and META 15 sh (stop $586.70) both have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-02 midday
 - 1:13 PM ET: market open. GOOGL 33 @ $293.31, -1.0% from the $296.23 entry; META 15 @ $644.52, -0.8% from the $649.43 entry. Neither is near the -7% cut or the +15% tighten level. Both 10% GTC trailing stops are in place (GOOGL stop $271.51, META stop $586.70). News in the last 6 hours: opinion pieces only (AI spending, Buffett). A "Scotiabank U-turn on Meta" headline is the upgrade we bought on (Sector Perform to Outperform), not a reversal. No bad news. Today's only BUY-AT-OPEN (META) was already bought. Nothing needed doing; no orders placed.
 
