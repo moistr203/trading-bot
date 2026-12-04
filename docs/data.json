@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T08:36-06:00",
+ "generated_at": "2026-12-04T12:13-06:00",
  "account": {
-  "equity": "100025.87",
+  "equity": "99369.56",
   "last_equity": "99432.14",
   "cash": "70842.66",
-  "long_market_value": "29183.21",
-  "buying_power": "170868.53",
+  "long_market_value": "28526.9",
+  "buying_power": "170212.22",
   "daytrade_count": null
  },
  "positions": [
@@ -13,24 +13,24 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "486.84",
-   "market_value": "9736.8",
-   "pl": "96.6",
-   "pl_pct": 1.0,
+   "price": "484.4701",
+   "market_value": "9689.402",
+   "pl": "49.202",
+   "pl_pct": 0.51,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "438.57"
+    "stop_price": "439.67853"
    }
   },
   {
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "293.385",
-   "market_value": "9681.705",
-   "pl": "-93.954993",
-   "pl_pct": -0.96,
+   "price": "285.165",
+   "market_value": "9410.445",
+   "pl": "-365.214993",
+   "pl_pct": -3.74,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "650.98",
-   "market_value": "9764.7",
-   "pl": "23.25",
-   "pl_pct": 0.24,
+   "price": "628.47",
+   "market_value": "9427.05",
+   "pl": "-314.4",
+   "pl_pct": -3.23,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -59,7 +59,7 @@
    "type": "trailing_stop",
    "qty": "20",
    "trail_percent": "10",
-   "stop_price": "438.57",
+   "stop_price": "439.67853",
    "status": "new",
    "submitted_at": "2026-12-03T14:36:35.787897Z"
   },
@@ -184,7 +184,7 @@
   },
   {
    "date": "2026-12-04",
-   "close": 735.4
+   "close": 728.45
   }
  ],
  "buys_this_week": 3,
