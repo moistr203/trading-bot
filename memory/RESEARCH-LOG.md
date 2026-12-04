@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-04 market-open
+- **GEV re-check: SKIP.** Opened $805.61 and traded down to about $787 (-6.4% vs $841.51 close), below the $810 skip level. Market only slightly down (SPY about -0.5%, XLI about -0.4%), so the drop is GEV-specific; no explaining headline found at 9:36 AM ET. Still above the planned $774 stop, but the pre-market condition was not met. Keep on WATCH: re-check next week if it steadies and the CEO order-outlook news still holds.
+
 ## 2026-12-04 pre-market
 **Market mood:** Cautious, tech-weak. Overnight headlines: "Dow futures rise but techs tumble" after a report that OpenAI's revenue stalled at about $50B (below its internal target), hitting Nvidia, AMD, Broadcom, Oracle and other AI chip stocks pre-market. Bitcoin's collapse deepened. Yesterday cybersecurity and quantum-safe stocks jumped 8-14% on the NSA encryption warning. **November jobs report today, 8:30 AM ET**, which can move the whole market. I could not find exact futures numbers by web search. 20-day averages (12/3 closes): **SPY 739.03 above** 734.41; **Communication XLC 108.61 above** 106.49; **Healthcare XLV 182.50 below** 184.22; **Industrials XLI 172.30 above** 165.87.
 

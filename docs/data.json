@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T06:07-06:00",
+ "generated_at": "2026-12-04T08:36-06:00",
  "account": {
-  "equity": "99434.51",
+  "equity": "100025.87",
   "last_equity": "99432.14",
   "cash": "70842.66",
-  "long_market_value": "28591.85",
-  "buying_power": "170277.17",
+  "long_market_value": "29183.21",
+  "buying_power": "170868.53",
   "daytrade_count": null
  },
  "positions": [
@@ -13,24 +13,24 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "484",
-   "market_value": "9680",
-   "pl": "39.8",
-   "pl_pct": 0.41,
+   "price": "486.84",
+   "market_value": "9736.8",
+   "pl": "96.6",
+   "pl_pct": 1.0,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "436.00077"
+    "stop_price": "438.57"
    }
   },
   {
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "289.5",
-   "market_value": "9553.5",
-   "pl": "-222.159993",
-   "pl_pct": -2.27,
+   "price": "293.385",
+   "market_value": "9681.705",
+   "pl": "-93.954993",
+   "pl_pct": -0.96,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "623.89",
-   "market_value": "9358.35",
-   "pl": "-383.1",
-   "pl_pct": -3.93,
+   "price": "650.98",
+   "market_value": "9764.7",
+   "pl": "23.25",
+   "pl_pct": 0.24,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -59,7 +59,7 @@
    "type": "trailing_stop",
    "qty": "20",
    "trail_percent": "10",
-   "stop_price": "436.00077",
+   "stop_price": "438.57",
    "status": "new",
    "submitted_at": "2026-12-03T14:36:35.787897Z"
   },
@@ -181,6 +181,10 @@
   {
    "date": "2026-12-03",
    "close": 739.03
+  },
+  {
+   "date": "2026-12-04",
+   "close": 735.4
   }
  ],
  "buys_this_week": 3,
@@ -191,7 +195,7 @@
  },
  "latest": {
   "daily_summary": "## 2026-12-03 daily-summary\n- **Equity:** $99,416.55. Change today: -$384.61 (-0.39%). Since Day 0 ($100,000.00): -$583.45 (-0.58%).\n- **Cash:** $70,842.67 (about 71% cash, 29% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $477.52, P/L -0.93%. 10% trailing stop (GTC) in place, stop level $436.00.\n  - **GOOGL** 33 shares, entry $296.23, now $291.30, P/L -1.67%. 10% trailing stop (GTC) in place, stop level $271.51.\n  - **META** 15 shares, entry $649.43, now $627.37, P/L -3.40% (down about 3% today). 10% trailing stop (GTC) in place, stop level $586.70.\n- **What the bot did today:** Bought 20 shares of AMGN at the open ($482.01, about 10% of equity). Reason: Wells Fargo upgraded Amgen to Overweight with a $550 target, and the stock opened flat (not a chase). A 10% trailing stop was placed right after the fill. No other trades. META slipped on its EU scam-ads issue (a preliminary finding, not a fine); none of the three is near its -7% cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 3 of 5 used (GOOGL, META, AMGN).\n- **Watch tomorrow (Fri Dec 4):** META is the weakest: cut at $603.97 (-7%), about 3.7% below today's close. AMGN: cut at $448.27, tighten trail at about $554.31 (+15%). GOOGL: cut at $275.50, tighten at about $340.67. Jobs report likely Friday morning, which can move the whole market. Friday weekly review is due.",
-  "research": "## 2026-12-04 pre-market\n**Market mood:** Cautious, tech-weak. Overnight headlines: \"Dow futures rise but techs tumble\" after a report that OpenAI's revenue stalled at about $50B (below its internal target), hitting Nvidia, AMD, Broadcom, Oracle and other AI chip stocks pre-market. Bitcoin's collapse deepened. Yesterday cybersecurity and quantum-safe stocks jumped 8-14% on the NSA encryption warning. **November jobs report today, 8:30 AM ET**, which can move the whole market. I could not find exact futures numbers by web search. 20-day averages (12/3 closes): **SPY 739.03 above** 734.41; **Communication XLC 108.61 above** 106.49; **Healthcare XLV 182.50 below** 184.22; **Industrials XLI 172.30 above** 165.87.\n\n**Risks to current positions:** None urgent. **AMGN** 20 sh, entry $482.01, ~$484 (+0.5%); cut $448.27; 10% GTC trail in place (stop $436.00). No company news. **GOOGL** 33 sh, entry $296.23, ~$289.60 (-2.2%); cut $275.50; trail in place (stop $271.51). News: Saudi data-center insurance chatter, a report on a 2027 personal AI agent for Search; tech is weak pre-market on the OpenAI report. **META** 15 sh, entry $649.43, ~$624 (-3.9%, weakest); cut $603.97 (about 3% below); trail in place (stop $586.70). News: Meta declared its regular quarterly dividend (fine); a \"Goldman, Scotiabank see bargains in META\" wrap; opinion pieces. No downgrade, no 8-K problems, no earnings soon. Market-open should watch META's -7% cut level if tech sells off after the jobs report. **No stops to fix.**\n\n**Scanner:** universe is 1 day old (kept). Daily scan: 5,914 charts fetched, 1,473 scanned (closes through 12/3). 371 matched; 326 were swing setups (216 breakout_20d, 16 bull_flag, 94 reclaim_ma20). Top 15 kept by dollar volume: AMD TSLA PANW INTC CRWD NET IBM TSM CSCO NBIS DELL LRCX GEV ZS INSM.\n\n**Ideas:**\n- **GEV (GE Vernova)**, 20-day closing-high breakout (close $841.51 vs 20-day avg $776.98; up about 14% over 4 days, +2.7% on 12/3). Catalyst (company outlook, 12/3): at the Goldman Sachs Industrials conference, CEO Scott Strazik said he now expects 15-20 GW of new gas-turbine orders in Q4 (vs about 13 GW said on the Q3 call) and a backlog of at least $250B by end of 2027 (from $197B at Q3). He also said over half of the SoftBank Ohio contract is already paid, easing a risk worry. Sources: https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html , https://www.tipranks.com/news/ge-vernova-stock-gev-jumps-as-ceo-says-order-backlog-to-reach-250-billion-in-2027 , https://www.tokenpost.com/news/business/67742 . Earnings (SEC): Q3 revenue $12.64B +26.8% YoY, diluted EPS $4.81 +193% YoY, operating margin up to 11.0%. Next earnings in late January (outlook \"on the January call\"), so no earnings conflict. Industrials sector (new for us, no overlap with holdings); XLI and SPY above their 20-day.\n  Checklist: (1) specific company catalyst \u2705. (2) noted above. (3) +2.7% on 12/3; must not be up >8% today (check at open). (4) Plan: entry about $841, stop $774 (-8%, just under the 20-day avg), target $975 (+16%, 2:1) \u2705. (5) weekcount 3 of 5 \u2705. Caution: it already ran 14% in 4 days, so size small.\n  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 11 shares),** only if it opens below about $860 and is not up >8% on the day. Skip if the jobs report causes a broad gap down that puts it below $810.\n- **PANW, CRWD, NET, ZS** (+13-14% each), **IBM** (+8.7%): one-day fear rally on the NSA encryption warning; chasing, and no company-specific news. **PASS.**\n- **AMD, CSCO, NBIS** (+7-12%): big moves on sector stories/opinion (NBIS on an analyst's podcast comments); AI chips are falling pre-market on the OpenAI report. **PASS.**\n- **DELL** (+5%): $60B AI orders were reported with earnings in late November; not fresh. **PASS.**\n- **LRCX** (+6%): Goldman sector note on chip equipment; I could not confirm a rating change. **PASS.**\n- **TSLA**: annual meeting done (directors re-elected, pay approved); still no signed SpaceX deal. **W",
+  "research": "## 2026-12-04 market-open\n- **GEV re-check: SKIP.** Opened $805.61 and traded down to about $787 (-6.4% vs $841.51 close), below the $810 skip level. Market only slightly down (SPY about -0.5%, XLI about -0.4%), so the drop is GEV-specific; no explaining headline found at 9:36 AM ET. Still above the planned $774 stop, but the pre-market condition was not met. Keep on WATCH: re-check next week if it steadies and the CEO order-outlook news still holds.",
   "weekly_review": "## 2026-11-27 weekly-review\n**First (short) week.** The bot started Tue Nov 24. Thanksgiving closed the market Thu, and Fri was a half day.\n\n- **Equity:** start of week $100,000.00, now $100,000.00. Change: $0.00 (0.00%).\n- **SPY same week:** $690.68 (Fri Nov 20 close) to $728.86 (Fri Nov 27 close) = **+5.53%**. Since the bot's Day 0 (Mon Nov 23 close $722.56): +0.87%. We stayed 100% cash, so we missed the rebound, but we took no risk.\n- **Closed trades:** none. No buys, no sells, no stops placed.\n- **Win rate / average win / average loss:** n/a (0 trades).\n- **Rules broken / REFUSED messages:** none. Buys used: 0 of 3.\n- **Sector losing streaks:** none. No sectors paused.\n- **Why no trades:** DLTR (Nov 25) had a real earnings catalyst but had already jumped 11%, so buying would have been chasing. HPQ and IBM (Nov 27) are tech stocks, and the tech sector (XLK) was below its 20-day average, so they failed the checklist. Other scanner hits had no fresh catalyst.\n\n**Lessons:**\n1. Sitting in cash during a holiday week is fine. The checklist did its job by blocking chases and weak-sector buys, even though SPY rose.\n2. A catalyst ages fast. DLTR's earnings news was \"today's catalyst\" only on day one; by Friday it no longer counted. If a good idea is only blocked by chasing, re-check it the next day or two for a calmer entry.\n3. When a whole sector (tech) is below its 20-day average, look for ideas in the sectors that are trending up (staples, healthcare) instead of forcing tech names."
  }
 }
