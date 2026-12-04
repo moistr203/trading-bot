@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T15:11-06:00",
+ "generated_at": "2026-12-04T16:01-06:00",
  "account": {
-  "equity": "99315.41",
+  "equity": "99348.34",
   "last_equity": "99432.14",
   "cash": "70842.66",
-  "long_market_value": "28472.75",
-  "buying_power": "170158.07",
+  "long_market_value": "28505.68",
+  "buying_power": "170191",
   "daytrade_count": null
  },
  "positions": [
@@ -27,10 +27,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "285.25",
-   "market_value": "9413.25",
-   "pl": "-362.409993",
-   "pl_pct": -3.71,
+   "price": "285.3137",
+   "market_value": "9415.3521",
+   "pl": "-360.307893",
+   "pl_pct": -3.69,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "623.5",
-   "market_value": "9352.5",
-   "pl": "-388.95",
-   "pl_pct": -3.99,
+   "price": "625.555",
+   "market_value": "9383.325",
+   "pl": "-358.125",
+   "pl_pct": -3.68,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -196,6 +196,6 @@
  "latest": {
   "daily_summary": "## 2026-12-04 daily-summary\n- **Equity:** $99,315.08. Change today: -$117.06 (-0.12%). Since Day 0 ($100,000.00): -$684.92 (-0.68%).\n- **Cash:** $70,842.66 (about 71% cash, 29% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $485.35, P/L +0.69% (up 1.6% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **GOOGL** 33 shares, entry $296.23, now $285.24, P/L -3.71% (down 2.2% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **META** 15 shares, entry $649.43, now $623.50, P/L -3.99%. 10% trailing stop (GTC) in place, stop level $586.70.\n- **What the bot did today:** No trades today. The one planned buy, GEV, was skipped at the open because it was down about 6% with no news to explain it, below the $810 skip level set in the morning plan. Tech was weak on a report that OpenAI's revenue stalled, which pulled GOOGL and META down; neither hit its -7% cut, so they were kept. AMGN (healthcare) rose.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 3 of 5 used (GOOGL, META, AMGN). The count resets Monday.\n- **Watch Monday (Dec 7):** META cut at $603.97 (-7%), about 3.1% below today's close. GOOGL cut at $275.50, about 3.4% below. AMGN cut at $448.27; tighten trail at about $554.31 (+15%). GEV stays on watch if it steadies and the order-outlook news still holds. Friday weekly review is due.",
   "research": "## 2026-12-04 market-open\n- **GEV re-check: SKIP.** Opened $805.61 and traded down to about $787 (-6.4% vs $841.51 close), below the $810 skip level. Market only slightly down (SPY about -0.5%, XLI about -0.4%), so the drop is GEV-specific; no explaining headline found at 9:36 AM ET. Still above the planned $774 stop, but the pre-market condition was not met. Keep on WATCH: re-check next week if it steadies and the CEO order-outlook news still holds.",
-  "weekly_review": "## 2026-11-27 weekly-review\n**First (short) week.** The bot started Tue Nov 24. Thanksgiving closed the market Thu, and Fri was a half day.\n\n- **Equity:** start of week $100,000.00, now $100,000.00. Change: $0.00 (0.00%).\n- **SPY same week:** $690.68 (Fri Nov 20 close) to $728.86 (Fri Nov 27 close) = **+5.53%**. Since the bot's Day 0 (Mon Nov 23 close $722.56): +0.87%. We stayed 100% cash, so we missed the rebound, but we took no risk.\n- **Closed trades:** none. No buys, no sells, no stops placed.\n- **Win rate / average win / average loss:** n/a (0 trades).\n- **Rules broken / REFUSED messages:** none. Buys used: 0 of 3.\n- **Sector losing streaks:** none. No sectors paused.\n- **Why no trades:** DLTR (Nov 25) had a real earnings catalyst but had already jumped 11%, so buying would have been chasing. HPQ and IBM (Nov 27) are tech stocks, and the tech sector (XLK) was below its 20-day average, so they failed the checklist. Other scanner hits had no fresh catalyst.\n\n**Lessons:**\n1. Sitting in cash during a holiday week is fine. The checklist did its job by blocking chases and weak-sector buys, even though SPY rose.\n2. A catalyst ages fast. DLTR's earnings news was \"today's catalyst\" only on day one; by Friday it no longer counted. If a good idea is only blocked by chasing, re-check it the next day or two for a calmer entry.\n3. When a whole sector (tech) is below its 20-day average, look for ideas in the sectors that are trending up (staples, healthcare) instead of forcing tech names."
+  "weekly_review": "## 2026-12-04 weekly-review\n**First full week with trades.** 3 buys (GOOGL, META, AMGN), 0 sells. All three are still open.\n\n- **Equity:** start of week $100,000.00 (Fri Nov 27 close), now $99,357.73. Change: **-$642.27 (-0.64%)**.\n- **SPY same week:** $728.86 (Nov 27 close) to $728.16 (Dec 4 close) = **-0.10%**. We lagged SPY by about 0.5 points, mostly because our two tech names (GOOGL, META) fell more than the market.\n- **Closed trades:** none. Nothing was sold and no stop was hit.\n- **Open trades (not yet closed, so not counted as wins/losses):**\n  - GOOGL: entry $296.23 (Dec 1), now $285.52, **-3.6%**. Catalyst: Jefferies Buy + Morgan Stanley buy list. So far wrong: tech sold off on the OpenAI revenue report.\n  - META: entry $649.43 (Dec 2), now $625.73, **-3.6%**. Catalyst: Scotiabank upgrade. So far wrong: hurt by the EU scam-ads finding and tech weakness.\n  - AMGN: entry $482.01 (Dec 3), now $485.35, **+0.7%**. Catalyst: Wells Fargo upgrade. So far right: healthcare held up.\n- **Win rate / average win / average loss:** n/a (0 closed trades).\n- **Rules broken / REFUSED messages:** none. Every buy got its 10% GTC trailing stop right after filling. No position reached the -7% cut or the +15% tighten level. Buys used: 3 of 5.\n- **Invested:** about 29% (target 75-85%). Below target because few ideas passed the checklist; the rules say never force a trade to hit it.\n- **Sector losing streaks:** none (no closed losses). No sectors paused. Watch: GOOGL and META are both Communication Services and both down about 3.6%. If both get stopped out, that sector is paused for 2 weeks.\n- **Skipped on purpose:** GEV (Dec 4) opened down about 6% with no explanation, below the $810 skip level, so it was not bought. That was the plan working.\n\n**Lessons:**\n1. Two of three buys were in the same sector (Communication: GOOGL, META), and they fell together. Spread new buys across different sectors so one bad sector day doesn't hit most of the portfolio.\n2. Analyst upgrades on giant tech stocks gave little lift while the whole tech group was selling off. When a sector is weak, an upgrade in a stronger sector (like AMGN in healthcare) has held up better.\n3. Pre-set \"skip if\" prices work. Writing the skip level in the morning (GEV below $810) made the open decision easy and kept the bot from buying an unexplained drop."
  }
 }
