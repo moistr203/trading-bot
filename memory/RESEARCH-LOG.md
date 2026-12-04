@@ -1,6 +1,27 @@
 # Research Log
 (newest at top)
 
+## 2026-12-04 pre-market
+**Market mood:** Cautious, tech-weak. Overnight headlines: "Dow futures rise but techs tumble" after a report that OpenAI's revenue stalled at about $50B (below its internal target), hitting Nvidia, AMD, Broadcom, Oracle and other AI chip stocks pre-market. Bitcoin's collapse deepened. Yesterday cybersecurity and quantum-safe stocks jumped 8-14% on the NSA encryption warning. **November jobs report today, 8:30 AM ET**, which can move the whole market. I could not find exact futures numbers by web search. 20-day averages (12/3 closes): **SPY 739.03 above** 734.41; **Communication XLC 108.61 above** 106.49; **Healthcare XLV 182.50 below** 184.22; **Industrials XLI 172.30 above** 165.87.
+
+**Risks to current positions:** None urgent. **AMGN** 20 sh, entry $482.01, ~$484 (+0.5%); cut $448.27; 10% GTC trail in place (stop $436.00). No company news. **GOOGL** 33 sh, entry $296.23, ~$289.60 (-2.2%); cut $275.50; trail in place (stop $271.51). News: Saudi data-center insurance chatter, a report on a 2027 personal AI agent for Search; tech is weak pre-market on the OpenAI report. **META** 15 sh, entry $649.43, ~$624 (-3.9%, weakest); cut $603.97 (about 3% below); trail in place (stop $586.70). News: Meta declared its regular quarterly dividend (fine); a "Goldman, Scotiabank see bargains in META" wrap; opinion pieces. No downgrade, no 8-K problems, no earnings soon. Market-open should watch META's -7% cut level if tech sells off after the jobs report. **No stops to fix.**
+
+**Scanner:** universe is 1 day old (kept). Daily scan: 5,914 charts fetched, 1,473 scanned (closes through 12/3). 371 matched; 326 were swing setups (216 breakout_20d, 16 bull_flag, 94 reclaim_ma20). Top 15 kept by dollar volume: AMD TSLA PANW INTC CRWD NET IBM TSM CSCO NBIS DELL LRCX GEV ZS INSM.
+
+**Ideas:**
+- **GEV (GE Vernova)**, 20-day closing-high breakout (close $841.51 vs 20-day avg $776.98; up about 14% over 4 days, +2.7% on 12/3). Catalyst (company outlook, 12/3): at the Goldman Sachs Industrials conference, CEO Scott Strazik said he now expects 15-20 GW of new gas-turbine orders in Q4 (vs about 13 GW said on the Q3 call) and a backlog of at least $250B by end of 2027 (from $197B at Q3). He also said over half of the SoftBank Ohio contract is already paid, easing a risk worry. Sources: https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html , https://www.tipranks.com/news/ge-vernova-stock-gev-jumps-as-ceo-says-order-backlog-to-reach-250-billion-in-2027 , https://www.tokenpost.com/news/business/67742 . Earnings (SEC): Q3 revenue $12.64B +26.8% YoY, diluted EPS $4.81 +193% YoY, operating margin up to 11.0%. Next earnings in late January (outlook "on the January call"), so no earnings conflict. Industrials sector (new for us, no overlap with holdings); XLI and SPY above their 20-day.
+  Checklist: (1) specific company catalyst ✅. (2) noted above. (3) +2.7% on 12/3; must not be up >8% today (check at open). (4) Plan: entry about $841, stop $774 (-8%, just under the 20-day avg), target $975 (+16%, 2:1) ✅. (5) weekcount 3 of 5 ✅. Caution: it already ran 14% in 4 days, so size small.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 11 shares),** only if it opens below about $860 and is not up >8% on the day. Skip if the jobs report causes a broad gap down that puts it below $810.
+- **PANW, CRWD, NET, ZS** (+13-14% each), **IBM** (+8.7%): one-day fear rally on the NSA encryption warning; chasing, and no company-specific news. **PASS.**
+- **AMD, CSCO, NBIS** (+7-12%): big moves on sector stories/opinion (NBIS on an analyst's podcast comments); AI chips are falling pre-market on the OpenAI report. **PASS.**
+- **DELL** (+5%): $60B AI orders were reported with earnings in late November; not fresh. **PASS.**
+- **LRCX** (+6%): Goldman sector note on chip equipment; I could not confirm a rating change. **PASS.**
+- **TSLA**: annual meeting done (directors re-elected, pay approved); still no signed SpaceX deal. **WATCH** (same rule).
+- **INTC, TSM, INSM** (pending Sanofi buyout): opinion or no fresh specific catalyst. **PASS.**
+
+**Today:** One BUY-AT-OPEN (GEV, 10% size, conditions above). Weekcount 3 of 5. If bought, 4 positions (~38% invested).
+**Tool notes:** Scanner and SEC facts tools worked. The news tool's SEC feed timed out again, so the top-15 news ran headlines-only (no 8-K check for them); holdings' news ran with SEC. Futures numbers not available.
+
 ## 2026-12-03 pre-market
 **Market mood:** Cautious, tech-weak. Headlines this morning: "Dow's winning streak in danger as tech triple threat spooks the market", bitcoin crashed below $54K (2-year low) on quantum-encryption worries, cybersecurity stocks surging on an NSA post-quantum warning, Nvidia CEO testifies to the Senate. Yesterday Salesforce fell 13% on a weak outlook while the Dow rose 300 points (money moving from tech to healthcare and defensives). I could not find live futures numbers by web search. Today's data (TD calendar, pre-release): jobless claims 8:30 AM ET, ISM Services 10 AM ET (consensus 54.5). November jobs report Fri Dec 4, 8:30 AM ET. Tesla annual meeting today. 20-day averages (12/2 closes): **SPY 738.85 above** 735.80; **Communication XLC 110.54 above** 106.30; **Healthcare XLV 183.81 just below** 184.58.
 
