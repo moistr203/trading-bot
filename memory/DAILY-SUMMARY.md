@@ -1,6 +1,18 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-04 daily-summary
+- **Equity:** $99,315.08. Change today: -$117.06 (-0.12%). Since Day 0 ($100,000.00): -$684.92 (-0.68%).
+- **Cash:** $70,842.66 (about 71% cash, 29% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $485.35, P/L +0.69% (up 1.6% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **GOOGL** 33 shares, entry $296.23, now $285.24, P/L -3.71% (down 2.2% today). 10% trailing stop (GTC) in place, stop level $271.51.
+  - **META** 15 shares, entry $649.43, now $623.50, P/L -3.99%. 10% trailing stop (GTC) in place, stop level $586.70.
+- **What the bot did today:** No trades today. The one planned buy, GEV, was skipped at the open because it was down about 6% with no news to explain it, below the $810 skip level set in the morning plan. Tech was weak on a report that OpenAI's revenue stalled, which pulled GOOGL and META down; neither hit its -7% cut, so they were kept. AMGN (healthcare) rose.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 3 of 5 used (GOOGL, META, AMGN). The count resets Monday.
+- **Watch Monday (Dec 7):** META cut at $603.97 (-7%), about 3.1% below today's close. GOOGL cut at $275.50, about 3.4% below. AMGN cut at $448.27; tighten trail at about $554.31 (+15%). GEV stays on watch if it steadies and the order-outlook news still holds. Friday weekly review is due.
+
 ## 2026-12-03 daily-summary
 - **Equity:** $99,416.55. Change today: -$384.61 (-0.39%). Since Day 0 ($100,000.00): -$583.45 (-0.58%).
 - **Cash:** $70,842.67 (about 71% cash, 29% invested).
