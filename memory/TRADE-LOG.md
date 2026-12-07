@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-07 midday
+- 1:12 PM ET: market open. AMGN 20 @ $479.72 (-0.5% from $482.01 entry), GOOGL 33 @ $289.27 (-2.4% from $296.23), LLY 7 @ $1,426.12 (+0.3% from $1,422.45), META 15 @ $652.62 (+0.5% from $649.43, up 4.3% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, META $603.97) or the +15% tighten level. All four 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,287.00, META $593.20). News in the last 6 hours: LLY up on the retatrutide trial, META's Muse AI agent expanding to Europe, Google Wing drone deal with DoorDash, opinion and market-forecast pieces. No fraud, guidance cut or downgrade, so no closes. Today's only BUY-AT-OPEN (LLY) was already bought. Nothing needed doing; no orders placed.
+
 ## 2026-12-07 market-open
 - 9:36 AM ET: market open. AMGN 20 @ $484.56 (+0.5% from $482.01 entry), GOOGL 33 @ $290.82 (-1.8% from $296.23), META 15 @ $657.67 (+1.3% from $649.43, up 5% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, META $603.97) or the +15% tighten level. All three 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, META now $593.20). No stops to fix.
 - 9:36 AM ET: **BUY LLY 7 shares** (market). Re-check: quote $1,426.88, +0.2% vs Friday's close $1,423.51 (not chasing, below the $1,495 limit, far above the $1,325 planned stop). No safety-worry selloff in the morning headlines. Weekcount 0 of 5 before this buy. Size: 10% of $99,995 equity / $1,426.88 = 7 shares. **Filled 7 @ $1,422.45** (cost about $9,957; filled in two parts over ~2 minutes).
