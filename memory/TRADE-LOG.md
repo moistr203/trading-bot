@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-07 pre-market
+- 7:10 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51) and META 15 sh (stop $586.70) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-04 midday
 - 1:12 PM ET: market open. AMGN 20 @ $484.92 (+0.6% from $482.01 entry), GOOGL 33 @ $285.43 (-3.6% from $296.23), META 15 @ $628.66 (-3.2% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, META $603.97) or the +15% tighten level. All three 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, META $586.70). News in the last 6 hours: tech/AI weakness on the OpenAI revenue report, November jobs -6,000, a report that YouTube may open its ad inventory to outside platforms, opinion pieces. No fraud, guidance cut or downgrade, so no closes. GEV was skipped at open on purpose (failed its $810 condition), not "unable to buy", so no midday buy. Nothing needed doing; no orders placed. (A second news-tool run hit an SEC timeout; not retried.)
 

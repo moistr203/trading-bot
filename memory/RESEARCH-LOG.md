@@ -1,6 +1,26 @@
 # Research Log
 (newest at top)
 
+## 2026-12-07 pre-market
+**Market mood:** Mixed. Our three holdings are up pre-market (AMGN +0.8%, GOOGL +1.9%, META +1.3%). Big week for the Fed: **FOMC meets Dec 8-9, decision Wed Dec 9** (press conference), and **November CPI Thu Dec 10, 8:30 AM ET**. Broadcom earnings this week are a test for AI stocks. Bitcoin is still crashing on quantum-encryption fears. I could not find live futures numbers by web search. Sources: https://www.federalreserve.gov/newsevents/2026-December.htm , https://financecalendar.com/fed-information-calendar-december-2026 . 20-day averages (12/4 closes): **SPY 728.16 below** 734.15 (fell about 1.5% Friday); **Healthcare XLV 185.37 above** 184.24.
+
+**Risks to current positions:** None urgent. **AMGN** 20 sh, entry $482.01, ~$489 pre-market (+1.5%); cut $448.27; 10% GTC trail in place (stop $439.68). News: only an opinion piece on a possible MariTide setback. **GOOGL** 33 sh, entry $296.23, ~$290.68 (-1.9%); cut $275.50; trail in place (stop $271.51). News: Gemini Neon cost cut (good for margins), opinion pieces. **META** 15 sh, entry $649.43, ~$634.05 (-2.4%); cut $603.97; trail in place (stop $586.70). News: EU formally charged Meta over scam ads under the Digital Services Act (same issue already known since 12/3; possible fine, no direct earnings hit), opinion pieces. No `!` 8-Ks, no downgrades, no earnings soon. **No stops to fix.**
+
+**Scanner:** universe is 4 days old (kept). Daily scan: 5,914 charts fetched, 1,377 scanned (closes through 12/4). 342 matched; 300 were swing setups (184 breakout_20d, 36 bull_flag, 80 reclaim_ma20). Top 15 kept by dollar volume (skipping AMGN, held): PANW LLY CSCO NET BRK.B FTNT S PG INSM LSCC VZ TJX MCD AKAM PFE.
+
+**Ideas:**
+- **LLY (Eli Lilly)**, reclaimed the 20-day average (close $1,423.51 vs 20-day avg $1,400.31; +2.4% on 12/4). Catalyst (company press release, today 6:30 AM ET): Phase 3 **TRIUMPH-5** head-to-head trial: retatrutide gave **25.7% average weight loss vs 20.3% for Zepbound** at 80 weeks (863 adults with obesity; 28.9% vs 23.5% in people without diabetes). First drug to beat Zepbound head-to-head. Lilly plans to file for US approval. Sources: https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html , https://clinicaltrials.gov/study/NCT06662383 . Caution: topline only; I did not see safety numbers, and analysts worried about side effects in the earlier retatrutide trial (Oct). Earnings (SEC): Q3 revenue $24.40B +38.6% YoY, diluted EPS $7.22 +16.3% YoY. Last reported Oct 29; next earnings about early Feb, so no earnings conflict. Healthcare sector (we already hold AMGN, so this would be 2 healthcare names; no sector losing streak). XLV above its 20-day, SPY below.
+  Checklist: (1) specific company catalyst today ✅. (2) noted above. (3) must not be up >8% today (Friday close $1,423.51, so over $1,537 fails); check at open. (4) Plan: entry about $1,440, stop $1,325 (-8%, below the 20-day avg), target $1,670 (+16%, 2:1; UBS target $1,720, Guggenheim $1,553) ✅. (5) weekcount 0 of 5 ✅.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 6-7 shares),** only if it trades below about $1,495 (+5%) at the open. Skip if it gaps above that (chasing) or if it is falling on safety worries in the full data.
+- **AKAM** (+7.3% Friday, about +20% on the week): HSBC upgraded to Buy, target $163, on **Dec 4**; not today's news and already a big run. **PASS** (chasing). Source: https://goldesel.de/aktien/news/akamai-technologies-aktie-hsbc-stuft-nach-verschlusselungswarnung-auf-kaufen-hoch
+- **S (SentinelOne)** +20% Friday on earnings beat: chasing. **PASS.**
+- **PANW, NET, FTNT** (+8% FTNT), **CSCO, LSCC**: still the NSA encryption fear rally; no company-specific fresh news. **PASS.**
+- **VZ** (FCC approved copper landline retirement in 9 states): minor. **PASS.**
+- **BRK.B, PG, TJX, MCD, PFE, INSM** (pending buyout): opinion pieces or nothing new. **PASS.**
+
+**Today:** One BUY-AT-OPEN (LLY, 10% size, conditions above). Weekcount 0 of 5. If bought, 4 positions (~39% invested).
+**Tool notes:** Scanner, news and SEC facts tools worked (SEC feed did not time out today). WebFetch cannot reach finance.yahoo.com or thestreet.com (network allow-list), so stories were confirmed through web search results and the PR Newswire release. Futures numbers not available. Congress-trades tool skipped (optional).
+
 ## 2026-12-04 market-open
 - **GEV re-check: SKIP.** Opened $805.61 and traded down to about $787 (-6.4% vs $841.51 close), below the $810 skip level. Market only slightly down (SPY about -0.5%, XLI about -0.4%), so the drop is GEV-specific; no explaining headline found at 9:36 AM ET. Still above the planned $774 stop, but the pre-market condition was not met. Keep on WATCH: re-check next week if it steadies and the CEO order-outlook news still holds.
 
