@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-07 market-open
+- 9:36 AM ET: market open. AMGN 20 @ $484.56 (+0.5% from $482.01 entry), GOOGL 33 @ $290.82 (-1.8% from $296.23), META 15 @ $657.67 (+1.3% from $649.43, up 5% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, META $603.97) or the +15% tighten level. All three 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, META now $593.20). No stops to fix.
+- 9:36 AM ET: **BUY LLY 7 shares** (market). Re-check: quote $1,426.88, +0.2% vs Friday's close $1,423.51 (not chasing, below the $1,495 limit, far above the $1,325 planned stop). No safety-worry selloff in the morning headlines. Weekcount 0 of 5 before this buy. Size: 10% of $99,995 equity / $1,426.88 = 7 shares. **Filled 7 @ $1,422.45** (cost about $9,957; filled in two parts over ~2 minutes).
+  Reason: Phase 3 TRIUMPH-5: retatrutide beat Zepbound head-to-head (25.7% vs 20.3% weight loss), see 2026-12-07 research.
+  Plan: cut at -7% ($1,322.88) if the stop hasn't hit; target about $1,650 (+16%).
+- 9:38 AM ET: **TRAILING STOP LLY 7 shares, 10% GTC** placed (starts near $1,280 and rises with the price). Order accepted.
+
 ## 2026-12-07 pre-market
 - 7:10 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51) and META 15 sh (stop $586.70) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 

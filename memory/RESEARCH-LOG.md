@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-07 market-open
+- **LLY re-check: BOUGHT.** Quote $1,426.88 at 9:35 AM ET, +0.2% vs Friday (below the $1,495 limit, not up >8%, above the $1,325 stop). Morning headlines were positive follow-ups on the trial plus a William Blair note; no safety selloff. SPY $724.99 (still below its 20-day), XLV $185.99 (above). Bought 7 @ $1,422.45, 10% trailing stop placed.
+
 ## 2026-12-07 pre-market
 **Market mood:** Mixed. Our three holdings are up pre-market (AMGN +0.8%, GOOGL +1.9%, META +1.3%). Big week for the Fed: **FOMC meets Dec 8-9, decision Wed Dec 9** (press conference), and **November CPI Thu Dec 10, 8:30 AM ET**. Broadcom earnings this week are a test for AI stocks. Bitcoin is still crashing on quantum-encryption fears. I could not find live futures numbers by web search. Sources: https://www.federalreserve.gov/newsevents/2026-December.htm , https://financecalendar.com/fed-information-calendar-december-2026 . 20-day averages (12/4 closes): **SPY 728.16 below** 734.15 (fell about 1.5% Friday); **Healthcare XLV 185.37 above** 184.24.
 
