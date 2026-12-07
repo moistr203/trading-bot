@@ -1,6 +1,19 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-07 daily-summary
+- **Equity:** $99,770.05. Change today: +$417.02 (+0.42%). Since Day 0 ($100,000.00): -$229.95 (-0.23%).
+- **Cash:** $60,885.52 (about 61% cash, 39% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $481.26, P/L -0.16% (down 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **GOOGL** 33 shares, entry $296.23, now $288.15, P/L -2.73% (up 1.0% today). 10% trailing stop (GTC) in place, stop level $271.51.
+  - **LLY** 7 shares, entry $1,422.45, now $1,428.54, P/L +0.43%. 10% trailing stop (GTC) in place, stop level $1,287.00.
+  - **META** 15 shares, entry $649.43, now $650.04, P/L +0.09% (up 3.9% today). 10% trailing stop (GTC) in place, stop level $593.20.
+- **What the bot did today:** Bought 7 shares of LLY at the open ($1,422.45, about 10% of equity). Reason: Lilly's Phase 3 TRIUMPH-5 trial showed its new drug retatrutide beat Zepbound head-to-head on weight loss (25.7% vs 20.3%), and the stock opened calm (+0.2%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades: no position was near its -7% cut. META bounced back almost to break-even.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used (LLY).
+- **Watch tomorrow (Tue Dec 8):** Cut levels (-7%): AMGN $448.27, GOOGL $275.50 (about 4.4% below today's close, the closest), LLY $1,322.88, META $603.97. We now hold 2 healthcare (AMGN, LLY) and 2 communication (GOOGL, META) names, so the next buy should come from another sector. Big macro week: Fed meeting Dec 8-9 (decision Wed), November CPI Thu Dec 10, Broadcom earnings this week.
+
 ## 2026-12-04 daily-summary
 - **Equity:** $99,315.08. Change today: -$117.06 (-0.12%). Since Day 0 ($100,000.00): -$684.92 (-0.68%).
 - **Cash:** $70,842.66 (about 71% cash, 29% invested).
