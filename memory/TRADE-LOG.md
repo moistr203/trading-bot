@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-08 midday
+- 1:12 PM ET: market open. AMGN 20 @ $482.52 (+0.1% from $482.01 entry), GOOGL 33 @ $287.06 (-3.1% from $296.23), LLY 7 @ $1,429.07 (+0.5% from $1,422.45), MA 14 @ $674.97 (+0.3% from $672.80), META 15 @ $665.69 (+2.5% from $649.43, up 2.3% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, MA $625.70, META $603.97) or the +15% tighten level. All five 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,306.13, MA $608.98, META now $602.37). News in the last 6 hours: opinion pieces, a Meta data-center NDA story, follow-ups on Lilly's trial and buyback, "Mastercard hit a record" piece; a web search found no downgrade today. No fraud, guidance cut or downgrade, so no closes. Today's only BUY-AT-OPEN (MA) was already bought. Nothing needed doing; no orders placed.
+
 ## 2026-12-08 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $478.92 (-0.6% from $482.01 entry), GOOGL 33 @ $288.55 (-2.6% from $296.23), LLY 7 @ $1,434.44 (+0.8% from $1,422.45), META 15 @ $658.70 (+1.4% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, META $603.97) or the +15% tighten level. All four 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY now $1,302.08, META now $597.61). No stops to fix.
 - 9:36 AM ET: **BUY MA 14 shares** (market). Re-check: quote $672.91, -0.3% vs Monday's close $674.60 (inside the $660-$695 range, not chasing, far above the $621 planned stop). Only morning headline: a Yahoo piece "Mastercard working to keep a major credit card partner" (could not confirm details by web search; no downgrade or loss announced, price calm). Weekcount 1 of 5 before this buy. Size: 10% of $99,905 equity / $672.91 = 14 shares. **Filled 14 @ $672.80** (cost about $9,419).
