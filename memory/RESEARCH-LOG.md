@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-08 market-open
+- **MA re-check: BOUGHT.** Quote $672.91 at 9:35 AM ET, -0.3% vs Monday (inside the $660-$695 range, not up >8%, above the $621 stop). Morning headline "Mastercard (MA) is working to keep a major credit card partner" (Yahoo, https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html ) could not be confirmed by web search and the price did not react, so the plan stood. Bought 14 @ $672.80, 10% trailing stop placed. Now 5 positions, about 49% invested.
+
 ## 2026-12-08 pre-market
 **Market mood:** Cautious. Monday the Nasdaq fell on Nvidia's CEO controversy and an AI-slowdown warning, while some megacaps rose (META +4%). **FOMC decision Wed Dec 9** and **November CPI Thu Dec 10, 8:30 AM ET** are the big risks this week; Broadcom reports this week too. I could not find live futures numbers by web search. 20-day averages (12/7 closes): **SPY 721.09 below** 733.43; **Financials XLF 56.27 below** 56.96.
 

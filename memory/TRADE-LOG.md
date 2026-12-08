@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-08 market-open
+- 9:35 AM ET: market open. AMGN 20 @ $478.92 (-0.6% from $482.01 entry), GOOGL 33 @ $288.55 (-2.6% from $296.23), LLY 7 @ $1,434.44 (+0.8% from $1,422.45), META 15 @ $658.70 (+1.4% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, META $603.97) or the +15% tighten level. All four 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY now $1,302.08, META now $597.61). No stops to fix.
+- 9:36 AM ET: **BUY MA 14 shares** (market). Re-check: quote $672.91, -0.3% vs Monday's close $674.60 (inside the $660-$695 range, not chasing, far above the $621 planned stop). Only morning headline: a Yahoo piece "Mastercard working to keep a major credit card partner" (could not confirm details by web search; no downgrade or loss announced, price calm). Weekcount 1 of 5 before this buy. Size: 10% of $99,905 equity / $672.91 = 14 shares. **Filled 14 @ $672.80** (cost about $9,419).
+  Reason: TD Cowen named Mastercard its "Best Idea for 2027", target raised to $781 (see 2026-12-08 research).
+  Plan: cut at -7% ($625.70) if the stop hasn't hit; target about $783 (+16%).
+- 9:37 AM ET: **TRAILING STOP MA 14 shares, 10% GTC** placed (starts near $605.5 and rises with the price). Order accepted.
+
 ## 2026-12-08 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51), LLY 7 sh (stop $1,287.00) and META 15 sh (stop $593.20) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
