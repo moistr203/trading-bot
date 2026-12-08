@@ -1,6 +1,20 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-08 daily-summary
+- **Equity:** $99,830.08. Change today: +$64.84 (+0.06%). Since Day 0 ($100,000.00): -$169.92 (-0.17%).
+- **Cash:** $51,466.35 (about 52% cash, 48% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $481.51, P/L -0.10%. 10% trailing stop (GTC) in place, stop level $439.68.
+  - **GOOGL** 33 shares, entry $296.23, now $284.17, P/L -4.07% (down 1.2% today). 10% trailing stop (GTC) in place, stop level $271.51.
+  - **LLY** 7 shares, entry $1,422.45, now $1,424.10, P/L +0.12%. 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $677.43, P/L +0.69%. 10% trailing stop (GTC) in place, stop level $611.01.
+  - **META** 15 shares, entry $649.43, now $660.22, P/L +1.66% (up 1.5% today). 10% trailing stop (GTC) in place, stop level $602.37.
+- **What the bot did today:** Bought 14 shares of MA (Mastercard) at the open ($672.80, about 10% of equity). Reason: TD Cowen named Mastercard its "Best Idea for 2027" and raised its target to $781, and the stock opened calm (-0.3%), so it was not a chase. It also adds a new sector (Financials). A 10% trailing stop was placed right after the fill. No other trades: no position hit its -7% cut.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 2 of 5 used (LLY, MA).
+- **Watch tomorrow (Wed Dec 9):** GOOGL is the weakest: cut at $275.50 (-7%), only about 3.0% below today's close. Other cut levels: AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97. Fed rate decision Wednesday afternoon and CPI Thursday morning can swing the whole market. We now hold 5 of a max 6 positions (2 healthcare, 2 communication, 1 financials).
+
 ## 2026-12-07 daily-summary
 - **Equity:** $99,770.05. Change today: +$417.02 (+0.42%). Since Day 0 ($100,000.00): -$229.95 (-0.23%).
 - **Cash:** $60,885.52 (about 61% cash, 39% invested).

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T12:12-06:00",
+ "generated_at": "2026-12-08T15:10-06:00",
  "account": {
-  "equity": "100024.81",
+  "equity": "99828.3",
   "last_equity": "99765.24",
   "cash": "51466.35",
-  "long_market_value": "48558.46",
-  "buying_power": "151491.16",
+  "long_market_value": "48361.95",
+  "buying_power": "151294.65",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "482.47",
-   "market_value": "9649.4",
-   "pl": "9.2",
-   "pl_pct": 0.1,
+   "price": "481.51",
+   "market_value": "9630.2",
+   "pl": "-10",
+   "pl_pct": -0.1,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "287.09",
-   "market_value": "9473.97",
-   "pl": "-301.689993",
-   "pl_pct": -3.09,
+   "price": "284.14",
+   "market_value": "9376.62",
+   "pl": "-399.039993",
+   "pl_pct": -4.08,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1428.62",
-   "market_value": "10000.34",
-   "pl": "43.200003",
-   "pl_pct": 0.43,
+   "price": "1423.9726",
+   "market_value": "9967.8082",
+   "pl": "10.668203",
+   "pl_pct": 0.11,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,24 +55,24 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "675",
-   "market_value": "9450",
-   "pl": "30.839998",
-   "pl_pct": 0.33,
+   "price": "677.43",
+   "market_value": "9484.02",
+   "pl": "64.859998",
+   "pl_pct": 0.69,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "608.976"
+    "stop_price": "611.01"
    }
   },
   {
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "665.65",
-   "market_value": "9984.75",
-   "pl": "243.3",
-   "pl_pct": 2.5,
+   "price": "660.22",
+   "market_value": "9903.3",
+   "pl": "161.85",
+   "pl_pct": 1.66,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -87,7 +87,7 @@
    "type": "trailing_stop",
    "qty": "14",
    "trail_percent": "10",
-   "stop_price": "608.976",
+   "stop_price": "611.01",
    "status": "new",
    "submitted_at": "2026-12-08T14:36:25.542313Z"
   },
@@ -270,7 +270,7 @@
   },
   {
    "date": "2026-12-08",
-   "close": 723.86
+   "close": 724.57
   }
  ],
  "buys_this_week": 2,
@@ -280,7 +280,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-07 daily-summary\n- **Equity:** $99,770.05. Change today: +$417.02 (+0.42%). Since Day 0 ($100,000.00): -$229.95 (-0.23%).\n- **Cash:** $60,885.52 (about 61% cash, 39% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $481.26, P/L -0.16% (down 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **GOOGL** 33 shares, entry $296.23, now $288.15, P/L -2.73% (up 1.0% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **LLY** 7 shares, entry $1,422.45, now $1,428.54, P/L +0.43%. 10% trailing stop (GTC) in place, stop level $1,287.00.\n  - **META** 15 shares, entry $649.43, now $650.04, P/L +0.09% (up 3.9% today). 10% trailing stop (GTC) in place, stop level $593.20.\n- **What the bot did today:** Bought 7 shares of LLY at the open ($1,422.45, about 10% of equity). Reason: Lilly's Phase 3 TRIUMPH-5 trial showed its new drug retatrutide beat Zepbound head-to-head on weight loss (25.7% vs 20.3%), and the stock opened calm (+0.2%), so it was not a chase. A 10% trailing stop was placed right after the fill. No other trades: no position was near its -7% cut. META bounced back almost to break-even.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 1 of 5 used (LLY).\n- **Watch tomorrow (Tue Dec 8):** Cut levels (-7%): AMGN $448.27, GOOGL $275.50 (about 4.4% below today's close, the closest), LLY $1,322.88, META $603.97. We now hold 2 healthcare (AMGN, LLY) and 2 communication (GOOGL, META) names, so the next buy should come from another sector. Big macro week: Fed meeting Dec 8-9 (decision Wed), November CPI Thu Dec 10, Broadcom earnings this week.",
+  "daily_summary": "## 2026-12-08 daily-summary\n- **Equity:** $99,830.08. Change today: +$64.84 (+0.06%). Since Day 0 ($100,000.00): -$169.92 (-0.17%).\n- **Cash:** $51,466.35 (about 52% cash, 48% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $481.51, P/L -0.10%. 10% trailing stop (GTC) in place, stop level $439.68.\n  - **GOOGL** 33 shares, entry $296.23, now $284.17, P/L -4.07% (down 1.2% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **LLY** 7 shares, entry $1,422.45, now $1,424.10, P/L +0.12%. 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $677.43, P/L +0.69%. 10% trailing stop (GTC) in place, stop level $611.01.\n  - **META** 15 shares, entry $649.43, now $660.22, P/L +1.66% (up 1.5% today). 10% trailing stop (GTC) in place, stop level $602.37.\n- **What the bot did today:** Bought 14 shares of MA (Mastercard) at the open ($672.80, about 10% of equity). Reason: TD Cowen named Mastercard its \"Best Idea for 2027\" and raised its target to $781, and the stock opened calm (-0.3%), so it was not a chase. It also adds a new sector (Financials). A 10% trailing stop was placed right after the fill. No other trades: no position hit its -7% cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 2 of 5 used (LLY, MA).\n- **Watch tomorrow (Wed Dec 9):** GOOGL is the weakest: cut at $275.50 (-7%), only about 3.0% below today's close. Other cut levels: AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97. Fed rate decision Wednesday afternoon and CPI Thursday morning can swing the whole market. We now hold 5 of a max 6 positions (2 healthcare, 2 communication, 1 financials).",
   "research": "## 2026-12-08 market-open\n- **MA re-check: BOUGHT.** Quote $672.91 at 9:35 AM ET, -0.3% vs Monday (inside the $660-$695 range, not up >8%, above the $621 stop). Morning headline \"Mastercard (MA) is working to keep a major credit card partner\" (Yahoo, https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html ) could not be confirmed by web search and the price did not react, so the plan stood. Bought 14 @ $672.80, 10% trailing stop placed. Now 5 positions, about 49% invested.",
   "weekly_review": "## 2026-12-04 weekly-review\n**First full week with trades.** 3 buys (GOOGL, META, AMGN), 0 sells. All three are still open.\n\n- **Equity:** start of week $100,000.00 (Fri Nov 27 close), now $99,357.73. Change: **-$642.27 (-0.64%)**.\n- **SPY same week:** $728.86 (Nov 27 close) to $728.16 (Dec 4 close) = **-0.10%**. We lagged SPY by about 0.5 points, mostly because our two tech names (GOOGL, META) fell more than the market.\n- **Closed trades:** none. Nothing was sold and no stop was hit.\n- **Open trades (not yet closed, so not counted as wins/losses):**\n  - GOOGL: entry $296.23 (Dec 1), now $285.52, **-3.6%**. Catalyst: Jefferies Buy + Morgan Stanley buy list. So far wrong: tech sold off on the OpenAI revenue report.\n  - META: entry $649.43 (Dec 2), now $625.73, **-3.6%**. Catalyst: Scotiabank upgrade. So far wrong: hurt by the EU scam-ads finding and tech weakness.\n  - AMGN: entry $482.01 (Dec 3), now $485.35, **+0.7%**. Catalyst: Wells Fargo upgrade. So far right: healthcare held up.\n- **Win rate / average win / average loss:** n/a (0 closed trades).\n- **Rules broken / REFUSED messages:** none. Every buy got its 10% GTC trailing stop right after filling. No position reached the -7% cut or the +15% tighten level. Buys used: 3 of 5.\n- **Invested:** about 29% (target 75-85%). Below target because few ideas passed the checklist; the rules say never force a trade to hit it.\n- **Sector losing streaks:** none (no closed losses). No sectors paused. Watch: GOOGL and META are both Communication Services and both down about 3.6%. If both get stopped out, that sector is paused for 2 weeks.\n- **Skipped on purpose:** GEV (Dec 4) opened down about 6% with no explanation, below the $810 skip level, so it was not bought. That was the plan working.\n\n**Lessons:**\n1. Two of three buys were in the same sector (Communication: GOOGL, META), and they fell together. Spread new buys across different sectors so one bad sector day doesn't hit most of the portfolio.\n2. Analyst upgrades on giant tech stocks gave little lift while the whole tech group was selling off. When a sector is weak, an upgrade in a stronger sector (like AMGN in healthcare) has held up better.\n3. Pre-set \"skip if\" prices work. Writing the skip level in the morning (GEV below $810) made the open decision easy and kept the bot from buying an unexplained drop."
  }
