@@ -1,6 +1,25 @@
 # Research Log
 (newest at top)
 
+## 2026-12-08 pre-market
+**Market mood:** Cautious. Monday the Nasdaq fell on Nvidia's CEO controversy and an AI-slowdown warning, while some megacaps rose (META +4%). **FOMC decision Wed Dec 9** and **November CPI Thu Dec 10, 8:30 AM ET** are the big risks this week; Broadcom reports this week too. I could not find live futures numbers by web search. 20-day averages (12/7 closes): **SPY 721.09 below** 733.43; **Financials XLF 56.27 below** 56.96.
+
+**Risks to current positions:** None urgent. **AMGN** 20 sh, entry $482.01, ~$479 (-0.6%); cut $448.27; 10% GTC trail (stop $439.68). No company news. **GOOGL** 33 sh, entry $296.23, ~$290.40 (-2.0%); cut $275.50; trail (stop $271.51). News: opinion pieces only. **LLY** 7 sh, entry $1,422.45, ~$1,426.80 (+0.3%); cut $1,322.88; trail (stop $1,287.00). News is positive: $30B buyback and 15% dividend raise announced with the trial data. **META** 15 sh, entry $649.43, ~$659.75 (+1.6%); cut $603.97; trail (stop $593.20). News: Meta fighting a bid to revive a scam-ads lawsuit (old issue), opinion pieces. No `!` 8-Ks, no downgrades, no earnings soon. **No stops to fix.**
+
+**Scanner:** universe 1 day old (kept). Daily scan: 5,914 charts fetched, 1,418 scanned (closes through 12/7). 230 matched; 170 were swing setups (101 breakout_20d, 27 bull_flag, 42 reclaim_ma20). Top 15 kept by dollar volume (skipping META/GOOG, held): CSCO MOD MA V RBLX DIS VZ INSM REGN CMCSA PG S ABNB CHTR TGT.
+
+**Ideas:**
+- **MA (Mastercard)**, 20-day closing-high breakout (close $674.53 vs 20-day avg $655.53). Catalyst (analyst, Mon Dec 7): **TD Cowen named Mastercard its "Best Idea for 2027"**, kept Buy and raised its target to **$781 from $726** (about 16% upside), expecting 2026 growth headwinds to fade in 2027 (tokenization, value-added services, agentic commerce). Sources: https://coincodex.com/article/96603/15-upside-mastercard-stock-gets-781-price-target-and-buy-rating-from-td-cowen , https://es.investing.com/news/analyst-ratings/td-cowen-eleva-el-precio-objetivo-de-mastercard-a-781-dolares-93CH-3955653 . Earnings (SEC): Q3 revenue $9.81B +14.0% YoY, diluted EPS $5.28 +21.7% YoY; steady 14-17% growth for 6 quarters. Last reported Oct 29; next about late January, so no earnings conflict. **Financials sector: new for us** (we hold 2 healthcare, 2 communication). XLF and SPY are both below their 20-day averages (weak backdrop, noted, not required).
+  Checklist: (1) specific catalyst, analyst "best idea" + target raise, 12/7 ✅ (one day old, like GEV last week). (2) noted above. (3) closed +1.0% on 12/7; must not be up >8% today (check at open). (4) Plan: entry about $675, stop $621 (-8%, below the 20-day low $626), target $783 (+16%, 2:1, matches TD Cowen's $781) ✅. (5) weekcount 1 of 5 ✅.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 14 shares),** only if it trades between **$660 and $695** at the open. Skip above $695 (+3%, chasing a one-day-old note) or below $660 (the market is rejecting it). Caution: Fed Wed and CPI Thu can swing everything.
+- **MOD (Modine/Modexus)** +33% on reported Samsung $15B takeover talks: huge chase. **PASS.**
+- **RBLX** (BofA upgrade, +8%), **DIS** (Zacks "upgrade" and 33% dividend raise), **CHTR** (+6.5%, CEO comments/$2B cuts), **VZ** ($8B fiber/spectrum deals), **CMCSA** (2027 reset/split plan): all Communication Services; we already hold 2 names there (lesson 12/4: max two per sector). **PASS.**
+- **CSCO, S**: cybersecurity/NSA fear rally, no fresh company news. **PASS.**
+- **V, PG, TGT, ABNB, REGN, INSM**: opinion pieces or nothing new and specific. **PASS.**
+
+**Today:** One BUY-AT-OPEN (MA, 10% size, $660-$695 range). Weekcount 1 of 5. If bought, 5 positions (~49% invested).
+**Tool notes:** Scanner, news (with SEC) and SEC facts tools worked. Futures numbers not available by web search. Congress-trades tool skipped (optional).
+
 ## 2026-12-07 market-open
 - **LLY re-check: BOUGHT.** Quote $1,426.88 at 9:35 AM ET, +0.2% vs Friday (below the $1,495 limit, not up >8%, above the $1,325 stop). Morning headlines were positive follow-ups on the trial plus a William Blair note; no safety selloff. SPY $724.99 (still below its 20-day), XLV $185.99 (above). Bought 7 @ $1,422.45, 10% trailing stop placed.
 

@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-08 pre-market
+- 7:05 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51), LLY 7 sh (stop $1,287.00) and META 15 sh (stop $593.20) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-07 midday
 - 1:12 PM ET: market open. AMGN 20 @ $479.72 (-0.5% from $482.01 entry), GOOGL 33 @ $289.27 (-2.4% from $296.23), LLY 7 @ $1,426.12 (+0.3% from $1,422.45), META 15 @ $652.62 (+0.5% from $649.43, up 4.3% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, META $603.97) or the +15% tighten level. All four 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,287.00, META $593.20). News in the last 6 hours: LLY up on the retatrutide trial, META's Muse AI agent expanding to Europe, Google Wing drone deal with DoorDash, opinion and market-forecast pieces. No fraud, guidance cut or downgrade, so no closes. Today's only BUY-AT-OPEN (LLY) was already bought. Nothing needed doing; no orders placed.
 
