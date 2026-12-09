@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T06:07-06:00",
+ "generated_at": "2026-12-09T08:35-06:00",
  "account": {
-  "equity": "99732.44",
+  "equity": "99620.37",
   "last_equity": "99840.91",
   "cash": "51466.34",
-  "long_market_value": "48266.1",
-  "buying_power": "151198.78",
+  "long_market_value": "48154.03",
+  "buying_power": "151086.71",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "481.13",
-   "market_value": "9622.6",
-   "pl": "-17.6",
-   "pl_pct": -0.18,
+   "price": "480.75",
+   "market_value": "9615",
+   "pl": "-25.2",
+   "pl_pct": -0.26,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "282.81",
-   "market_value": "9332.73",
-   "pl": "-442.929993",
-   "pl_pct": -4.53,
+   "price": "284.185",
+   "market_value": "9378.105",
+   "pl": "-397.554993",
+   "pl_pct": -4.07,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1429.5",
-   "market_value": "10006.5",
-   "pl": "49.360003",
-   "pl_pct": 0.5,
+   "price": "1408.31",
+   "market_value": "9858.17",
+   "pl": "-98.969997",
+   "pl_pct": -0.99,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "677.68",
-   "market_value": "9487.52",
-   "pl": "68.359998",
-   "pl_pct": 0.73,
+   "price": "674.4",
+   "market_value": "9441.6",
+   "pl": "22.439998",
+   "pl_pct": 0.24,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "654.45",
-   "market_value": "9816.75",
-   "pl": "75.3",
-   "pl_pct": 0.77,
+   "price": "657.41",
+   "market_value": "9861.15",
+   "pl": "119.7",
+   "pl_pct": 1.23,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -275,6 +275,10 @@
   {
    "date": "2026-12-08",
    "close": 724.57
+  },
+  {
+   "date": "2026-12-09",
+   "close": 724.22
   }
  ],
  "buys_this_week": 2,

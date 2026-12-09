@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-09 market-open
+- 9:36 AM ET: market open (Fed decision day). AMGN 20 @ $480.75 (-0.3% from $482.01 entry), GOOGL 33 @ $284.21 (-4.1% from $296.23), LLY 7 @ $1,408.31 (-1.0% from $1,422.45), MA 14 @ $674.41 (+0.2% from $672.80), META 15 @ $657.45 (+1.2% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, MA $625.70, META $603.97) or the +15% tighten level. All five 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,306.13, MA $611.01, META $602.37). No stops to fix. No BUY-AT-OPEN in today's research. No orders placed.
+
 ## 2026-12-09 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $611.01) and META 15 sh (stop $602.37) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
