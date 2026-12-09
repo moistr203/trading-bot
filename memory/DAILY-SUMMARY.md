@@ -1,6 +1,20 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-09 daily-summary
+- **Equity:** $99,488.83. Change today: -$352.08 (-0.35%). Since Day 0 ($100,000.00): -$511.17 (-0.51%).
+- **Cash:** $51,466.34 (about 52% cash, 48% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $481.40, P/L -0.13%. 10% trailing stop (GTC) in place, stop level $439.68.
+  - **GOOGL** 33 shares, entry $296.23, now $282.16, P/L -4.75% (down 0.8% today). 10% trailing stop (GTC) in place, stop level $271.51.
+  - **LLY** 7 shares, entry $1,422.45, now $1,408.98, P/L -0.95% (down 1.1% today). 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $676.70, P/L +0.58%. 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $649.77, P/L +0.05% (down 1.6% today). 10% trailing stop (GTC) in place, stop level $602.37.
+- **What the bot did today:** No trades today. It was Fed decision day, the morning research found no confirmed fresh catalyst worth buying, and no position hit its -7% cut. A small down day across all five names except AMGN.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 2 of 5 used (LLY, MA).
+- **Watch tomorrow (Thu Dec 10):** November CPI at 8:30 AM ET can move the whole market. GOOGL is the weakest: cut at $275.50 (-7%), only about 2.4% below today's close. Other cut levels: AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97. We hold 5 of a max 6 positions.
+
 ## 2026-12-08 daily-summary
 - **Equity:** $99,830.08. Change today: +$64.84 (+0.06%). Since Day 0 ($100,000.00): -$169.92 (-0.17%).
 - **Cash:** $51,466.35 (about 52% cash, 48% invested).
