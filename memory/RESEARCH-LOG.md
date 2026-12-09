@@ -1,6 +1,27 @@
 # Research Log
 (newest at top)
 
+## 2026-12-09 pre-market
+**Market mood:** Cautious. **Fed rate decision today (Wed) at 2 PM ET** and **November CPI tomorrow (Thu) 8:30 AM ET**. Headlines say Dow futures are slightly lower before the Fed; AI chip stocks have been weak while Meta/cybersecurity names rose. I could not find exact futures numbers by web search. 20-day averages (12/8 closes): **SPY 724.57 below** 732.03; **Communication XLC 111.75 above** 107.15.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops).
+- **GOOGL** 33 sh, entry $296.23, ~$282.66 pre-market (-4.6%). **Closest to the -7% cut at $275.50 (about 2.5% away).** News: opinion pieces and product news (Nano Banana 3); no downgrade. Market-open/midday should watch the cut level closely, especially after the Fed.
+- **META** 15 sh, entry $649.43, ~$654 pre-market (+0.8%). News: the EU General Court today upheld the 2023 EU ban on Meta using personal data for behavioral ads without a proper legal basis (case T-8/24). Meta says it covers the old setup before Nov 2023, not its current consent model, and may appeal. Sources: https://thenextweb.com/news/meta-loses-eu-court-targeted-advertising-ban , https://eulawlive.com/general-court-upholds-edpb-decision-imposing-ban-on-personal-datas-use-by-meta-for-behavioural-advertising/ . Also a `!` 8-K (Dec 8): CTO Andrew Bosworth stays CTO but is no longer a designated SEC "officer" (paperwork change, not a departure). Source: https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm . Legal risk to watch, not a reason to sell.
+- **AMGN** 20 sh, ~$481 (-0.2%): declared its Q1 2027 dividend (routine). **LLY** 7 sh, ~$1,430 (+0.5%): Lilly-backed Epana raised $118M (minor). **MA** 14 sh, ~$678 (+0.7%): recent 15% dividend raise (positive). No earnings due soon for any holding.
+
+**Scanner:** universe 2 days old (kept). Daily scan: 5,914 charts fetched, 1,378 scanned (closes through 12/8). 310 matched; 251 were swing setups (133 breakout_20d, 37 bull_flag, 81 reclaim_ma20). Top 15 kept by dollar volume (skipping META/MA, held): AAPL AMZN APP PANW CSCO PLTR IBM V FTNT SNOW SKHY DIS XOM KO ABBV.
+
+**Ideas:**
+- **IBM** (+6.8% Monday, 20-day breakout): the move is still the post-quantum security theme from the Dec 3 NSA warning plus "Quantum Day" on Dec 10. A headline said RBC raised its target, but I could not confirm it (stocktwits not reachable, web search found no new RBC note). No confirmed fresh company catalyst, and the stock is extended. **PASS** (re-check after Quantum Day if there is real news). Source: https://journalarta.com/en/2026/12/07/ibm-post-quantum-push-valuation-debate/
+- **V (Visa)**: headline about CEO saying US payment volume is up 10%; could not confirm the event or anything new (10% growth was already said in September). We already hold MA in the same sector. **PASS.**
+- **APP** (+11%), **FTNT** (+9.6%), **CSCO** (+5.8%), **SNOW** (+5.6%, new CFO; guidance raise was last week), **PANW**, **PLTR**: chasing or no fresh specific catalyst. Burry reported short on cybersecurity names. **PASS.**
+- **SKHY**: Samsung buying Modexus is not SK hynix news. **PASS.**
+- **DIS**: Communication Services, we already hold 2 names there. **PASS.**
+- **AAPL, AMZN, XOM, KO, ABBV**: opinion pieces only. **PASS.**
+
+**Today:** No BUY-AT-OPEN. Doing nothing is fine on Fed day. Weekcount 2 of 5. Watch GOOGL's $275.50 cut level.
+**Tool notes:** Scanner, news (with SEC) worked. WebFetch could not reach stocktwits.com, cryptobriefing.com or marketbeat.com (network allow-list). Futures numbers not available. Congress-trades tool skipped (optional).
+
 ## 2026-12-08 market-open
 - **MA re-check: BOUGHT.** Quote $672.91 at 9:35 AM ET, -0.3% vs Monday (inside the $660-$695 range, not up >8%, above the $621 stop). Morning headline "Mastercard (MA) is working to keep a major credit card partner" (Yahoo, https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html ) could not be confirmed by web search and the price did not react, so the plan stood. Bought 14 @ $672.80, 10% trailing stop placed. Now 5 positions, about 49% invested.
 
