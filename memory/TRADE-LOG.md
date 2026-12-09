@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-09 midday
+- 1:12 PM ET: market open (Fed decision at 2 PM ET). AMGN 20 @ $481.70 (-0.1% from $482.01 entry), GOOGL 33 @ $281.02 (-5.1% from $296.23), LLY 7 @ $1,413.50 (-0.6% from $1,422.45), MA 14 @ $678.17 (+0.8% from $672.80), META 15 @ $648.22 (-0.2% from $649.43, down 1.9% today). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, MA $625.70, META $603.97) or the +15% tighten level. GOOGL is closest, about 2% above its cut. All five 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,306.13, MA now $613.38, META $602.37). News in the last 6 hours: META headlines on UK regulator scrutiny of blocking rival AI bots on WhatsApp and yesterday's EU court ruling (legal risk to watch; the web search could not confirm the UK probe), GOOGL quantum-computing news and a rejected Belgian data-centre permit, and opinion pieces on LLY. A web search found no GOOGL downgrade today. No fraud, guidance cut or downgrade, so no closes. No BUY-AT-OPEN in today's research. Nothing needed doing; no orders placed.
+
 ## 2026-12-09 market-open
 - 9:36 AM ET: market open (Fed decision day). AMGN 20 @ $480.75 (-0.3% from $482.01 entry), GOOGL 33 @ $284.21 (-4.1% from $296.23), LLY 7 @ $1,408.31 (-1.0% from $1,422.45), MA 14 @ $674.41 (+0.2% from $672.80), META 15 @ $657.45 (+1.2% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, MA $625.70, META $603.97) or the +15% tighten level. All five 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,306.13, MA $611.01, META $602.37). No stops to fix. No BUY-AT-OPEN in today's research. No orders placed.
 
