@@ -1,6 +1,22 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-10 daily-summary
+- **Equity:** $98,287.25. Change today: -$1,236.49 (-1.24%). Since Day 0 ($100,000.00): -$1,712.75 (-1.71%).
+- **Cash:** $50,528.01 (about 51% cash, 49% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $471.67, P/L -2.15% (down 2.1% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **LLY** 7 shares, entry $1,422.45, now $1,371.11, P/L -3.61% (down 2.6% today). 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $663.34, P/L -1.41% (down 2.0% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $646.75, P/L -0.41%. 10% trailing stop (GTC) in place, stop level $606.08.
+  - **SNPS** 22 shares, entry $450.98, now $442.73, P/L -1.83%. 10% trailing stop (GTC) in place, stop level $414.90.
+- **What the bot did today:**
+  - Bought 22 shares of SNPS (Synopsys) at the open ($450.98, about 10% of equity). Reason: strong earnings (revenue +16%, record ~$14B backlog, next-year guidance above estimates), and the stock opened calm after CPI, so it was not a chase. A 10% trailing stop was placed right after.
+  - Sold all 33 GOOGL at midday ($272.22) for a loss of about $792 (-8.1%). Reason: the market sold off hard (rate-hike worries after Wednesday's Fed hike) and GOOGL fell below its -7% cut level ($275.50). The rule says cut there even if the trailing stop has not hit yet.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 3 of 5 used (LLY, MA, SNPS).
+- **Watch tomorrow (Fri Dec 11):** Broad sell-off day; all five names are red. LLY is closest to its cut: $1,322.88 (-7%), about 3.5% below today's close. Other cut levels: AMGN $448.27 (~5% below), MA $625.70, META $603.97, SNPS $419.41. We hold 5 of 6 positions. Friday weekly review is due.
+
 ## 2026-12-09 daily-summary
 - **Equity:** $99,488.83. Change today: -$352.08 (-0.35%). Since Day 0 ($100,000.00): -$511.17 (-0.51%).
 - **Cash:** $51,466.34 (about 52% cash, 48% invested).

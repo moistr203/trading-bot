@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T12:13-06:00",
+ "generated_at": "2026-12-10T15:10-06:00",
  "account": {
-  "equity": "98428.85",
+  "equity": "98287.25",
   "last_equity": "99523.74",
   "cash": "50528.01",
-  "long_market_value": "47900.84",
-  "buying_power": "148956.86",
+  "long_market_value": "47759.24",
+  "buying_power": "148815.26",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "472.275",
-   "market_value": "9445.5",
-   "pl": "-194.7",
-   "pl_pct": -2.02,
+   "price": "471.67",
+   "market_value": "9433.4",
+   "pl": "-206.8",
+   "pl_pct": -2.15,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1378.68",
-   "market_value": "9650.76",
-   "pl": "-306.379997",
-   "pl_pct": -3.08,
+   "price": "1371.11",
+   "market_value": "9597.77",
+   "pl": "-359.369997",
+   "pl_pct": -3.61,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "664.655",
-   "market_value": "9305.17",
-   "pl": "-113.990002",
-   "pl_pct": -1.21,
+   "price": "663.34",
+   "market_value": "9286.76",
+   "pl": "-132.400002",
+   "pl_pct": -1.41,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "645.72",
-   "market_value": "9685.8",
-   "pl": "-55.65",
-   "pl_pct": -0.57,
+   "price": "646.75",
+   "market_value": "9701.25",
+   "pl": "-40.2",
+   "pl_pct": -0.41,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "446.21",
-   "market_value": "9816.62",
-   "pl": "-104.94",
-   "pl_pct": -1.06,
+   "price": "442.73",
+   "market_value": "9740.06",
+   "pl": "-181.5",
+   "pl_pct": -1.83,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -319,7 +319,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 706.805
+   "close": 703.47
   }
  ],
  "buys_this_week": 3,
@@ -329,7 +329,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-09 daily-summary\n- **Equity:** $99,488.83. Change today: -$352.08 (-0.35%). Since Day 0 ($100,000.00): -$511.17 (-0.51%).\n- **Cash:** $51,466.34 (about 52% cash, 48% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $481.40, P/L -0.13%. 10% trailing stop (GTC) in place, stop level $439.68.\n  - **GOOGL** 33 shares, entry $296.23, now $282.16, P/L -4.75% (down 0.8% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **LLY** 7 shares, entry $1,422.45, now $1,408.98, P/L -0.95% (down 1.1% today). 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $676.70, P/L +0.58%. 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $649.77, P/L +0.05% (down 1.6% today). 10% trailing stop (GTC) in place, stop level $602.37.\n- **What the bot did today:** No trades today. It was Fed decision day, the morning research found no confirmed fresh catalyst worth buying, and no position hit its -7% cut. A small down day across all five names except AMGN.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 2 of 5 used (LLY, MA).\n- **Watch tomorrow (Thu Dec 10):** November CPI at 8:30 AM ET can move the whole market. GOOGL is the weakest: cut at $275.50 (-7%), only about 2.4% below today's close. Other cut levels: AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97. We hold 5 of a max 6 positions.",
+  "daily_summary": "## 2026-12-10 daily-summary\n- **Equity:** $98,287.25. Change today: -$1,236.49 (-1.24%). Since Day 0 ($100,000.00): -$1,712.75 (-1.71%).\n- **Cash:** $50,528.01 (about 51% cash, 49% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $471.67, P/L -2.15% (down 2.1% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **LLY** 7 shares, entry $1,422.45, now $1,371.11, P/L -3.61% (down 2.6% today). 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $663.34, P/L -1.41% (down 2.0% today). 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $646.75, P/L -0.41%. 10% trailing stop (GTC) in place, stop level $606.08.\n  - **SNPS** 22 shares, entry $450.98, now $442.73, P/L -1.83%. 10% trailing stop (GTC) in place, stop level $414.90.\n- **What the bot did today:**\n  - Bought 22 shares of SNPS (Synopsys) at the open ($450.98, about 10% of equity). Reason: strong earnings (revenue +16%, record ~$14B backlog, next-year guidance above estimates), and the stock opened calm after CPI, so it was not a chase. A 10% trailing stop was placed right after.\n  - Sold all 33 GOOGL at midday ($272.22) for a loss of about $792 (-8.1%). Reason: the market sold off hard (rate-hike worries after Wednesday's Fed hike) and GOOGL fell below its -7% cut level ($275.50). The rule says cut there even if the trailing stop has not hit yet.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 3 of 5 used (LLY, MA, SNPS).\n- **Watch tomorrow (Fri Dec 11):** Broad sell-off day; all five names are red. LLY is closest to its cut: $1,322.88 (-7%), about 3.5% below today's close. Other cut levels: AMGN $448.27 (~5% below), MA $625.70, META $603.97, SNPS $419.41. We hold 5 of 6 positions. Friday weekly review is due.",
   "research": "## 2026-12-10 market-open\n- **SNPS re-check: BOUGHT.** Quote $450.06 at 9:35 AM ET, -1.6% vs Wednesday (inside the $440-$470 range, not up >8%, above the $420 stop). SPY -0.4% after CPI, inside the \"not down more than 1%\" condition. Bought 22 @ $450.98, 10% trailing stop placed. Now 6 of 6 positions (full), about 58% invested.",
   "weekly_review": "## 2026-12-04 weekly-review\n**First full week with trades.** 3 buys (GOOGL, META, AMGN), 0 sells. All three are still open.\n\n- **Equity:** start of week $100,000.00 (Fri Nov 27 close), now $99,357.73. Change: **-$642.27 (-0.64%)**.\n- **SPY same week:** $728.86 (Nov 27 close) to $728.16 (Dec 4 close) = **-0.10%**. We lagged SPY by about 0.5 points, mostly because our two tech names (GOOGL, META) fell more than the market.\n- **Closed trades:** none. Nothing was sold and no stop was hit.\n- **Open trades (not yet closed, so not counted as wins/losses):**\n  - GOOGL: entry $296.23 (Dec 1), now $285.52, **-3.6%**. Catalyst: Jefferies Buy + Morgan Stanley buy list. So far wrong: tech sold off on the OpenAI revenue report.\n  - META: entry $649.43 (Dec 2), now $625.73, **-3.6%**. Catalyst: Scotiabank upgrade. So far wrong: hurt by the EU scam-ads finding and tech weakness.\n  - AMGN: entry $482.01 (Dec 3), now $485.35, **+0.7%**. Catalyst: Wells Fargo upgrade. So far right: healthcare held up.\n- **Win rate / average win / average loss:** n/a (0 closed trades).\n- **Rules broken / REFUSED messages:** none. Every buy got its 10% GTC trailing stop right after filling. No position reached the -7% cut or the +15% tighten level. Buys used: 3 of 5.\n- **Invested:** about 29% (target 75-85%). Below target because few ideas passed the checklist; the rules say never force a trade to hit it.\n- **Sector losing streaks:** none (no closed losses). No sectors paused. Watch: GOOGL and META are both Communication Services and both down about 3.6%. If both get stopped out, that sector is paused for 2 weeks.\n- **Skipped on purpose:** GEV (Dec 4) opened down about 6% with no explanation, below the $810 skip level, so it was not bought. That was the plan working.\n\n**Lessons:**\n1. Two of three buys were in the same sector (Communication: GOOGL, META), and they fell together. Spread new buys across different sectors so one bad sector day doesn't hit most of the portfolio.\n2. Analyst upgrades on giant tech stocks gave little lift while the whole tech group was selling off. When a sector is weak, an upgrade in a stronger sector (like AMGN in healthcare) has held up better.\n3. Pre-set \"skip if\" prices work. Writing the skip level in the morning (GEV below $810) made the open decision easy and kept the bot from buying an unexplained drop."
  }
