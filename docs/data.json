@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T08:36-06:00",
+ "generated_at": "2026-12-10T12:13-06:00",
  "account": {
-  "equity": "99468.56",
+  "equity": "98428.85",
   "last_equity": "99523.74",
-  "cash": "41544.78",
-  "long_market_value": "57923.78",
-  "buying_power": "141013.34",
+  "cash": "50528.01",
+  "long_market_value": "47900.84",
+  "buying_power": "148956.86",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "478.485",
-   "market_value": "9569.7",
-   "pl": "-70.5",
-   "pl_pct": -0.73,
+   "price": "472.275",
+   "market_value": "9445.5",
+   "pl": "-194.7",
+   "pl_pct": -2.02,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -24,27 +24,13 @@
    }
   },
   {
-   "symbol": "GOOGL",
-   "qty": "33",
-   "avg_entry": "296.232121",
-   "price": "279.82",
-   "market_value": "9234.06",
-   "pl": "-541.599993",
-   "pl_pct": -5.54,
-   "stop": {
-    "type": "trailing_stop",
-    "trail_percent": "10",
-    "stop_price": "271.512"
-   }
-  },
-  {
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1400.3801",
-   "market_value": "9802.6607",
-   "pl": "-154.479297",
-   "pl_pct": -1.55,
+   "price": "1378.68",
+   "market_value": "9650.76",
+   "pl": "-306.379997",
+   "pl_pct": -3.08,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +41,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "672.66",
-   "market_value": "9417.24",
-   "pl": "-1.920002",
-   "pl_pct": -0.02,
+   "price": "664.655",
+   "market_value": "9305.17",
+   "pl": "-113.990002",
+   "pl_pct": -1.21,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,28 +55,28 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "662.52",
-   "market_value": "9937.8",
-   "pl": "196.35",
-   "pl_pct": 2.02,
+   "price": "645.72",
+   "market_value": "9685.8",
+   "pl": "-55.65",
+   "pl_pct": -0.57,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "602.36991"
+    "stop_price": "606.078"
    }
   },
   {
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "452.44",
-   "market_value": "9953.68",
-   "pl": "32.12",
-   "pl_pct": 0.32,
+   "price": "446.21",
+   "market_value": "9816.62",
+   "pl": "-104.94",
+   "pl_pct": -1.06,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "407.385"
+    "stop_price": "414.9"
    }
   }
  ],
@@ -101,7 +87,7 @@
    "type": "trailing_stop",
    "qty": "22",
    "trail_percent": "10",
-   "stop_price": "407.385",
+   "stop_price": "414.9",
    "status": "new",
    "submitted_at": "2026-12-10T14:35:58.121664Z"
   },
@@ -141,22 +127,23 @@
    "type": "trailing_stop",
    "qty": "15",
    "trail_percent": "10",
-   "stop_price": "602.36991",
+   "stop_price": "606.078",
    "status": "new",
    "submitted_at": "2026-12-02T14:36:15.835898Z"
-  },
-  {
-   "symbol": "GOOGL",
-   "side": "sell",
-   "type": "trailing_stop",
-   "qty": "33",
-   "trail_percent": "10",
-   "stop_price": "271.512",
-   "status": "new",
-   "submitted_at": "2026-12-01T14:37:31.918818Z"
   }
  ],
  "recent_orders": [
+  {
+   "symbol": "GOOGL",
+   "side": "sell",
+   "type": "market",
+   "qty": "33",
+   "filled_qty": "33",
+   "filled_avg_price": "272.219091",
+   "status": "filled",
+   "filled_at": "2026-12-10T18:12:21.683154Z",
+   "submitted_at": "2026-12-10T18:12:19.79684Z"
+  },
   {
    "symbol": "SNPS",
    "side": "buy",
@@ -211,6 +198,17 @@
    "status": "filled",
    "filled_at": "2026-12-02T14:36:02.196154Z",
    "submitted_at": "2026-12-02T14:35:59.115528Z"
+  },
+  {
+   "symbol": "GOOGL",
+   "side": "sell",
+   "type": "trailing_stop",
+   "qty": "33",
+   "filled_qty": "0",
+   "filled_avg_price": null,
+   "status": "canceled",
+   "filled_at": null,
+   "submitted_at": "2026-12-01T14:37:31.918818Z"
   },
   {
    "symbol": "GOOGL",
@@ -321,7 +319,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 721.395
+   "close": 706.805
   }
  ],
  "buys_this_week": 3,
