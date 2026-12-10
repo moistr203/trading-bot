@@ -1,6 +1,28 @@
 # Research Log
 (newest at top)
 
+## 2026-12-10 pre-market
+**Market mood:** Nervous. Headlines say the Fed **raised rates 25 bps yesterday** with a hawkish tone ("Stocks Stabilize After Hawkish Fed Raises Interest Rates", Kiplinger: https://www.kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today ). **November CPI today 8:30 AM ET** can swing everything. Dow futures lower after Nvidia's 10-Q; Broadcom earnings were strong (Yahoo/IBD headline). I could not find exact futures numbers. 20-day averages (12/9 closes): **SPY 724.61 below** 730.76; **Tech XLK 160.77 below** 162.61.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops).
+- **GOOGL** 33 sh, entry $296.23, ~$281.08 (-5.1%). **Closest to the -7% cut at $275.50 (about 2% away).** News: product/energy deals and opinion pieces, no downgrade. Market-open/midday: watch the cut level closely after CPI.
+- **META** 15 sh, ~$655 (+0.9%). News: UK competition probe over limits on rival AI assistants in WhatsApp (https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702 ) and an EU court rejecting Meta's challenge to information requests. Legal risk to watch, not a sell reason.
+- **AMGN** ~$478 (-0.8%), **LLY** ~$1,406.50 (-1.1%), **MA** ~$674 (+0.2%; news: EU deal on a digital euro, long-term issue). No earnings due soon for any holding.
+
+**Scanner:** universe 1 day old (kept). Daily scan: 5,914 charts fetched, 1,475 scanned (closes through 12/9). 376 matched; 317 were swing setups (114 breakout_20d, 57 bull_flag, 146 reclaim_ma20). Top 15 kept by dollar volume: MU SPCX MOD PANW CSCO PLTR MRVL V APP SNPS LITE HOOD MRNA NU DIS.
+
+**Ideas:**
+- **SNPS (Synopsys)**, reclaimed the 20-day average (close $457.18, +9% on 12/9). Catalyst (earnings, released Dec 8 after the close, company 8-K): record Q4 revenue **$2.612B vs $2.255B (+16% YoY)**, non-GAAP EPS **$4.42 vs $2.90**, record backlog **~$14B (up >$3B in the quarter)**, FY2027 revenue guide **$11.10-11.20B vs ~$10.73B consensus** (Benzinga). Caution: GAAP EPS fell to $0.84 from $2.39 (Ansys deal costs/amortization). Source: https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm . SEC facts: Q3 revenue +42% YoY, EPS +89%. Just reported, so next earnings ~late Feb: no conflict. Tech sector: we hold no tech names (no sector streak). XLK and SPY both below their 20-day averages (noted, not required). Following the DLTR lesson: day 2 after the earnings jump, look for a calm entry instead of chasing day 1.
+  Checklist: (1) earnings catalyst, confirmed in the 8-K ✅ (two days old). (2) noted above. (3) Pre-market ~$457, flat; must not be up >8% today (check at open). (4) Plan: entry about $457, stop $420 (-8%, at the pre-earnings close $419.48), target $530 (+16%, 2:1) ✅. (5) weekcount 2 of 5 ✅.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 21 shares),** only if SNPS trades between **$440 and $470** at the open AND SPY is not down more than 1% after CPI. Skip above $470 (chasing) or below $440 (earnings pop fading). This would be position 6 of 6.
+- **CSCO** (+3%, RSI 73): the $9B hyperscale AI target is from the Nov 12 earnings, nothing new. **PASS.** Source: https://www.networkworld.com/article/4248551/cisco-forecasts-9-billion-in-ai-infrastructure-revenue-in-fy27.html
+- **MU** (+11% on CHIPS Act buyback limit expiring; earnings Dec 17), **NU** (+8.5% on $2B buyback; Financials, we hold MA), **LITE/MRVL** (old Lumentum deal news): chasing or not fresh. **PASS.**
+- **MOD**: Samsung cash takeover at $267.35/share; it is a merger-arbitrage stock now. **PASS.**
+- **SPCX, PANW, PLTR, V, APP, HOOD, MRNA, DIS**: opinion pieces or no fresh specific catalyst. **PASS.**
+
+**Today:** One BUY-AT-OPEN (SNPS, 10% size, $440-$470 range, only if the market holds up after CPI). Weekcount 2 of 5.
+**Tool notes:** Scanner and SEC facts worked. News tool on the top 15 hit an SEC timeout, so it ran once with `--no-sec` (headlines only). WebFetch could not reach finance.yahoo.com or marketbeat.com (network allow-list); used web search and the SEC 8-K instead. Congress-trades tool skipped (optional).
+
 ## 2026-12-09 pre-market
 **Market mood:** Cautious. **Fed rate decision today (Wed) at 2 PM ET** and **November CPI tomorrow (Thu) 8:30 AM ET**. Headlines say Dow futures are slightly lower before the Fed; AI chip stocks have been weak while Meta/cybersecurity names rose. I could not find exact futures numbers by web search. 20-day averages (12/8 closes): **SPY 724.57 below** 732.03; **Communication XLC 111.75 above** 107.15.
 

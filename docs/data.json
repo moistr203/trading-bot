@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:10-06:00",
+ "generated_at": "2026-12-10T06:07-06:00",
  "account": {
-  "equity": "99486.03",
-  "last_equity": "99840.91",
+  "equity": "99395.28",
+  "last_equity": "99523.74",
   "cash": "51466.34",
-  "long_market_value": "48019.69",
-  "buying_power": "150952.37",
+  "long_market_value": "47928.94",
+  "buying_power": "150861.62",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "481.4",
-   "market_value": "9628",
-   "pl": "-12.2",
-   "pl_pct": -0.13,
+   "price": "478.11",
+   "market_value": "9562.2",
+   "pl": "-78",
+   "pl_pct": -0.81,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "GOOGL",
    "qty": "33",
    "avg_entry": "296.232121",
-   "price": "282.16",
-   "market_value": "9311.28",
-   "pl": "-464.379993",
-   "pl_pct": -4.75,
+   "price": "280.89",
+   "market_value": "9269.37",
+   "pl": "-506.289993",
+   "pl_pct": -5.18,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1408.58",
-   "market_value": "9860.06",
-   "pl": "-97.079997",
-   "pl_pct": -0.97,
+   "price": "1406.16",
+   "market_value": "9843.12",
+   "pl": "-114.019997",
+   "pl_pct": -1.15,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "676.7",
-   "market_value": "9473.8",
-   "pl": "54.639998",
-   "pl_pct": 0.58,
+   "price": "674",
+   "market_value": "9436",
+   "pl": "16.839998",
+   "pl_pct": 0.18,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "649.77",
-   "market_value": "9746.55",
-   "pl": "5.1",
-   "pl_pct": 0.05,
+   "price": "654.55",
+   "market_value": "9818.25",
+   "pl": "76.8",
+   "pl_pct": 0.79,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -233,6 +233,10 @@
   {
    "date": "2026-12-09",
    "equity": 99840.91
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 99523.74
   }
  ],
  "spy_history": [
@@ -289,7 +293,7 @@
  },
  "latest": {
   "daily_summary": "## 2026-12-09 daily-summary\n- **Equity:** $99,488.83. Change today: -$352.08 (-0.35%). Since Day 0 ($100,000.00): -$511.17 (-0.51%).\n- **Cash:** $51,466.34 (about 52% cash, 48% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $481.40, P/L -0.13%. 10% trailing stop (GTC) in place, stop level $439.68.\n  - **GOOGL** 33 shares, entry $296.23, now $282.16, P/L -4.75% (down 0.8% today). 10% trailing stop (GTC) in place, stop level $271.51.\n  - **LLY** 7 shares, entry $1,422.45, now $1,408.98, P/L -0.95% (down 1.1% today). 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $676.70, P/L +0.58%. 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $649.77, P/L +0.05% (down 1.6% today). 10% trailing stop (GTC) in place, stop level $602.37.\n- **What the bot did today:** No trades today. It was Fed decision day, the morning research found no confirmed fresh catalyst worth buying, and no position hit its -7% cut. A small down day across all five names except AMGN.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 2 of 5 used (LLY, MA).\n- **Watch tomorrow (Thu Dec 10):** November CPI at 8:30 AM ET can move the whole market. GOOGL is the weakest: cut at $275.50 (-7%), only about 2.4% below today's close. Other cut levels: AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97. We hold 5 of a max 6 positions.",
-  "research": "## 2026-12-09 pre-market\n**Market mood:** Cautious. **Fed rate decision today (Wed) at 2 PM ET** and **November CPI tomorrow (Thu) 8:30 AM ET**. Headlines say Dow futures are slightly lower before the Fed; AI chip stocks have been weak while Meta/cybersecurity names rose. I could not find exact futures numbers by web search. 20-day averages (12/8 closes): **SPY 724.57 below** 732.03; **Communication XLC 111.75 above** 107.15.\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops).\n- **GOOGL** 33 sh, entry $296.23, ~$282.66 pre-market (-4.6%). **Closest to the -7% cut at $275.50 (about 2.5% away).** News: opinion pieces and product news (Nano Banana 3); no downgrade. Market-open/midday should watch the cut level closely, especially after the Fed.\n- **META** 15 sh, entry $649.43, ~$654 pre-market (+0.8%). News: the EU General Court today upheld the 2023 EU ban on Meta using personal data for behavioral ads without a proper legal basis (case T-8/24). Meta says it covers the old setup before Nov 2023, not its current consent model, and may appeal. Sources: https://thenextweb.com/news/meta-loses-eu-court-targeted-advertising-ban , https://eulawlive.com/general-court-upholds-edpb-decision-imposing-ban-on-personal-datas-use-by-meta-for-behavioural-advertising/ . Also a `!` 8-K (Dec 8): CTO Andrew Bosworth stays CTO but is no longer a designated SEC \"officer\" (paperwork change, not a departure). Source: https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm . Legal risk to watch, not a reason to sell.\n- **AMGN** 20 sh, ~$481 (-0.2%): declared its Q1 2027 dividend (routine). **LLY** 7 sh, ~$1,430 (+0.5%): Lilly-backed Epana raised $118M (minor). **MA** 14 sh, ~$678 (+0.7%): recent 15% dividend raise (positive). No earnings due soon for any holding.\n\n**Scanner:** universe 2 days old (kept). Daily scan: 5,914 charts fetched, 1,378 scanned (closes through 12/8). 310 matched; 251 were swing setups (133 breakout_20d, 37 bull_flag, 81 reclaim_ma20). Top 15 kept by dollar volume (skipping META/MA, held): AAPL AMZN APP PANW CSCO PLTR IBM V FTNT SNOW SKHY DIS XOM KO ABBV.\n\n**Ideas:**\n- **IBM** (+6.8% Monday, 20-day breakout): the move is still the post-quantum security theme from the Dec 3 NSA warning plus \"Quantum Day\" on Dec 10. A headline said RBC raised its target, but I could not confirm it (stocktwits not reachable, web search found no new RBC note). No confirmed fresh company catalyst, and the stock is extended. **PASS** (re-check after Quantum Day if there is real news). Source: https://journalarta.com/en/2026/12/07/ibm-post-quantum-push-valuation-debate/\n- **V (Visa)**: headline about CEO saying US payment volume is up 10%; could not confirm the event or anything new (10% growth was already said in September). We already hold MA in the same sector. **PASS.**\n- **APP** (+11%), **FTNT** (+9.6%), **CSCO** (+5.8%), **SNOW** (+5.6%, new CFO; guidance raise was last week), **PANW**, **PLTR**: chasing or no fresh specific catalyst. Burry reported short on cybersecurity names. **PASS.**\n- **SKHY**: Samsung buying Modexus is not SK hynix news. **PASS.**\n- **DIS**: Communication Services, we already hold 2 names there. **PASS.**\n- **AAPL, AMZN, XOM, KO, ABBV**: opinion pieces only. **PASS.**\n\n**Today:** No BUY-AT-OPEN. Doing nothing is fine on Fed day. Weekcount 2 of 5. Watch GOOGL's $275.50 cut level.\n**Tool notes:** Scanner, news (with SEC) worked. WebFetch could not reach stocktwits.com, cryptobriefing.com or marketbeat.com (network allow-list). Futures numbers not available. Congress-trades tool skipped (optional).",
+  "research": "## 2026-12-10 pre-market\n**Market mood:** Nervous. Headlines say the Fed **raised rates 25 bps yesterday** with a hawkish tone (\"Stocks Stabilize After Hawkish Fed Raises Interest Rates\", Kiplinger: https://www.kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today ). **November CPI today 8:30 AM ET** can swing everything. Dow futures lower after Nvidia's 10-Q; Broadcom earnings were strong (Yahoo/IBD headline). I could not find exact futures numbers. 20-day averages (12/9 closes): **SPY 724.61 below** 730.76; **Tech XLK 160.77 below** 162.61.\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops).\n- **GOOGL** 33 sh, entry $296.23, ~$281.08 (-5.1%). **Closest to the -7% cut at $275.50 (about 2% away).** News: product/energy deals and opinion pieces, no downgrade. Market-open/midday: watch the cut level closely after CPI.\n- **META** 15 sh, ~$655 (+0.9%). News: UK competition probe over limits on rival AI assistants in WhatsApp (https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702 ) and an EU court rejecting Meta's challenge to information requests. Legal risk to watch, not a sell reason.\n- **AMGN** ~$478 (-0.8%), **LLY** ~$1,406.50 (-1.1%), **MA** ~$674 (+0.2%; news: EU deal on a digital euro, long-term issue). No earnings due soon for any holding.\n\n**Scanner:** universe 1 day old (kept). Daily scan: 5,914 charts fetched, 1,475 scanned (closes through 12/9). 376 matched; 317 were swing setups (114 breakout_20d, 57 bull_flag, 146 reclaim_ma20). Top 15 kept by dollar volume: MU SPCX MOD PANW CSCO PLTR MRVL V APP SNPS LITE HOOD MRNA NU DIS.\n\n**Ideas:**\n- **SNPS (Synopsys)**, reclaimed the 20-day average (close $457.18, +9% on 12/9). Catalyst (earnings, released Dec 8 after the close, company 8-K): record Q4 revenue **$2.612B vs $2.255B (+16% YoY)**, non-GAAP EPS **$4.42 vs $2.90**, record backlog **~$14B (up >$3B in the quarter)**, FY2027 revenue guide **$11.10-11.20B vs ~$10.73B consensus** (Benzinga). Caution: GAAP EPS fell to $0.84 from $2.39 (Ansys deal costs/amortization). Source: https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm . SEC facts: Q3 revenue +42% YoY, EPS +89%. Just reported, so next earnings ~late Feb: no conflict. Tech sector: we hold no tech names (no sector streak). XLK and SPY both below their 20-day averages (noted, not required). Following the DLTR lesson: day 2 after the earnings jump, look for a calm entry instead of chasing day 1.\n  Checklist: (1) earnings catalyst, confirmed in the 8-K \u2705 (two days old). (2) noted above. (3) Pre-market ~$457, flat; must not be up >8% today (check at open). (4) Plan: entry about $457, stop $420 (-8%, at the pre-earnings close $419.48), target $530 (+16%, 2:1) \u2705. (5) weekcount 2 of 5 \u2705.\n  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 21 shares),** only if SNPS trades between **$440 and $470** at the open AND SPY is not down more than 1% after CPI. Skip above $470 (chasing) or below $440 (earnings pop fading). This would be position 6 of 6.\n- **CSCO** (+3%, RSI 73): the $9B hyperscale AI target is from the Nov 12 earnings, nothing new. **PASS.** Source: https://www.networkworld.com/article/4248551/cisco-forecasts-9-billion-in-ai-infrastructure-revenue-in-fy27.html\n- **MU** (+11% on CHIPS Act buyback limit expiring; earnings Dec 17), **NU** (+8.5% on $2B buyback; Financials, we hold MA), **SNPS-peer LITE/MRVL** (old Lumentum deal news): chasing or not fresh. **PASS.**\n- **MOD**: Samsung cash takeover at $267.35/share; it is a merger-arbitrage stock now. **PASS.**\n- **SPCX, PANW, PLTR, V, APP, HOOD, MRNA, DIS**: opinion pieces or no fresh specific catalyst. **PASS.**\n\n**Today:** One BUY-AT-OPEN (SNPS, 10% size, $440-$470 range, only if the market holds up after CPI). Weekcount 2 of 5.\n**Tool notes:** Scanner and SEC facts worked. News tool on the top 15 hit an SEC timeout, so it ran once with `--no-sec` (h",
   "weekly_review": "## 2026-12-04 weekly-review\n**First full week with trades.** 3 buys (GOOGL, META, AMGN), 0 sells. All three are still open.\n\n- **Equity:** start of week $100,000.00 (Fri Nov 27 close), now $99,357.73. Change: **-$642.27 (-0.64%)**.\n- **SPY same week:** $728.86 (Nov 27 close) to $728.16 (Dec 4 close) = **-0.10%**. We lagged SPY by about 0.5 points, mostly because our two tech names (GOOGL, META) fell more than the market.\n- **Closed trades:** none. Nothing was sold and no stop was hit.\n- **Open trades (not yet closed, so not counted as wins/losses):**\n  - GOOGL: entry $296.23 (Dec 1), now $285.52, **-3.6%**. Catalyst: Jefferies Buy + Morgan Stanley buy list. So far wrong: tech sold off on the OpenAI revenue report.\n  - META: entry $649.43 (Dec 2), now $625.73, **-3.6%**. Catalyst: Scotiabank upgrade. So far wrong: hurt by the EU scam-ads finding and tech weakness.\n  - AMGN: entry $482.01 (Dec 3), now $485.35, **+0.7%**. Catalyst: Wells Fargo upgrade. So far right: healthcare held up.\n- **Win rate / average win / average loss:** n/a (0 closed trades).\n- **Rules broken / REFUSED messages:** none. Every buy got its 10% GTC trailing stop right after filling. No position reached the -7% cut or the +15% tighten level. Buys used: 3 of 5.\n- **Invested:** about 29% (target 75-85%). Below target because few ideas passed the checklist; the rules say never force a trade to hit it.\n- **Sector losing streaks:** none (no closed losses). No sectors paused. Watch: GOOGL and META are both Communication Services and both down about 3.6%. If both get stopped out, that sector is paused for 2 weeks.\n- **Skipped on purpose:** GEV (Dec 4) opened down about 6% with no explanation, below the $810 skip level, so it was not bought. That was the plan working.\n\n**Lessons:**\n1. Two of three buys were in the same sector (Communication: GOOGL, META), and they fell together. Spread new buys across different sectors so one bad sector day doesn't hit most of the portfolio.\n2. Analyst upgrades on giant tech stocks gave little lift while the whole tech group was selling off. When a sector is weak, an upgrade in a stronger sector (like AMGN in healthcare) has held up better.\n3. Pre-set \"skip if\" prices work. Writing the skip level in the morning (GEV below $810) made the open decision easy and kept the bot from buying an unexplained drop."
  }
 }
