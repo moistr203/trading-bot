@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-10 market-open
+- 9:35 AM ET: market open (CPI day). AMGN 20 @ $479.29 (-0.6% from $482.01 entry), GOOGL 33 @ $280.03 (-5.5% from $296.23), LLY 7 @ $1,402.75 (-1.4% from $1,422.45), MA 14 @ $672.58 (0.0% from $672.80), META 15 @ $661.55 (+1.9% from $649.43). None at the -7% cut (AMGN $448.27, GOOGL $275.50, LLY $1,322.88, MA $625.70, META $603.97) or the +15% tighten level. GOOGL is closest, about 1.6% above its cut. All five 10% GTC trailing stops are in place (AMGN stop $439.68, GOOGL $271.51, LLY $1,306.13, MA $613.38, META $602.37). No stops to fix.
+- 9:35 AM ET: **BUY SNPS 22 shares** (market). Re-check: quote $450.06, -1.6% vs yesterday's close $457.18 (inside the $440-$470 range, not chasing, far above the $420 planned stop). SPY $721.49, -0.4% after CPI (not down more than 1%). Weekcount 2 of 5 before this buy. Size: 10% of $99,452 equity / $450.06 = 22 shares. **Filled 22 @ $450.98** (cost about $9,922).
+  Reason: strong Q4 earnings (revenue +16%, record ~$14B backlog, FY2027 guide above consensus), see 2026-12-10 research.
+  Plan: cut at -7% ($419.41) if the stop hasn't hit; target about $530 (+17.5%).
+- 9:36 AM ET: **TRAILING STOP SNPS 22 shares, 10% GTC** placed (starts near $405 and rises with the price). Order accepted.
+
 ## 2026-12-10 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), GOOGL 33 sh (stop $271.51), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38) and META 15 sh (stop $602.37) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 

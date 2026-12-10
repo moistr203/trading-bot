@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-10 market-open
+- **SNPS re-check: BOUGHT.** Quote $450.06 at 9:35 AM ET, -1.6% vs Wednesday (inside the $440-$470 range, not up >8%, above the $420 stop). SPY -0.4% after CPI, inside the "not down more than 1%" condition. Bought 22 @ $450.98, 10% trailing stop placed. Now 6 of 6 positions (full), about 58% invested.
+
 ## 2026-12-10 pre-market
 **Market mood:** Nervous. Headlines say the Fed **raised rates 25 bps yesterday** with a hawkish tone ("Stocks Stabilize After Hawkish Fed Raises Interest Rates", Kiplinger: https://www.kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today ). **November CPI today 8:30 AM ET** can swing everything. Dow futures lower after Nvidia's 10-Q; Broadcom earnings were strong (Yahoo/IBD headline). I could not find exact futures numbers. 20-day averages (12/9 closes): **SPY 724.61 below** 730.76; **Tech XLK 160.77 below** 162.61.
 
