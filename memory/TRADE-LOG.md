@@ -11,6 +11,11 @@
 ## Orders
 (newest at top)
 
+## 2026-12-11 midday
+- 1:12 PM ET: market open, tech bouncing after Thursday's sell-off. AMGN 20 @ $475.39 (-1.4% from $482.01), HUM 23 @ $421.68 (-1.3% from $427.40), LLY 7 @ $1,379.43 (-3.0% from $1,422.45), MA 14 @ $664.06 (-1.3% from $672.80), META 15 @ $684.68 (**+5.4%** from $649.43, up 5.4% today on a JPMorgan top-pick note), SNPS 22 @ $444.00 (-1.6% from $450.98). None at the -7% cut (AMGN $448.27, HUM $397.48, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. All six 10% GTC trailing stops are in place (AMGN stop $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META now $617.99, SNPS $414.90). No stops to fix.
+- News in the last 6 hours: HUM positive (Oppenheimer "clearly righted the ship", RBC on its 2028 earnings bridge). META: JPMorgan names it a top internet pick for 2027. LLY: headline "Facing Fresh FDA Pressure Over Compounded Weight Loss Drugs" (https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-facing-fresh-171203349.html ); a web search found nothing new from today, it is about compounded copies (not a problem with Lilly's own drugs), and LLY is up 0.7% today, so not "clearly bad news". Rest is opinion pieces. No fraud, guidance cut or downgrade, so no closes.
+- No midday buy: today's only BUY-AT-OPEN (HUM) was bought at the open, and we hold 6 of 6. Nothing needed doing; no orders placed.
+
 ## 2026-12-11 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $473.09 (-1.9% from $482.01 entry), LLY 7 @ $1,372.53 (-3.5% from $1,422.45), MA 14 @ $663.46 (-1.4% from $672.80), META 15 @ $669.06 (+3.0% from $649.43), SNPS 22 @ $439.05 (-2.6% from $450.98). None at the -7% cut (AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. All five 10% GTC trailing stops are in place (AMGN stop $439.68, LLY $1,306.13, MA $613.38, META now $609.70, SNPS $414.90). No stops to fix.
 - 9:35 AM ET: **BUY HUM 23 shares** (market). Re-check: quote $422.65, -0.6% vs yesterday's close $425.15 (inside the $412-$440 range, not chasing, above the $393 planned stop). SPY $704.75, +0.2% (not down more than 1%). News tool: nothing new overnight. Weekcount 3 of 5 before this buy. Size: 10% of $98,583 equity / $422.65 = 23 shares. **Filled 23 @ $427.40** (cost about $9,830; filled a bit above the quote, still inside the range).

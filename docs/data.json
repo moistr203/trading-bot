@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T08:37-06:00",
+ "generated_at": "2026-12-11T12:12-06:00",
  "account": {
-  "equity": "98521.44",
+  "equity": "98878.57",
   "last_equity": "98310.07",
   "cash": "40697.61",
-  "long_market_value": "57823.83",
-  "buying_power": "139219.05",
+  "long_market_value": "58180.96",
+  "buying_power": "139576.18",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "473.73",
-   "market_value": "9474.6",
-   "pl": "-165.6",
-   "pl_pct": -1.72,
+   "price": "475.245",
+   "market_value": "9504.9",
+   "pl": "-135.3",
+   "pl_pct": -1.4,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,24 +27,24 @@
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "427.81",
-   "market_value": "9839.63",
-   "pl": "9.43",
-   "pl_pct": 0.1,
+   "price": "421.445",
+   "market_value": "9693.235",
+   "pl": "-136.965",
+   "pl_pct": -1.39,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "384.678"
+    "stop_price": "385.029"
    }
   },
   {
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1373.89",
-   "market_value": "9617.23",
-   "pl": "-339.909997",
-   "pl_pct": -3.41,
+   "price": "1379.15",
+   "market_value": "9654.05",
+   "pl": "-303.089997",
+   "pl_pct": -3.04,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "664.42",
-   "market_value": "9301.88",
-   "pl": "-117.280002",
-   "pl_pct": -1.24,
+   "price": "663.79",
+   "market_value": "9293.06",
+   "pl": "-126.100002",
+   "pl_pct": -1.34,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,24 +69,24 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "664.92",
-   "market_value": "9973.8",
-   "pl": "232.35",
-   "pl_pct": 2.38,
+   "price": "684.58",
+   "market_value": "10268.7",
+   "pl": "527.25",
+   "pl_pct": 5.41,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "609.696"
+    "stop_price": "617.99355"
    }
   },
   {
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "437.53",
-   "market_value": "9625.66",
-   "pl": "-295.9",
-   "pl_pct": -2.98,
+   "price": "443.955",
+   "market_value": "9767.01",
+   "pl": "-154.55",
+   "pl_pct": -1.56,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -101,9 +101,9 @@
    "type": "trailing_stop",
    "qty": "23",
    "trail_percent": "10",
-   "stop_price": "384.678",
+   "stop_price": "385.029",
    "status": "new",
-   "submitted_at": "2026-12-11T14:36:49.590924619Z"
+   "submitted_at": "2026-12-11T14:36:49.590925Z"
   },
   {
    "symbol": "SNPS",
@@ -151,7 +151,7 @@
    "type": "trailing_stop",
    "qty": "15",
    "trail_percent": "10",
-   "stop_price": "609.696",
+   "stop_price": "617.99355",
    "status": "new",
    "submitted_at": "2026-12-02T14:36:15.835898Z"
   }
@@ -362,7 +362,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 704.71
+   "close": 709.96
   }
  ],
  "buys_this_week": 4,
