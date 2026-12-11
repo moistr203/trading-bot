@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-11 market-open
+- 9:35 AM ET: market open. AMGN 20 @ $473.09 (-1.9% from $482.01 entry), LLY 7 @ $1,372.53 (-3.5% from $1,422.45), MA 14 @ $663.46 (-1.4% from $672.80), META 15 @ $669.06 (+3.0% from $649.43), SNPS 22 @ $439.05 (-2.6% from $450.98). None at the -7% cut (AMGN $448.27, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. All five 10% GTC trailing stops are in place (AMGN stop $439.68, LLY $1,306.13, MA $613.38, META now $609.70, SNPS $414.90). No stops to fix.
+- 9:35 AM ET: **BUY HUM 23 shares** (market). Re-check: quote $422.65, -0.6% vs yesterday's close $425.15 (inside the $412-$440 range, not chasing, above the $393 planned stop). SPY $704.75, +0.2% (not down more than 1%). News tool: nothing new overnight. Weekcount 3 of 5 before this buy. Size: 10% of $98,583 equity / $422.65 = 23 shares. **Filled 23 @ $427.40** (cost about $9,830; filled a bit above the quote, still inside the range).
+  Reason: Humana's Dec 10 investor update guided 2027 EPS at least $20 and 2028 at least $42, both above consensus; BofA/Mizuho raised targets, Argus upgraded (see 2026-12-11 research).
+  Plan: cut at -7% ($397.48) if the stop hasn't hit; target about $496 (+16%, 2:1 vs the ~$393 planned stop).
+- 9:36 AM ET: **TRAILING STOP HUM 23 shares, 10% GTC** placed (starts near $385 and rises with the price). Order accepted. Now 6 of 6 positions (full), weekcount 4 of 5.
+
 ## 2026-12-11 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $606.08) and SNPS 22 sh (stop $414.90) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 

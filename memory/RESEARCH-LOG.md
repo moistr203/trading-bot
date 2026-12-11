@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-11 market-open
+- **HUM re-check: BOUGHT.** Quote $422.65 at 9:35 AM ET, -0.6% vs Thursday (inside $412-$440, not up >8%, above the $393 stop). SPY +0.2%, inside the "not down more than 1%" condition. No new overnight news. Bought 23 @ $427.40, 10% trailing stop placed. Now 6 of 6 positions (full), about 59% invested.
+
 ## 2026-12-11 pre-market
 **Market mood:** Risk-off. Thursday was a broad sell-off ("Economic Fears Stoke Vicious Selloff", rate-hike worries after Wednesday's Fed hike and hot CPI). Headlines say a **government shutdown could start Friday night** (247wallst, not confirmed by web search). I could not find exact futures numbers. 20-day averages (12/10 closes): **SPY 703.47 below** 727.94; **Healthcare XLV 179.61 below** 183.38. It's Friday, so the weekly review is due later.
 
