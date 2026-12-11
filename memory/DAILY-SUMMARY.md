@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-11 daily-summary
+- **Equity:** $98,429.01. Change today: +$118.94 (+0.12%). Since Day 0 ($100,000.00): -$1,570.99 (-1.57%).
+- **Cash:** $40,697.61 (about 41% cash, 59% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $472.00, P/L -2.08%. 10% trailing stop (GTC) in place, stop level $439.68.
+  - **HUM** 23 shares, entry $427.40, now $414.77, P/L -2.96% (bought today). 10% trailing stop (GTC) in place, stop level $385.03.
+  - **LLY** 7 shares, entry $1,422.45, now $1,374.86, P/L -3.35%. 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $661.33, P/L -1.70%. 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $686.60, P/L **+5.72%** (up 5.7% today on a JPMorgan top-pick note). 10% trailing stop (GTC) in place, stop level now $619.12.
+  - **SNPS** 22 shares, entry $450.98, now $435.00, P/L -3.54% (down 1.7% today). 10% trailing stop (GTC) in place, stop level $414.90.
+- **What the bot did today:** Bought 23 shares of HUM (Humana) at the open ($427.40, about 10% of equity). Reason: Humana's investor update guided 2027 and 2028 earnings above Wall Street estimates, and several analysts raised targets. A 10% trailing stop was placed right after. HUM drifted lower during the day (-3%). No sells: no position hit its -7% cut. A small up day overall, mostly thanks to META.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 4 of 5 used (LLY, MA, SNPS, HUM). The count resets Monday.
+- **Watch next (Mon Dec 14):** We hold 6 of 6 positions (full), so no new buys unless one is sold. Closest to their -7% cut: SNPS cut $419.41 (about 3.6% below today's close), LLY $1,322.88 (~3.8% below), HUM $397.48 (~4.2% below). Others: AMGN $448.27, MA $625.70, META $603.97. META needs +15% ($746.84) before its stop gets tightened. Friday weekly review is due today.
+
 ## 2026-12-10 daily-summary
 - **Equity:** $98,287.25. Change today: -$1,236.49 (-1.24%). Since Day 0 ($100,000.00): -$1,712.75 (-1.71%).
 - **Cash:** $50,528.01 (about 51% cash, 49% invested).
