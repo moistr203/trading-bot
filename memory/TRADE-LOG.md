@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-11 pre-market
+- 7:05 AM ET: AMGN 20 sh (stop $439.68), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $606.08) and SNPS 22 sh (stop $414.90) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-10 midday
 - 1:12 PM ET: market open, broad sell-off (Dow down over 1,200 points on the AI trade and rate-hike worries after yesterday's Fed hike). Positions: AMGN 20 @ $472.10 (-2.1% from $482.01), GOOGL 33 @ $272.31 (**-8.1%** from $296.23), LLY 7 @ $1,378.64 (-3.1% from $1,422.45), MA 14 @ $664.86 (-1.2% from $672.80), META 15 @ $646.35 (-0.5% from $649.43), SNPS 22 @ $446.26 (-1.0% from $450.98).
 - 1:12 PM ET: **CLOSE GOOGL 33 shares** (market). Reason: below the -7% cut ($275.50); rule says cut even though the 10% trailing stop ($271.51) had not hit yet. `close` canceled the GOOGL trailing stop first (order dda86885…), then sold. **Filled 33 @ $272.22.** Result: about **-$792 (-8.1%)**. First closed trade in Communication Services (1 loss; the 2-losses-in-a-row sector rule is not triggered).

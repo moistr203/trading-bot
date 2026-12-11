@@ -1,6 +1,26 @@
 # Research Log
 (newest at top)
 
+## 2026-12-11 pre-market
+**Market mood:** Risk-off. Thursday was a broad sell-off ("Economic Fears Stoke Vicious Selloff", rate-hike worries after Wednesday's Fed hike and hot CPI). Headlines say a **government shutdown could start Friday night** (247wallst, not confirmed by web search). I could not find exact futures numbers. 20-day averages (12/10 closes): **SPY 703.47 below** 727.94; **Healthcare XLV 179.61 below** 183.38. It's Friday, so the weekly review is due later.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops: AMGN $439.68, LLY $1,306.13, MA $613.38, META $606.08, SNPS $414.90).
+- **LLY** ~$1,371 (-3.6%), still the closest to its -7% cut ($1,322.88, about 3.5% away). News: opinion pieces only, plus a BofA (Hartnett) note that crowded "quality havens" (LLY and MA named) are exposed to a bond rotation. Opinion, not company news.
+- **AMGN** ~$471.50 (-2.2%), **MA** ~$664 (-1.3%), **SNPS** ~$445 (-1.3%), **META** ~$657 (+1.2% pre-market). META: activists challenging its Louisiana data centre under a new US law, plus AI-regulation chatter. Legal noise, not a sell reason. No downgrades, no `!` 8-Ks, no earnings due soon for any holding.
+
+**Scanner:** universe 2 days old (kept). Daily scan: 5,914 charts fetched, 1,462 scanned (closes through 12/10). 189 matched; 87 were swing setups (32 breakout_20d, 36 bull_flag, 19 reclaim_ma20). Most of the rest were oversold names (a sell-off day). Top 15 kept by dollar volume (held names skipped): APP MOD HUM INSM VKTX RKT CPRT BAH PINS PL ALNY ITT GKOS LHX TSN.
+
+**Ideas:**
+- **HUM (Humana)**, bull flag (close $425.15 vs 20-day avg $418.41; RSI 53). Catalyst (Dec 10 virtual Investor Update): guided 2027 adjusted EPS **at least $20** (consensus about $19.06-19.29) and 2028 **at least $42** (consensus about $39.32), with 11-15% yearly EPS growth after 2028. BofA raised its target to $538, Mizuho to $570, and Argus upgraded to Buy. The stock only rose ~0.3% on a big sell-off day, so the good news is not yet priced in and this would not be chasing. Sources: https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond , https://www.investing.com/news/stock-market-news/humana-rises-as-earnings-outlook-beats-expectations-targets-42-in-2028-5079663 , https://ca.investing.com/news/stock-market-news/bofa-raises-humana-stock-price-target-to-538-on-eps-guidance-beat-93CH-5009021 . Earnings (SEC): Q3 revenue $41.2B **+26% YoY**, but diluted EPS $1.33 **-18% YoY** (thin Medicare Advantage margins; the case rests on the forward guidance). Last reported Nov 6, next earnings ~early Feb: no conflict. Healthcare (Managed Care): this would be our 3rd healthcare name with AMGN and LLY (no losing streak there, but it adds concentration). XLV and SPY are both below their 20-day averages (noted, not required).
+  Checklist: (1) Investor-day guidance beat, confirmed by several outlets ✅ (1 day old). (2) noted above. (3) Must not be up >8% at the open (check). (4) Plan: entry about $425, stop $393 (-7.5%, below the Nov 23-Dec 1 range lows), target $490 (+15%, 2:1) ✅. (5) weekcount 3 of 5 ✅. Position 6 of 6.
+  **Verdict: BUY-AT-OPEN, small size (10% of equity, about 23 shares),** only if HUM trades between **$412 and $440** AND SPY is not down more than 1% at the open. Skip above $440 (chasing) or below $412 (bull flag breaking).
+- **VKTX** (+15.6%): AbbVie buyout talk is retail/Stocktwits speculation, not a major-outlet report; the stock already jumped. **PASS.** https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ
+- **GKOS**: "bumped higher" headline and a Reg FD 8-K, but I could not find the reason. **PASS.**
+- **APP** (Wedbush Best Ideas list, analyst opinion only, risk-off ad-tech), **LHX** (small contracts vs its size), **PL** (cut its outlook), **PINS** (Wells Fargo cut), **MOD** (Samsung merger arbitrage), **BAH** (exposed to the shutdown), **INSM, CPRT, TSN, RKT, ALNY, ITT**: no fresh specific catalyst or bad news. **PASS.**
+
+**Today:** One BUY-AT-OPEN (HUM, 10% size, $412-$440, SPY not down >1%). Weekcount 3 of 5. Watch LLY's $1,322.88 cut level.
+**Tool notes:** Scanner, news (with SEC) and SEC facts worked. WebFetch could not reach finance.yahoo.com (network allow-list); used web search instead. Congress-trades tool skipped (optional).
+
 ## 2026-12-10 market-open
 - **SNPS re-check: BOUGHT.** Quote $450.06 at 9:35 AM ET, -1.6% vs Wednesday (inside the $440-$470 range, not up >8%, above the $420 stop). SPY -0.4% after CPI, inside the "not down more than 1%" condition. Bought 22 @ $450.98, 10% trailing stop placed. Now 6 of 6 positions (full), about 58% invested.
 
