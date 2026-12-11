@@ -1,6 +1,26 @@
 # Weekly Review
 (newest at top)
 
+## 2026-12-11 weekly-review
+**Busy week, hard market.** 4 buys (LLY, MA, SNPS, HUM), 1 sell (GOOGL cut at a loss). Fed hike Wed and a broad sell-off Thu.
+
+- **Equity:** start of week $99,315.08 (Fri Dec 4 close), now $98,411.44. Change: **-$903.64 (-0.91%)**. Since Day 0: -1.59%.
+- **SPY same week:** $728.16 (Dec 4 close) to $705.35 (Dec 11 close) = **-3.13%**. We beat SPY by about 2.2 points, mostly thanks to holding ~45% cash and META's +5.8% Friday jump.
+- **Closed trades:**
+  - GOOGL: entry $296.23 (Dec 1), exit $272.22 (Dec 10), **-8.1% (about -$792)**. Catalyst (Jefferies Buy + Morgan Stanley buy list) was wrong: AI/tech sold off and the analyst notes gave no support.
+- **Win rate:** 0 of 1 (0%). Average win: n/a. Average loss: -8.1%.
+- **Open trades:** META +5.8%, MA -1.6%, AMGN -2.0%, HUM -3.0%, LLY -3.3%, SNPS -4.0%. All have 10% GTC trailing stops. None near +15%.
+- **Rules broken / REFUSED messages:** no hard rule broken, no REFUSED messages. GOOGL was sold at -8.1%, past the -7% cut, because the bot only checks prices twice a day and the stock dropped fast on Dec 10. Not a rule break, but it shows the -7% cut can slip on big down days.
+  Soft guideline missed: last week's lesson said hold no more than two names per sector; HUM (Dec 11) made a third healthcare name (AMGN, LLY, HUM). It was noted in the research log, but the buy went ahead.
+- **Invested:** about 59% (target 75-85%). We hold 6 of 6 positions, so we are capped by position count, not ideas.
+- **Sector losing streaks:** Communication has 1 loss (GOOGL). No streak of 2, so no sector is paused. If META is also sold at a loss next, Communication pauses for 2 weeks.
+- **Buys used:** 4 of 5. Resets Monday.
+
+**Lessons:**
+1. Cash helped. In a week when SPY fell 3%, being ~45% in cash kept our loss under 1%. Don't rush to fill the 75-85% target in a falling market.
+2. Stick to "max two per sector". Half the portfolio is now healthcare (AMGN, LLY, HUM), so one bad healthcare day hits most of it. Next buys should come from other sectors.
+3. The -7% cut can slip on fast sell-offs (GOOGL left at -8.1%). When a stock is within about 2% of its cut going into a big news day (Fed, CPI), consider cutting earlier at the open check instead of waiting.
+
 ## 2026-12-04 weekly-review
 **First full week with trades.** 3 buys (GOOGL, META, AMGN), 0 sells. All three are still open.
 

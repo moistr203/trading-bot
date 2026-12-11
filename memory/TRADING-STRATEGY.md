@@ -19,3 +19,8 @@ The hard rules live in CLAUDE.md and scripts/alpaca.py. This file only records l
 - Spread buys across sectors. GOOGL and META (both Communication) fell together this week; avoid holding more than two names from one sector.
 - In a weak sector, an analyst upgrade gives little lift. Upgrades in sectors that are holding up (AMGN, healthcare) did better.
 - Set a "skip if below $X" price in pre-market. It made the GEV skip at the open clear and rule-based.
+
+### 2026-12-11
+- Cash protects in a falling market. ~45% cash kept a -3.1% SPY week to -0.9% for us. Don't rush to fill the invested target when the market is weak.
+- Hold max two names per sector. Three healthcare names (AMGN, LLY, HUM) put half the portfolio in one sector; pick the next buys from other sectors.
+- The -7% cut can slip on fast drops (GOOGL exited at -8.1%). If a stock is within ~2% of its cut before a big news day (Fed, CPI), consider cutting at the open check.
