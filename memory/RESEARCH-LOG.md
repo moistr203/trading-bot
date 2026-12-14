@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-14 market-open
+- No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. SNPS bounced (+2.1%) away from its cut; LLY (-4.3%) is now the closest to its -7% cut at $1,322.88.
+
 ## 2026-12-14 pre-market
 **Market mood:** Shaky but bouncing. Friday's headline: "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead" (IBD via Yahoo). Oil fell sharply Friday (Middle East tensions easing), which lifted airlines. Micron reports Wed Dec 17. I could not find exact futures numbers or a confirmed data calendar for this week. 20-day averages (12/11 closes): **SPY 705.35 below** 725.35; **Tech XLK 156.01 below** 160.72; **Healthcare XLV 179.47 below** 182.96.
 
