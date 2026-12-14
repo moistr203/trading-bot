@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-14 daily-summary
+- **Equity:** $98,254.31. Change today: -$192.14 (-0.20%). Since Day 0 ($100,000.00): -$1,745.69 (-1.75%).
+- **Cash:** $40,697.60 (about 41% cash, 59% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $476.23, P/L -1.20% (up 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **HUM** 23 shares, entry $427.40, now $408.82, P/L **-4.35%** (down 1.4% today). 10% trailing stop (GTC) in place, stop level $385.03.
+  - **LLY** 7 shares, entry $1,422.45, now $1,363.35, P/L -4.15%. 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $656.65, P/L -2.40%. 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $662.00, P/L +1.94% (down 3.7% today after the weekend Facebook/Instagram/WhatsApp outage). 10% trailing stop (GTC) in place, stop level $623.37.
+  - **SNPS** 22 shares, entry $450.98, now $452.85, P/L +0.41% (up 4.1% today). 10% trailing stop (GTC) in place, stop level $415.22.
+- **What the bot did today:** No trades today. We hold 6 of 6 positions (full), so no buys were possible, and no position hit its -7% cut or the +15% tighten level. META gave back part of Friday's gain after the outage; SNPS bounced away from its cut.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Tue Dec 15):** HUM is now closest to its -7% cut ($397.48, about 2.8% below today's close), then LLY ($1,322.88, about 3.0% below). Other cuts: AMGN $448.27, MA $625.70, META $603.97, SNPS $419.41. Micron reports Wed Dec 17 (can move tech).
+
 ## 2026-12-11 daily-summary
 - **Equity:** $98,429.01. Change today: +$118.94 (+0.12%). Since Day 0 ($100,000.00): -$1,570.99 (-1.57%).
 - **Cash:** $40,697.61 (about 41% cash, 59% invested).

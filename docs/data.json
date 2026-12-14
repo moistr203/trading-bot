@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T12:13-06:00",
+ "generated_at": "2026-12-14T15:10-06:00",
  "account": {
-  "equity": "98206.51",
+  "equity": "98248.46",
   "last_equity": "98446.45",
   "cash": "40697.6",
-  "long_market_value": "57508.91",
-  "buying_power": "138904.11",
+  "long_market_value": "57550.86",
+  "buying_power": "138946.06",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "473.49",
-   "market_value": "9469.8",
-   "pl": "-170.4",
-   "pl_pct": -1.77,
+   "price": "476.23",
+   "market_value": "9524.6",
+   "pl": "-115.6",
+   "pl_pct": -1.2,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "406.59",
-   "market_value": "9351.57",
-   "pl": "-478.63",
-   "pl_pct": -4.87,
+   "price": "408.82",
+   "market_value": "9402.86",
+   "pl": "-427.34",
+   "pl_pct": -4.35,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1360.415",
-   "market_value": "9522.905",
-   "pl": "-434.234997",
-   "pl_pct": -4.36,
+   "price": "1363.35",
+   "market_value": "9543.45",
+   "pl": "-413.689997",
+   "pl_pct": -4.15,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "657.8489",
-   "market_value": "9209.8846",
-   "pl": "-209.275402",
-   "pl_pct": -2.22,
+   "price": "656.65",
+   "market_value": "9193.1",
+   "pl": "-226.060002",
+   "pl_pct": -2.4,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,9 +69,9 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "661.6415",
-   "market_value": "9924.6225",
-   "pl": "183.1725",
+   "price": "661.61",
+   "market_value": "9924.15",
+   "pl": "182.7",
    "pl_pct": 1.88,
    "stop": {
     "type": "trailing_stop",
@@ -83,10 +83,10 @@
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "455.915",
-   "market_value": "10030.13",
-   "pl": "108.57",
-   "pl_pct": 1.09,
+   "price": "452.85",
+   "market_value": "9962.7",
+   "pl": "41.14",
+   "pl_pct": 0.41,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -370,7 +370,7 @@
   },
   {
    "date": "2026-12-14",
-   "close": 701.17
+   "close": 697.4
   }
  ],
  "buys_this_week": 0,
@@ -380,7 +380,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-11 daily-summary\n- **Equity:** $98,429.01. Change today: +$118.94 (+0.12%). Since Day 0 ($100,000.00): -$1,570.99 (-1.57%).\n- **Cash:** $40,697.61 (about 41% cash, 59% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $472.00, P/L -2.08%. 10% trailing stop (GTC) in place, stop level $439.68.\n  - **HUM** 23 shares, entry $427.40, now $414.77, P/L -2.96% (bought today). 10% trailing stop (GTC) in place, stop level $385.03.\n  - **LLY** 7 shares, entry $1,422.45, now $1,374.86, P/L -3.35%. 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $661.33, P/L -1.70%. 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $686.60, P/L **+5.72%** (up 5.7% today on a JPMorgan top-pick note). 10% trailing stop (GTC) in place, stop level now $619.12.\n  - **SNPS** 22 shares, entry $450.98, now $435.00, P/L -3.54% (down 1.7% today). 10% trailing stop (GTC) in place, stop level $414.90.\n- **What the bot did today:** Bought 23 shares of HUM (Humana) at the open ($427.40, about 10% of equity). Reason: Humana's investor update guided 2027 and 2028 earnings above Wall Street estimates, and several analysts raised targets. A 10% trailing stop was placed right after. HUM drifted lower during the day (-3%). No sells: no position hit its -7% cut. A small up day overall, mostly thanks to META.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 4 of 5 used (LLY, MA, SNPS, HUM). The count resets Monday.\n- **Watch next (Mon Dec 14):** We hold 6 of 6 positions (full), so no new buys unless one is sold. Closest to their -7% cut: SNPS cut $419.41 (about 3.6% below today's close), LLY $1,322.88 (~3.8% below), HUM $397.48 (~4.2% below). Others: AMGN $448.27, MA $625.70, META $603.97. META needs +15% ($746.84) before its stop gets tightened. Friday weekly review is due today.",
+  "daily_summary": "## 2026-12-14 daily-summary\n- **Equity:** $98,254.31. Change today: -$192.14 (-0.20%). Since Day 0 ($100,000.00): -$1,745.69 (-1.75%).\n- **Cash:** $40,697.60 (about 41% cash, 59% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $476.23, P/L -1.20% (up 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **HUM** 23 shares, entry $427.40, now $408.82, P/L **-4.35%** (down 1.4% today). 10% trailing stop (GTC) in place, stop level $385.03.\n  - **LLY** 7 shares, entry $1,422.45, now $1,363.35, P/L -4.15%. 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $656.65, P/L -2.40%. 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $662.00, P/L +1.94% (down 3.7% today after the weekend Facebook/Instagram/WhatsApp outage). 10% trailing stop (GTC) in place, stop level $623.37.\n  - **SNPS** 22 shares, entry $450.98, now $452.85, P/L +0.41% (up 4.1% today). 10% trailing stop (GTC) in place, stop level $415.22.\n- **What the bot did today:** No trades today. We hold 6 of 6 positions (full), so no buys were possible, and no position hit its -7% cut or the +15% tighten level. META gave back part of Friday's gain after the outage; SNPS bounced away from its cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used.\n- **Watch next (Tue Dec 15):** HUM is now closest to its -7% cut ($397.48, about 2.8% below today's close), then LLY ($1,322.88, about 3.0% below). Other cuts: AMGN $448.27, MA $625.70, META $603.97, SNPS $419.41. Micron reports Wed Dec 17 (can move tech).",
   "research": "## 2026-12-14 market-open\n- No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. SNPS bounced (+2.1%) away from its cut; LLY (-4.3%) is now the closest to its -7% cut at $1,322.88.",
   "weekly_review": "## 2026-12-11 weekly-review\n**Busy week, hard market.** 4 buys (LLY, MA, SNPS, HUM), 1 sell (GOOGL cut at a loss). Fed hike Wed and a broad sell-off Thu.\n\n- **Equity:** start of week $99,315.08 (Fri Dec 4 close), now $98,411.44. Change: **-$903.64 (-0.91%)**. Since Day 0: -1.59%.\n- **SPY same week:** $728.16 (Dec 4 close) to $705.35 (Dec 11 close) = **-3.13%**. We beat SPY by about 2.2 points, mostly thanks to holding ~45% cash and META's +5.8% Friday jump.\n- **Closed trades:**\n  - GOOGL: entry $296.23 (Dec 1), exit $272.22 (Dec 10), **-8.1% (about -$792)**. Catalyst (Jefferies Buy + Morgan Stanley buy list) was wrong: AI/tech sold off and the analyst notes gave no support.\n- **Win rate:** 0 of 1 (0%). Average win: n/a. Average loss: -8.1%.\n- **Open trades:** META +5.8%, MA -1.6%, AMGN -2.0%, HUM -3.0%, LLY -3.3%, SNPS -4.0%. All have 10% GTC trailing stops. None near +15%.\n- **Rules broken / REFUSED messages:** no hard rule broken, no REFUSED messages. GOOGL was sold at -8.1%, past the -7% cut, because the bot only checks prices twice a day and the stock dropped fast on Dec 10. Not a rule break, but it shows the -7% cut can slip on big down days.\n  Soft guideline missed: last week's lesson said hold no more than two names per sector; HUM (Dec 11) made a third healthcare name (AMGN, LLY, HUM). It was noted in the research log, but the buy went ahead.\n- **Invested:** about 59% (target 75-85%). We hold 6 of 6 positions, so we are capped by position count, not ideas.\n- **Sector losing streaks:** Communication has 1 loss (GOOGL). No streak of 2, so no sector is paused. If META is also sold at a loss next, Communication pauses for 2 weeks.\n- **Buys used:** 4 of 5. Resets Monday.\n\n**Lessons:**\n1. Cash helped. In a week when SPY fell 3%, being ~45% in cash kept our loss under 1%. Don't rush to fill the 75-85% target in a falling market.\n2. Stick to \"max two per sector\". Half the portfolio is now healthcare (AMGN, LLY, HUM), so one bad healthcare day hits most of it. Next buys should come from other sectors.\n3. The -7% cut can slip on fast sell-offs (GOOGL left at -8.1%). When a stock is within about 2% of its cut going into a big news day (Fed, CPI), consider cutting earlier at the open check instead of waiting."
  }
