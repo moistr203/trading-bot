@@ -1,6 +1,26 @@
 # Research Log
 (newest at top)
 
+## 2026-12-14 pre-market
+**Market mood:** Shaky but bouncing. Friday's headline: "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead" (IBD via Yahoo). Oil fell sharply Friday (Middle East tensions easing), which lifted airlines. Micron reports Wed Dec 17. I could not find exact futures numbers or a confirmed data calendar for this week. 20-day averages (12/11 closes): **SPY 705.35 below** 725.35; **Tech XLK 156.01 below** 160.72; **Healthcare XLV 179.47 below** 182.96.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $619.12, SNPS $414.90).
+- **SNPS** ~$433 (-4.0%) is now the closest to its -7% cut ($419.41, about 3% away). News: opinion only ("Why 2027 could be a breakout year"). Market-open/midday: watch it.
+- **LLY** ~$1,373 (-3.5%, cut $1,322.88), **HUM** ~$414 (-3.1%, cut $397.48): opinion pieces; HUM headline says analysts back its long-term earnings (positive).
+- **META** ~$686 (+5.6%): a global outage hit Facebook/Instagram/WhatsApp overnight; services are restored (Independent, Stocktwits). Watch for any price hit at the open, not a sell reason by itself. https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html
+- **AMGN** ~$476 (-1.3%), **MA** ~$664 (-1.3%): nothing new. No downgrades, no `!` 8-Ks, no earnings due soon for any holding.
+
+**Scanner:** universe was 11 days old, rebuilt (5,907 symbols). Daily scan: 5,905 charts fetched, 1,737 scanned (closes through 12/11). 463 matched; 296 were swing setups (82 breakout_20d, 82 bull_flag, 132 reclaim_ma20). Top 15 kept by dollar volume (held META/AMGN skipped): SPCX AVGO SHOP NFLX MRVL SKHY APP FER GE WDC AAL PDD UAL RBLX ABNB.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought today unless something is sold. Weekcount reset: 0 of 5.
+- **SHOP** (+10.3% Friday): JPMorgan named it a top 2027 internet idea. Real analyst catalyst, but a 10% one-day jump and the portfolio is full. **WATCH** for a calm pullback if a slot opens. https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts
+- **UAL / AAL** (+10.8% / +9.3%): oil price drop, a macro move, not company news. **PASS.** https://unusualwhales.com/news/united-airlines-stock-jumps-oil-prices-slide-2026-12-11
+- **AVGO** (+8.7%): opinion and retail chatter, already a big jump. **PASS.**
+- **RBLX** (analyst bullish rating, RSI 77, stretched), **SPCX** (Tesla merger talks ended; opinion), **GE** (777X engine-fix chatter, not confirmed), **NFLX, MRVL, SKHY, APP, FER, WDC, PDD, ABNB**: no fresh specific catalyst. **PASS.**
+
+**Today:** No BUY-AT-OPEN (portfolio full). Watch SNPS near its $419.41 cut.
+**Tool notes:** Scanner, universe rebuild and news (with SEC) worked. Web search used for the market mood. Facts/Congress tools skipped (no buy candidates).
+
 ## 2026-12-11 market-open
 - **HUM re-check: BOUGHT.** Quote $422.65 at 9:35 AM ET, -0.6% vs Thursday (inside $412-$440, not up >8%, above the $393 stop). SPY +0.2%, inside the "not down more than 1%" condition. No new overnight news. Bought 23 @ $427.40, 10% trailing stop placed. Now 6 of 6 positions (full), about 59% invested.
 
