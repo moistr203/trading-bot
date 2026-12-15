@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-15 daily-summary
+- **Equity:** $97,742.91. Change today: -$455.90 (-0.46%). Since Day 0 ($100,000.00): -$2,257.09 (-2.26%).
+- **Cash:** $40,697.60 (about 42% cash, 58% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $464.08, P/L -3.72% (down 2.3% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **HUM** 23 shares, entry $427.40, now $417.03, P/L -2.43% (up 2.0% today). 10% trailing stop (GTC) in place, stop level $385.03.
+  - **LLY** 7 shares, entry $1,422.45, now $1,347.48, P/L **-5.27%** (down 1.2% today). 10% trailing stop (GTC) in place, stop level $1,306.13.
+  - **MA** 14 shares, entry $672.80, now $639.88, P/L **-4.89%** (down 2.6% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $661.00, P/L +1.78%. 10% trailing stop (GTC) in place, stop level $623.37.
+  - **SNPS** 22 shares, entry $450.98, now $448.47, P/L -0.56% (down 1.1% today). 10% trailing stop (GTC) in place, stop level $415.22.
+- **What the bot did today:** No trades today. We hold 6 of 6 positions (full), so no buys were possible, and no position hit its -7% cut or the +15% tighten level. It was PPI day; AMGN and MA slid, HUM bounced.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Wed Dec 16):** LLY is closest to its -7% cut ($1,322.88, about 1.8% below today's close), then MA ($625.70, about 2.2% below) and AMGN ($448.27, about 3.4% below). Other cuts: HUM $397.48, META $603.97, SNPS $419.41. Micron reports Thu Dec 17 (can move tech).
+
 ## 2026-12-14 daily-summary
 - **Equity:** $98,254.31. Change today: -$192.14 (-0.20%). Since Day 0 ($100,000.00): -$1,745.69 (-1.75%).
 - **Cash:** $40,697.60 (about 41% cash, 59% invested).
