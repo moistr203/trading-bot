@@ -1,6 +1,28 @@
 # Research Log
 (newest at top)
 
+## 2026-12-15 pre-market
+**Market mood:** Futures slightly up ahead of **November PPI (wholesale inflation) this morning**. Headline: "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus" (Stocktwits via Yahoo). Monday the S&P 500 fell about 1% (Fool: https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/ ). Oracle beat overnight (cloud +80%), which may help AI names. Micron reports Wed Dec 17. I could not find exact futures numbers (stocktwits.com is not reachable from this session).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS $415.22).
+- **HUM** $408.82 (-4.35%) is still closest to its -7% cut ($397.48, about 2.8% away). News: only a "Strong Buy stocks" list. PPI day: market-open/midday should watch it.
+- **LLY** ~$1,370 (-3.7%, cut $1,322.88): positive news. $30B buyback and dividend raise, Wells Fargo sees 25% upside. AstraZeneca buying Rhythm ($10.1B) for obesity drugs is competitor news, not a threat today.
+- **SNPS** ~$455 (+0.9%): `!` 8-K (Item 5.02) is the Chief Accounting Officer / Deputy CFO leaving Jan 4, 2027. He gave notice Dec 9, and the filing says it was not because of any disagreement. CFO takes over the accounting role for now. Planned and minor, not a sell reason. https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm
+- **META** ~$665 (+2.3%): UK CMA orders Meta to let rival AI agents onto WhatsApp (legal noise). Evercore names it a 2027 top pick (positive). FT reports Nvidia is giving Meta longer payment terms on chips.
+- **MA** ~$661 (-1.7%): UBS raised its target to $800 (positive). **AMGN** ~$477 (-1.0%): nothing new. No downgrades and no earnings due soon for any holding.
+
+**Scanner:** universe 0 days old (kept). Daily scan: 5,907 charts fetched, 1,505 scanned (closes through 12/14). 364 matched. 201 were swing setups (69 breakout_20d, 72 bull_flag, 60 reclaim_ma20), and most of the rest were oversold (a down day). Top 15 kept by dollar volume (held AMGN skipped): SPCX CSCO SHOP APP STX DIS LSCC MCD TJX ANET SPOT DDOG LNG RKLB RBLX.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5.
+- **LSCC** (+3%): a headline says it jumped on a Bank of America upgrade, but a web search could not confirm any December upgrade (BofA's last known rating is Underperform). **PASS** until confirmed.
+- **RKLB**: the "$591M Viasat contract" story refers to the Aug 17, 2026 deal (https://www.viasat.com/news/latest-news/government/2026/viasat-selects-rocket-lab-to-build-satellite-bus-for-ptsg/ ). Not fresh. **PASS.**
+- **DDOG** (+6.4%): software rebound "without company news". **PASS.**
+- **SHOP**: still on WATCH from yesterday (JPMorgan top 2027 pick), new 20-day high. Only if a slot opens.
+- **SPCX, CSCO, APP, STX, DIS, MCD, TJX, ANET, SPOT, LNG, RBLX**: opinion pieces or no fresh specific catalyst. **PASS.**
+
+**Today:** No BUY-AT-OPEN (portfolio full). Watch HUM near its $397.48 cut on PPI day.
+**Tool notes:** Scanner and news (with SEC) worked. Web search used for the market mood and to check LSCC/RKLB. stocktwits.com is blocked by the network allow-list. Facts/Congress tools skipped (no buy candidates).
+
 ## 2026-12-14 market-open
 - No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. SNPS bounced (+2.1%) away from its cut; LLY (-4.3%) is now the closest to its -7% cut at $1,322.88.
 

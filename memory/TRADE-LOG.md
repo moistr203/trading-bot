@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-15 pre-market
+- 7:05 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $385.03), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-14 midday
 - 1:12 PM ET: market open. AMGN 20 @ $473.57 (-1.8% from $482.01 entry), HUM 23 @ $406.33 (-4.9% from $427.40, down 2.0% today), LLY 7 @ $1,360.84 (-4.3% from $1,422.45), MA 14 @ $657.74 (-2.2% from $672.80), META 15 @ $661.66 (+1.9% from $649.43, down 3.7% today), SNPS 22 @ $455.25 (+0.9% from $450.98, up 4.7% today). None at the -7% cut (AMGN $448.27, HUM $397.48, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. **HUM is now the closest, about 2.2% above its cut**; LLY about 2.9% above. All six 10% GTC trailing stops are in place (AMGN stop $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS now $415.22). No stops to fix.
 - News in the last 6 hours: META down on the weekend global Facebook/Instagram/WhatsApp outage (https://finance.yahoo.com/markets/stocks/articles/meta-stocks-move-lower-global-174855507.html ); services are restored, and it is not fraud, a guidance cut or a downgrade. Citi positive on Muse AI user retention. LLY: FDA approved its oral GLP-1 pill Foundayo for type 2 diabetes (positive). HUM: no company news found (web search found nothing for today; likely sector drift). Rest is opinion pieces. No clearly bad news, so no closes.
