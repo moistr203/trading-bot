@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-15 market-open
+- No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. HUM bounced (+1.2%) away from its cut; LLY (-4.6%) is again the closest to its -7% cut at $1,322.88.
+
 ## 2026-12-15 pre-market
 **Market mood:** Futures slightly up ahead of **November PPI (wholesale inflation) this morning**. Headline: "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus" (Stocktwits via Yahoo). Monday the S&P 500 fell about 1% (Fool: https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/ ). Oracle beat overnight (cloud +80%), which may help AI names. Micron reports Wed Dec 17. I could not find exact futures numbers (stocktwits.com is not reachable from this session).
 

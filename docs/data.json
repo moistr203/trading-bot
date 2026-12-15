@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T06:08-06:00",
+ "generated_at": "2026-12-15T08:35-06:00",
  "account": {
-  "equity": "98513.2",
+  "equity": "98167.92",
   "last_equity": "98198.81",
   "cash": "40697.6",
-  "long_market_value": "57815.6",
-  "buying_power": "139210.8",
+  "long_market_value": "57470.32",
+  "buying_power": "138865.52",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "477.44",
-   "market_value": "9548.8",
-   "pl": "-91.4",
-   "pl_pct": -0.95,
+   "price": "470.88",
+   "market_value": "9417.6",
+   "pl": "-222.6",
+   "pl_pct": -2.31,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "408.82",
-   "market_value": "9402.86",
-   "pl": "-427.34",
-   "pl_pct": -4.35,
+   "price": "412.265",
+   "market_value": "9482.095",
+   "pl": "-348.105",
+   "pl_pct": -3.54,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "LLY",
    "qty": "7",
    "avg_entry": "1422.448571",
-   "price": "1372",
-   "market_value": "9604",
-   "pl": "-353.139997",
-   "pl_pct": -3.55,
+   "price": "1356.1",
+   "market_value": "9492.7",
+   "pl": "-464.439997",
+   "pl_pct": -4.66,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "661.44",
-   "market_value": "9260.16",
-   "pl": "-159.000002",
-   "pl_pct": -1.69,
+   "price": "654.49",
+   "market_value": "9162.86",
+   "pl": "-256.300002",
+   "pl_pct": -2.72,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "666",
-   "market_value": "9990",
-   "pl": "248.55",
-   "pl_pct": 2.55,
+   "price": "668.595",
+   "market_value": "10028.925",
+   "pl": "287.475",
+   "pl_pct": 2.95,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -83,10 +83,10 @@
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "454.99",
-   "market_value": "10009.78",
-   "pl": "88.22",
-   "pl_pct": 0.89,
+   "price": "449.37",
+   "market_value": "9886.14",
+   "pl": "-35.42",
+   "pl_pct": -0.36,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -375,6 +375,10 @@
   {
    "date": "2026-12-14",
    "close": 697.4
+  },
+  {
+   "date": "2026-12-15",
+   "close": 700.78
   }
  ],
  "buys_this_week": 0,
@@ -385,7 +389,7 @@
  },
  "latest": {
   "daily_summary": "## 2026-12-14 daily-summary\n- **Equity:** $98,254.31. Change today: -$192.14 (-0.20%). Since Day 0 ($100,000.00): -$1,745.69 (-1.75%).\n- **Cash:** $40,697.60 (about 41% cash, 59% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $476.23, P/L -1.20% (up 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **HUM** 23 shares, entry $427.40, now $408.82, P/L **-4.35%** (down 1.4% today). 10% trailing stop (GTC) in place, stop level $385.03.\n  - **LLY** 7 shares, entry $1,422.45, now $1,363.35, P/L -4.15%. 10% trailing stop (GTC) in place, stop level $1,306.13.\n  - **MA** 14 shares, entry $672.80, now $656.65, P/L -2.40%. 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $662.00, P/L +1.94% (down 3.7% today after the weekend Facebook/Instagram/WhatsApp outage). 10% trailing stop (GTC) in place, stop level $623.37.\n  - **SNPS** 22 shares, entry $450.98, now $452.85, P/L +0.41% (up 4.1% today). 10% trailing stop (GTC) in place, stop level $415.22.\n- **What the bot did today:** No trades today. We hold 6 of 6 positions (full), so no buys were possible, and no position hit its -7% cut or the +15% tighten level. META gave back part of Friday's gain after the outage; SNPS bounced away from its cut.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used.\n- **Watch next (Tue Dec 15):** HUM is now closest to its -7% cut ($397.48, about 2.8% below today's close), then LLY ($1,322.88, about 3.0% below). Other cuts: AMGN $448.27, MA $625.70, META $603.97, SNPS $419.41. Micron reports Wed Dec 17 (can move tech).",
-  "research": "## 2026-12-15 pre-market\n**Market mood:** Futures slightly up ahead of **November PPI (wholesale inflation) this morning**. Headline: \"Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus\" (Stocktwits via Yahoo). Monday the S&P 500 fell about 1% (Fool: https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/ ). Oracle beat overnight (cloud +80%), which may help AI names. Micron reports Wed Dec 17. I could not find exact futures numbers (stocktwits.com is not reachable from this session).\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS $415.22).\n- **HUM** $408.82 (-4.35%) is still closest to its -7% cut ($397.48, about 2.8% away). News: only a \"Strong Buy stocks\" list. PPI day: market-open/midday should watch it.\n- **LLY** ~$1,370 (-3.7%, cut $1,322.88): positive news. $30B buyback and dividend raise, Wells Fargo sees 25% upside. AstraZeneca buying Rhythm ($10.1B) for obesity drugs is competitor news, not a threat today.\n- **SNPS** ~$455 (+0.9%): `!` 8-K (Item 5.02) is the Chief Accounting Officer / Deputy CFO leaving Jan 4, 2027. He gave notice Dec 9, and the filing says it was not because of any disagreement. CFO takes over the accounting role for now. Planned and minor, not a sell reason. https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm\n- **META** ~$665 (+2.3%): UK CMA orders Meta to let rival AI agents onto WhatsApp (legal noise). Evercore names it a 2027 top pick (positive). FT reports Nvidia is giving Meta longer payment terms on chips.\n- **MA** ~$661 (-1.7%): UBS raised its target to $800 (positive). **AMGN** ~$477 (-1.0%): nothing new. No downgrades and no earnings due soon for any holding.\n\n**Scanner:** universe 0 days old (kept). Daily scan: 5,907 charts fetched, 1,505 scanned (closes through 12/14). 364 matched. 201 were swing setups (69 breakout_20d, 72 bull_flag, 60 reclaim_ma20), and most of the rest were oversold (a down day). Top 15 kept by dollar volume (held AMGN skipped): SPCX CSCO SHOP APP STX DIS LSCC MCD TJX ANET SPOT DDOG LNG RKLB RBLX.\n\n**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5.\n- **LSCC** (+3%): a headline says it jumped on a Bank of America upgrade, but a web search could not confirm any December upgrade (BofA's last known rating is Underperform). **PASS** until confirmed.\n- **RKLB**: the \"$591M Viasat contract\" story refers to the Aug 17, 2026 deal (https://www.viasat.com/news/latest-news/government/2026/viasat-selects-rocket-lab-to-build-satellite-bus-for-ptsg/ ). Not fresh. **PASS.**\n- **DDOG** (+6.4%): software rebound \"without company news\". **PASS.**\n- **SHOP**: still on WATCH from yesterday (JPMorgan top 2027 pick), new 20-day high. Only if a slot opens.\n- **SPCX, CSCO, APP, STX, DIS, MCD, TJX, ANET, SPOT, LNG, RBLX**: opinion pieces or no fresh specific catalyst. **PASS.**\n\n**Today:** No BUY-AT-OPEN (portfolio full). Watch HUM near its $397.48 cut on PPI day.\n**Tool notes:** Scanner and news (with SEC) worked. Web search used for the market mood and to check LSCC/RKLB. stocktwits.com is blocked by the network allow-list. Facts/Congress tools skipped (no buy candidates).",
+  "research": "## 2026-12-15 market-open\n- No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. HUM bounced (+1.2%) away from its cut; LLY (-4.6%) is again the closest to its -7% cut at $1,322.88.",
   "weekly_review": "## 2026-12-11 weekly-review\n**Busy week, hard market.** 4 buys (LLY, MA, SNPS, HUM), 1 sell (GOOGL cut at a loss). Fed hike Wed and a broad sell-off Thu.\n\n- **Equity:** start of week $99,315.08 (Fri Dec 4 close), now $98,411.44. Change: **-$903.64 (-0.91%)**. Since Day 0: -1.59%.\n- **SPY same week:** $728.16 (Dec 4 close) to $705.35 (Dec 11 close) = **-3.13%**. We beat SPY by about 2.2 points, mostly thanks to holding ~45% cash and META's +5.8% Friday jump.\n- **Closed trades:**\n  - GOOGL: entry $296.23 (Dec 1), exit $272.22 (Dec 10), **-8.1% (about -$792)**. Catalyst (Jefferies Buy + Morgan Stanley buy list) was wrong: AI/tech sold off and the analyst notes gave no support.\n- **Win rate:** 0 of 1 (0%). Average win: n/a. Average loss: -8.1%.\n- **Open trades:** META +5.8%, MA -1.6%, AMGN -2.0%, HUM -3.0%, LLY -3.3%, SNPS -4.0%. All have 10% GTC trailing stops. None near +15%.\n- **Rules broken / REFUSED messages:** no hard rule broken, no REFUSED messages. GOOGL was sold at -8.1%, past the -7% cut, because the bot only checks prices twice a day and the stock dropped fast on Dec 10. Not a rule break, but it shows the -7% cut can slip on big down days.\n  Soft guideline missed: last week's lesson said hold no more than two names per sector; HUM (Dec 11) made a third healthcare name (AMGN, LLY, HUM). It was noted in the research log, but the buy went ahead.\n- **Invested:** about 59% (target 75-85%). We hold 6 of 6 positions, so we are capped by position count, not ideas.\n- **Sector losing streaks:** Communication has 1 loss (GOOGL). No streak of 2, so no sector is paused. If META is also sold at a loss next, Communication pauses for 2 weeks.\n- **Buys used:** 4 of 5. Resets Monday.\n\n**Lessons:**\n1. Cash helped. In a week when SPY fell 3%, being ~45% in cash kept our loss under 1%. Don't rush to fill the 75-85% target in a falling market.\n2. Stick to \"max two per sector\". Half the portfolio is now healthcare (AMGN, LLY, HUM), so one bad healthcare day hits most of it. Next buys should come from other sectors.\n3. The -7% cut can slip on fast sell-offs (GOOGL left at -8.1%). When a stock is within about 2% of its cut going into a big news day (Fed, CPI), consider cutting earlier at the open check instead of waiting."
  }
 }

@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-15 market-open
+- 9:35 AM ET: market open (PPI day). AMGN 20 @ $471.58 (-2.2% from $482.01 entry), HUM 23 @ $413.90 (-3.2% from $427.40, up 1.2% today), LLY 7 @ $1,357.34 (-4.6% from $1,422.45), MA 14 @ $654.68 (-2.7% from $672.80), META 15 @ $669.49 (+3.1% from $649.43), SNPS 22 @ $449.32 (-0.4% from $450.98). None at the -7% cut (AMGN $448.27, HUM $397.48, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. LLY is now the closest, about 2.5% above its cut. All six 10% GTC trailing stops are in place (AMGN stop $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS $415.22). No stops to fix. No BUY-AT-OPEN in today's research (6 of 6 positions, full). No orders placed.
+
 ## 2026-12-15 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $385.03), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
