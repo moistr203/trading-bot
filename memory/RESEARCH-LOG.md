@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-16 market-open
+- No BUY-AT-OPEN ideas today, so nothing to re-check. LLY fell through its -7% cut at the open and was sold (see TRADE-LOG). That frees one slot (5 of 6); any new buy needs a fresh catalyst in a later pre-market research entry. HUM (-5.7%) and MA (-5.4%) are now closest to their cuts.
+
 ## 2026-12-16 pre-market
 **Market mood:** Futures point up. Headline: "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise" (IBD via Yahoo: https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html ). AI stocks rebounded as chip-demand fears eased. Micron reports Thu Dec 17. A web search found no exact futures numbers or data calendar for today.
 

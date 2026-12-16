@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-16 market-open
+- 9:35 AM ET: market open. AMGN 20 @ $461.88 (-4.2% from $482.01 entry), HUM 23 @ $403.14 (-5.7% from $427.40, down 3.2% today), LLY 7 @ $1,325.40 (-6.8% from $1,422.45), MA 14 @ $636.32 (-5.4% from $672.80), META 15 @ $666.90 (+2.7% from $649.43), SNPS 22 @ $455.29 (+1.0% from $450.98). All six 10% GTC trailing stops were in place. No stops to fix.
+- 9:36 AM ET: re-quoted LLY after a minute: $1,321.11 = **-7.1%**, below its -7% cut ($1,322.88).
+- 9:37 AM ET: **CLOSE LLY 7 shares** (market). Reason: hit the -7% cut rule (the 10% trailing stop at $1,306.13 had not hit yet). `close` canceled the LLY trailing stop first, then sold. **Filled 7 @ $1,320.21.** Result: about **-$716 (-7.2%)**. First closed trade in Healthcare (1 loss; the 2-losses-in-a-row sector rule is not triggered yet).
+- Others: none at their -7% cut (AMGN $448.27, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. **HUM is now closest, about 1.4% above its cut**; MA about 1.7% above. Remaining 5 trailing stops in place (AMGN $439.68, HUM $385.03, MA $613.38, META $623.37, SNPS $415.22).
+- No buys: today's research had no BUY-AT-OPEN idea. Now 5 of 6 positions, weekcount 0 of 5.
+
 ## 2026-12-16 pre-market
 - 7:05 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $385.03), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
