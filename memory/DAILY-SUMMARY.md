@@ -1,6 +1,20 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-16 daily-summary
+- **Equity:** $98,170.09. Change today: +$503.88 (+0.52%). Since Day 0 ($100,000.00): -$1,829.91 (-1.83%).
+- **Cash:** $49,939.09 (about 51% cash, 49% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $466.91, P/L -3.13% (up 0.6% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **HUM** 23 shares, entry $427.40, now $425.89, P/L -0.35% (up 2.1% today). 10% trailing stop (GTC) in place, stop level $392.31.
+  - **MA** 14 shares, entry $672.80, now $642.64, P/L **-4.48%** (up 0.4% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $678.38, P/L **+4.46%** (up 3.1% today). 10% trailing stop (GTC) in place, stop level $623.37.
+  - **SNPS** 22 shares, entry $450.98, now $451.12, P/L +0.03% (up 0.9% today). 10% trailing stop (GTC) in place, stop level $415.22.
+- **What the bot did today:** Sold all 7 LLY (Eli Lilly) at the open for $1,320.21, a loss of about $716 (-7.2%). Reason: LLY dropped below its -7% cut level ($1,322.88), and the rule says cut there even before the trailing stop hits. No buys: today's research had no buy-ready idea. The rest of the portfolio bounced, so equity still ended the day up.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used. We hold 5 of 6, so one slot is open.
+- **Watch next (Thu Dec 17):** MA is closest to its -7% cut ($625.70, about 2.6% below today's close), then AMGN ($448.27, about 4.0% below). Other cuts: HUM $397.48, META $603.97, SNPS $419.41. META needs $746.84 (+15%) before its stop gets tightened. Healthcare has 1 loss (LLY); one more Healthcare loss in a row (AMGN or HUM) would block new Healthcare buys for 2 weeks. Micron reports Thu Dec 17 (can move tech).
+
 ## 2026-12-15 daily-summary
 - **Equity:** $97,742.91. Change today: -$455.90 (-0.46%). Since Day 0 ($100,000.00): -$2,257.09 (-2.26%).
 - **Cash:** $40,697.60 (about 42% cash, 58% invested).
