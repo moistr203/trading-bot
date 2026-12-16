@@ -1,6 +1,28 @@
 # Research Log
 (newest at top)
 
+## 2026-12-16 pre-market
+**Market mood:** Futures point up. Headline: "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise" (IBD via Yahoo: https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html ). AI stocks rebounded as chip-demand fears eased. Micron reports Thu Dec 17. A web search found no exact futures numbers or data calendar for today.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS $415.22). No `!` 8-Ks, downgrades, lawsuits or near-term earnings for any holding.
+- **LLY** ~$1,342 (-5.6%) is the closest to its -7% cut ($1,322.88, about 1.5% away). News: opinion only ("Why is everybody paying a premium for Lilly stock?"). Market-open/midday: watch it closely.
+- **MA** ~$639 (-5.0%, cut $625.70, about 2.1% away): only a "bigger fall than the market" recap. Watch.
+- **AMGN** ~$463 (-3.9%, cut $448.27): nothing new. **HUM** $417 (-2.4%): nothing new.
+- **META** ~$668 (+2.9%): teen safety tools, Mahaney top-3 pick (positive). **SNPS** ~$448 (-0.7%): will show AI tools at CES 2027 (minor).
+
+**Scanner:** universe 2 days old (kept). Daily scan: 5,907 charts fetched, 1,533 scanned (closes through 12/14 again, Yahoo data lag). 375 matched; 198 were swing setups (61 breakout_20d, 80 bull_flag, 57 reclaim_ma20). Top 15 kept by dollar volume (held AMGN skipped): SPCX CSCO RYTM SHOP APP STX DIS ANET TJX DDOG MCD LNG RKLB INSM PRM.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5.
+- **RYTM**: being bought by AstraZeneca for $11.2B. A takeover target pins to the deal price, no upside. **PASS.**
+- **RKLB**: FCC approved its Iridium takeover (real news), but the deal is a long-known event. **PASS.**
+- **APP**: headline about a JPMorgan upgrade; portfolio full, not checked further. **WATCH.**
+- **SHOP**: still WATCH (JPMorgan top 2027 pick). Only if a slot opens.
+- **DIS** (BofA target $195), **MCD** (Wells Fargo target $320): target raises, not fresh upgrades. **PASS.**
+- **SPCX, CSCO, STX, ANET, TJX, DDOG, LNG, INSM, PRM**: opinion pieces or no fresh specific catalyst. **PASS.**
+
+**Today:** No BUY-AT-OPEN (portfolio full). Watch LLY near its $1,322.88 cut and MA near $625.70.
+**Tool notes:** Scanner and news (with SEC) worked. Web search found nothing for today's futures. Facts/Congress tools skipped (no buy candidates).
+
 ## 2026-12-15 market-open
 - No BUY-AT-OPEN ideas today (portfolio full, 6 of 6). Nothing to re-check. HUM bounced (+1.2%) away from its cut; LLY (-4.6%) is again the closest to its -7% cut at $1,322.88.
 

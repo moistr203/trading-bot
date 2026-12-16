@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-16 pre-market
+- 7:05 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $385.03), LLY 7 sh (stop $1,306.13), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-15 midday
 - 1:12 PM ET: market open (PPI day). AMGN 20 @ $466.19 (-3.3% from $482.01 entry, down 1.8% today), HUM 23 @ $413.26 (-3.3% from $427.40, up 1.1% today), LLY 7 @ $1,344.85 (**-5.5%** from $1,422.45), MA 14 @ $643.05 (-4.4% from $672.80, down 2.1% today), META 15 @ $668.83 (+3.0% from $649.43), SNPS 22 @ $453.50 (+0.6% from $450.98). None at the -7% cut (AMGN $448.27, HUM $397.48, LLY $1,322.88, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. **LLY is the closest, about 1.6% above its cut**; MA about 2.7% above. All six 10% GTC trailing stops are in place (AMGN stop $439.68, HUM $385.03, LLY $1,306.13, MA $613.38, META $623.37, SNPS $415.22). No stops to fix.
 - News in the last 6 hours: only opinion pieces and sector stories (Nvidia new low on chip-financing worries, AstraZeneca buying an obesity drugmaker, Sweetgreen adding Meta's Muse AI ordering, a bank sees 55% upside in SNPS, HUM veterans partnership). No fraud, guidance cut or downgrade for any holding, so no closes.
