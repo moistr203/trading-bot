@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-17 daily-summary
+- **Equity:** $99,145.98. Change today: +$983.18 (+1.00%). Since Day 0 ($100,000.00): -$854.02 (-0.85%).
+- **Cash:** $40,404.88 (about 41% cash, 59% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $471.96, P/L -2.08% (up 1.1% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $449.73, P/L -0.94% (bought today). 10% trailing stop (GTC) in place, stop level $408.09.
+  - **HUM** 23 shares, entry $427.40, now $429.11, P/L +0.40% (up 0.8% today). 10% trailing stop (GTC) in place, stop level $392.31.
+  - **MA** 14 shares, entry $672.80, now $645.77, P/L **-4.02%** (up 0.5% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $701.50, P/L **+8.02%** (up 3.5% today). 10% trailing stop (GTC) in place, stop level now $641.17.
+  - **SNPS** 22 shares, entry $450.98, now $473.85, P/L **+5.07%** (up 5.0% today). 10% trailing stop (GTC) in place, stop level now $427.50.
+- **What the bot did today:** Bought 21 shares of APP (AppLovin) at the open for $454.00 (about 10% of equity). Reason: AppLovin made a binding all-cash offer to buy Criteo (Dec 16 8-K) to grow its e-commerce ads business. Sized small because the overall market trend is still down. A 10% trailing stop was placed right after. No sells: no position hit its -7% cut. Tech rebounded (SNPS +5%, META +3.5%), so the account had its best day in a while.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used (APP). We hold 6 of 6 (full).
+- **Watch next (Fri Dec 18):** MA is closest to its -7% cut ($625.70, about 3.1% below today's close), then AMGN ($448.27, about 5.0% below). Other cuts: APP $422.22, HUM $397.48, META $603.97, SNPS $419.41. META needs $746.84 (+15%) and SNPS $518.63 before their stops get tightened. Micron reported after today's close, which can move tech (SNPS, APP, META) tomorrow. Friday = weekly review.
+
 ## 2026-12-16 daily-summary
 - **Equity:** $98,170.09. Change today: +$503.88 (+0.52%). Since Day 0 ($100,000.00): -$1,829.91 (-1.83%).
 - **Cash:** $49,939.09 (about 51% cash, 49% invested).
