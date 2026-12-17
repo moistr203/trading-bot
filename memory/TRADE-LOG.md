@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-17 pre-market
+- 7:10 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $392.31), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-16 midday
 - 1:12 PM ET: market open, broad bounce. AMGN 20 @ $471.67 (-2.1% from $482.01 entry, up 1.6% today), HUM 23 @ $431.89 (**+1.1%** from $427.40, up 3.6% today), MA 14 @ $645.21 (-4.1% from $672.80), META 15 @ $667.37 (+2.8% from $649.43), SNPS 22 @ $450.87 (0.0% from $450.98). None at the -7% cut (AMGN $448.27, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. **MA is closest, about 3.0% above its cut.** All five 10% GTC trailing stops are in place (AMGN stop $439.68, HUM now $392.31, MA $613.38, META $623.37, SNPS $415.22). No stops to fix.
 - News in the last 6 hours: mostly opinion pieces (META teen safety tools, BofA says chip stocks could fall more, health-insurer outlooks). META headline "Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development" (https://finance.yahoo.com/technology/ai/articles/four-states-sue-anthropic-meta-164424357.html ): a web search could not confirm a new state suit; the closest match is a Nov 12 nonprofit suit (https://thedailyrecord.com/2026/11/12/nonprofits-sue-openai-google-anthropic-halt-frontier-ai/ ). Legal noise, not fraud/guidance cut/downgrade, and META is up 1.4% today. No closes.

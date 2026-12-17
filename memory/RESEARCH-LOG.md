@@ -1,6 +1,29 @@
 # Research Log
 (newest at top)
 
+## 2026-12-17 pre-market
+**Market mood:** Futures up for a second day on a tech/AI rebound ("Tech Rebound, AI Deals Buoy US Futures Premarket Thursday", Yahoo). Today: **Micron (MU) earnings after the close**, Commerce Sec. Lutnick Senate testimony, ECB and Bank of England rate decisions. SPY $696 is **below** its 20-day average ($718); XLK (tech) $156.5 below its 20-day ($158.9); XLI (industrials) $160.1 below its 20-day ($164.8). The broad market is still in a downtrend, so size small. Web pages (Yahoo, 247wallst, proactiveinvestors) could not be opened from this session, and a web search found no exact futures numbers.
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops: AMGN $439.68, HUM $392.31, MA $613.38, META $623.37, SNPS $415.22). No `!` 8-Ks, downgrades or near-term earnings for any holding.
+- **MA** ~$642 (-4.5%) is closest to its -7% cut ($625.70, ~2.6% away). News: Mastercard AI card-spend product (positive, minor).
+- **AMGN** ~$467 (-3.2%, cut $448.27): nothing new. **HUM** ~$422 (-1.3%, cut $397.48): nothing new.
+- **META** ~$689 pre-market (+6.2%): legal noise (more fines/lawsuits over ads and AI; states suing AI firms), ARK sold some. Not a sell reason. +15% tighten level is $746.84.
+- **SNPS** ~$460 pre-market (+2.0%): nothing new. Micron's report tonight can move chip/tech names.
+
+**Scanner:** universe 1 day old (kept). Daily scan (closes through 12/16): 5,907 fetched, 1,635 scanned, 564 matched; 297 swing setups (79 breakout_20d, 96 bull_flag, 122 reclaim_ma20). Top 15 swing hits by dollar volume: MU AMD AVGO SNDK CSCO CRWV PLTR NFLX GEV APP WDC IBM STX BE SKHY.
+
+**Ideas:** 5 of 6 positions (1 slot open). Weekcount 0 of 5. Invested ~49%.
+- **APP (AppLovin), bull_flag / at 20-day closing high.** Catalyst: on Dec 16 AppLovin filed an 8-K saying it made a **binding all-cash offer to buy Criteo for $27.50/share (~$1.5B)** to grow its e-commerce ads business and launch it in the EU. Source (primary): https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm . Earnings quality strong: Q3 2026 revenue +55.5% y/y, EPS +75.5% y/y (10-Q https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm ). Next earnings expected early Feb (not within 2 days). Not up >8% (+3.6% yesterday). Sector: Tech (we hold SNPS only, so 2 tech max is OK). XLK and SPY below 20-day averages. Caveat: the deal is small for APP, and Criteo has not accepted yet; ARK trimmed APP.
+  Plan: entry ~$448, **stop $412 (-8%)**, **target $520 (+16%)** = 2:1. **Size 10% of equity (~21 shares)** because the market trend is down and Micron reports tonight. **Skip if** APP opens above $484 (+8% chase) or below $435 (gap down with no news). **Verdict: BUY-AT-OPEN (small).**
+- **GEV:** headline "GE Vernova Doubles Its Dividend for the Second Time in 12 Months" (247wallst), but a web search only found the Dec 2025 doubling and the Oct 2026 buyback raise, and no new 8-K. Catalyst not confirmed, and it ran +8.6% yesterday. **PASS.**
+- **MU:** reports earnings today. Earnings rule. **PASS.**
+- **SNDK, WDC, STX, SKHY:** moved 9-12% yesterday in sympathy with Micron's $8.5B Apple memory deal; not their own catalyst, and chasing. **PASS.**
+- **AVGO:** SpaceX chip report was denied by Elon Musk. **PASS.** **CRWV:** +14% yesterday, analyst fair-value trim. **PASS.**
+- **AMD, CSCO, PLTR, NFLX, IBM, BE:** opinion pieces or sector moves, no specific fresh catalyst. **PASS.**
+
+**Today:** BUY-AT-OPEN APP (10%, skip above $484 or below $435). Watch MA near its $625.70 cut.
+**Tool notes:** Scanner, news (with SEC) and facts worked. Web fetch of news sites is blocked in this session (used web search instead). Congress tool skipped.
+
 ## 2026-12-16 market-open
 - No BUY-AT-OPEN ideas today, so nothing to re-check. LLY fell through its -7% cut at the open and was sold (see TRADE-LOG). That frees one slot (5 of 6); any new buy needs a fresh catalyst in a later pre-market research entry. HUM (-5.7%) and MA (-5.4%) are now closest to their cuts.
 
