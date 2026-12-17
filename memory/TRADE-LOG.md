@@ -11,6 +11,11 @@
 ## Orders
 (newest at top)
 
+## 2026-12-17 midday
+- 1:02 PM ET: market open, tech up. AMGN 20 @ $471.84 (-2.1% from $482.01), APP 21 @ $445.64 (-1.8% from $454.00), HUM 23 @ $430.31 (+0.7% from $427.40), MA 14 @ $645.32 (-4.1% from $672.80), META 15 @ $708.37 (**+9.1%** from $649.43, up 4.5% today), SNPS 22 @ $473.34 (+5.0% from $450.98, up 4.9% today). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP $408.09, HUM $392.31, MA $613.38, META now $641.17, SNPS now $427.50). No stops to fix.
+- News (last 6 hours): opinion pieces and minor items. APP headline "Gaming Softness and Guidance Miss Weighed on AppLovin" is a recap of the August Q2 report, not new (https://www.fool.com/investing/2026/08/06/why-applovin-stock-tumbled-today/ ); APP also got positive Oppenheimer/Mizuho notes on the Criteo deal. META: legal/regulatory noise (state AI suits, UK WhatsApp order). SNPS filed a routine "other events" 8-K (not flagged important). No fraud, guidance cut or major downgrade. No closes.
+- No midday buy: portfolio is full (6 of 6). Weekcount 1 of 5. Nothing needed doing; no orders placed.
+
 ## 2026-12-17 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $466.16 (-3.3% from $482.01 entry), HUM 23 @ $422.37 (-1.2% from $427.40), MA 14 @ $640.57 (**-4.8%** from $672.80), META 15 @ $688.49 (+6.0% from $649.43), SNPS 22 @ $467.55 (+3.7% from $450.98, up 3.6% today). None at the -7% cut (AMGN $448.27, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. MA is closest, about 2.3% above its cut. All five 10% GTC trailing stops in place (AMGN $439.68, HUM $392.31, MA $613.38, META now $625.50, SNPS now $423.95). No stops to fix.
 - 9:36 AM ET: **BUY APP 21 shares** (market). Re-check: quote $453.15, +1.0% vs yesterday's close $448.46 (inside the $435-$484 range, not chasing). Weekcount 0 of 5 before this buy. Size: 10% of $98,574 equity / $453.15 = 21 shares (small, because the market trend is down and Micron reports tonight). **Filled 21 @ $454.00** (cost about $9,534).
