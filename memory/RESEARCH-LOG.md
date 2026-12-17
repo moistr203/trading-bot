@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-17 market-open
+- Re-checked APP (the only BUY-AT-OPEN): quote $453.15, +1.0% vs yesterday's $448.46 close, inside the $435-$484 range and well above the planned stop. Checklist still passes (catalyst: Criteo offer 8-K; not up >8%; stop ~$413 (-9%) and target ~$536 (+18%) = 2:1; weekcount 0 of 5). Bought 21 shares @ $454.00 (10%). Target adjusted from $520 to ~$536 so reward stays 2x the risk at the actual fill. Portfolio now full (6 of 6).
+
 ## 2026-12-17 pre-market
 **Market mood:** Futures up for a second day on a tech/AI rebound ("Tech Rebound, AI Deals Buoy US Futures Premarket Thursday", Yahoo). Today: **Micron (MU) earnings after the close**, Commerce Sec. Lutnick Senate testimony, ECB and Bank of England rate decisions. SPY $696 is **below** its 20-day average ($718); XLK (tech) $156.5 below its 20-day ($158.9); XLI (industrials) $160.1 below its 20-day ($164.8). The broad market is still in a downtrend, so size small. Web pages (Yahoo, 247wallst, proactiveinvestors) could not be opened from this session, and a web search found no exact futures numbers.
 

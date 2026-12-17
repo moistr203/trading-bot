@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-17 market-open
+- 9:35 AM ET: market open. AMGN 20 @ $466.16 (-3.3% from $482.01 entry), HUM 23 @ $422.37 (-1.2% from $427.40), MA 14 @ $640.57 (**-4.8%** from $672.80), META 15 @ $688.49 (+6.0% from $649.43), SNPS 22 @ $467.55 (+3.7% from $450.98, up 3.6% today). None at the -7% cut (AMGN $448.27, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level. MA is closest, about 2.3% above its cut. All five 10% GTC trailing stops in place (AMGN $439.68, HUM $392.31, MA $613.38, META now $625.50, SNPS now $423.95). No stops to fix.
+- 9:36 AM ET: **BUY APP 21 shares** (market). Re-check: quote $453.15, +1.0% vs yesterday's close $448.46 (inside the $435-$484 range, not chasing). Weekcount 0 of 5 before this buy. Size: 10% of $98,574 equity / $453.15 = 21 shares (small, because the market trend is down and Micron reports tonight). **Filled 21 @ $454.00** (cost about $9,534).
+  Reason: AppLovin's Dec 16 8-K: binding all-cash offer to buy Criteo for $27.50/share (~$1.5B) to grow e-commerce ads (see 2026-12-17 pre-market research).
+  Plan: cut at -7% ($422.22) if the stop hasn't hit; planned stop about $413 (-9%); target about $536 (+18%, 2:1).
+- 9:37 AM ET: **TRAILING STOP APP 21 shares, 10% GTC** placed (starts near $408.60 and rises with the price). Order accepted. Now 6 of 6 positions (full), weekcount 1 of 5. Tech: 2 positions (SNPS, APP).
+
 ## 2026-12-17 pre-market
 - 7:10 AM ET: AMGN 20 sh (stop $439.68), HUM 23 sh (stop $392.31), MA 14 sh (stop $613.38), META 15 sh (stop $623.37) and SNPS 22 sh (stop $415.22) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
