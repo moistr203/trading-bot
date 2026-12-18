@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-18 pre-market
+- 7:15 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $408.09), HUM 23 sh (stop $392.31), MA 14 sh (stop $613.38), META 15 sh (stop $641.17) and SNPS 22 sh (stop $427.50) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-17 midday
 - 1:02 PM ET: market open, tech up. AMGN 20 @ $471.84 (-2.1% from $482.01), APP 21 @ $445.64 (-1.8% from $454.00), HUM 23 @ $430.31 (+0.7% from $427.40), MA 14 @ $645.32 (-4.1% from $672.80), META 15 @ $708.37 (**+9.1%** from $649.43, up 4.5% today), SNPS 22 @ $473.34 (+5.0% from $450.98, up 4.9% today). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP $408.09, HUM $392.31, MA $613.38, META now $641.17, SNPS now $427.50). No stops to fix.
 - News (last 6 hours): opinion pieces and minor items. APP headline "Gaming Softness and Guidance Miss Weighed on AppLovin" is a recap of the August Q2 report, not new (https://www.fool.com/investing/2026/08/06/why-applovin-stock-tumbled-today/ ); APP also got positive Oppenheimer/Mizuho notes on the Criteo deal. META: legal/regulatory noise (state AI suits, UK WhatsApp order). SNPS filed a routine "other events" 8-K (not flagged important). No fraud, guidance cut or major downgrade. No closes.

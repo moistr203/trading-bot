@@ -1,6 +1,27 @@
 # Research Log
 (newest at top)
 
+## 2026-12-18 pre-market
+**Market mood:** Futures slightly lower. Micron's results last night beat, but its revenue outlook fell short of some estimates; MU about -6% pre-market and chip stocks are dragging ("Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Rally", IBD via Yahoo: https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html ; https://investorshub.advfn.com/market-news/article/42162/micron-technology-shares-fall-6-as-second-quarter-revenue-outlook-falls-short-of-some-analyst-expectations ). Friday Dec 18 is a quarterly options-expiration day, so expect extra volume and swings. A web search found no exact futures numbers or data calendar for today. **SPY $719.07 is now just above its 20-day average ($717.56)** for the first time in a while. XLK (tech) $165.53 above its 20-day ($158.98). XLV (healthcare) $177.77 below its 20-day ($181.21).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, APP $408.09, HUM $392.31, MA $613.38, META $641.17, SNPS $427.50). No `!` 8-Ks, downgrades, lawsuits or near-term earnings for any holding.
+- **MA** $646.80 (-3.9%, cut $625.70, ~3.3% away): only comparison/opinion pieces. Still the weakest name.
+- **AMGN** $475 (-1.5%): dividend raised ~5% (positive, minor). **HUM** $430 (+0.6%): opinion pieces only.
+- **APP** $448 (-1.3%): opinion pieces about the stock's drop over the year; no new news on the Criteo offer.
+- **META** $705 (+8.6%): lost a UK legal challenge over Ofcom fees/possible fines (small, regulatory noise). +15% tighten level is $746.84.
+- **SNPS** $473 (+4.9%): "looks fully priced" opinion piece. Chip/tech weakness after Micron could pull it back today. +15% tighten level $518.63.
+
+**Scanner:** universe 2 days old (kept). Daily scan (closes through 12/17): 5,907 fetched, 1,606 scanned, 631 matched; 424 swing setups (198 breakout_20d, 32 bull_flag, 194 reclaim_ma20). Top 15 swing hits by dollar volume (held META, APP skipped): MU SPCX AVGO AMZN GOOGL MRNA INTC MRVL TSM ORCL CSCO PLTR WDC STX LITE.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 1 of 5. Invested ~59%.
+- **MU:** earnings were last night and the stock is falling on the outlook. **PASS.**
+- **AVGO, INTC, MRVL, TSM, WDC, STX, LITE:** chip rally of +7% to +11% yesterday (sector move, not their own catalyst; several would be chasing) and now falling pre-market after Micron. Wells Fargo cut its INTC target ($80 to $50) and Sandisk target. **PASS.**
+- **MRNA:** interim Phase 2 data for its bladder cancer vaccine (a real catalyst), but it jumped 9.6% yesterday, so buying now is chasing, and we have no open slot. **WATCH** for a calmer entry if a slot opens next week.
+- **ORCL, PLTR, AMZN, GOOGL, CSCO, SPCX:** opinion pieces, sector moves or legal noise (SPCX Senate probe). No specific fresh catalyst. **PASS.**
+
+**Today:** No BUY-AT-OPEN. Portfolio is full. Watch MA near its $625.70 cut and chip weakness in SNPS.
+**Tool notes:** Scanner and news worked. Facts and Congress tools not needed (no buy candidates). Web search found no exact futures numbers.
+
 ## 2026-12-17 market-open
 - Re-checked APP (the only BUY-AT-OPEN): quote $453.15, +1.0% vs yesterday's $448.46 close, inside the $435-$484 range and well above the planned stop. Checklist still passes (catalyst: Criteo offer 8-K; not up >8%; stop ~$413 (-9%) and target ~$536 (+18%) = 2:1; weekcount 0 of 5). Bought 21 shares @ $454.00 (10%). Target adjusted from $520 to ~$536 so reward stays 2x the risk at the actual fill. Portfolio now full (6 of 6).
 
