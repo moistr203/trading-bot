@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-18 daily-summary
+- **Equity:** $100,560.43. Change today: +$1,362.53 (+1.37%). Since Day 0 ($100,000.00): **+$560.43 (+0.56%)**, back above the starting balance for the first time in a while.
+- **Cash:** $40,404.87 (about 40% cash, 60% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $473.00, P/L -1.87% (up 0.2% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $491.75, P/L **+8.31%** (up 9.3% today). 10% trailing stop (GTC) in place, stop level now $446.90.
+  - **HUM** 23 shares, entry $427.40, now $431.75, P/L +1.02% (up 0.6% today). 10% trailing stop (GTC) in place, stop level $392.31.
+  - **MA** 14 shares, entry $672.80, now $654.80, P/L -2.67% (up 1.4% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $712.46, P/L **+9.71%** (up 1.2% today). 10% trailing stop (GTC) in place, stop level $644.74.
+  - **SNPS** 22 shares, entry $450.98, now $480.88, P/L **+6.63%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level now $436.61.
+- **What the bot did today:** No trades today. The portfolio is full (6 of 6), today's research had no buy-ready idea, and no position hit its -7% cut or the +15% level where the stop gets tightened. All six names rose; APP jumped 9% as analysts stayed positive on its Criteo bid.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used (APP). The count resets Monday.
+- **Watch next (Mon Dec 21):** MA is still closest to its -7% cut ($625.70, about 4.4% below today's close), then AMGN ($448.27, about 5.2% below). Other cuts: APP $422.22, HUM $397.48, META $603.97, SNPS $419.41. Tighten levels (+15%): META $746.84 (4.8% away), APP $522.10 (6.2% away), SNPS $518.63. Holiday-shortened week ahead (Christmas Fri Dec 25), so trading may be thin.
+
 ## 2026-12-17 daily-summary
 - **Equity:** $99,145.98. Change today: +$983.18 (+1.00%). Since Day 0 ($100,000.00): -$854.02 (-0.85%).
 - **Cash:** $40,404.88 (about 41% cash, 59% invested).
