@@ -1,6 +1,26 @@
 # Weekly Review
 (newest at top)
 
+## 2026-12-18 weekly-review
+**Quiet week, good finish.** 1 buy (APP), 1 sell (LLY cut at a loss). Market fell Mon-Tue, then rallied hard Thu-Fri.
+
+- **Equity:** start of week $98,429.01 (Fri Dec 11 close), now $100,532.14. Change: **+$2,103.13 (+2.14%)**. Since Day 0: +0.53%, back above $100,000.
+- **SPY same week:** $705.35 (Dec 11 close) to $727.31 (Dec 18 close) = **+3.11%**. We lagged SPY by about 1 point, mainly because ~40% of the account sat in cash during the rally.
+- **Closed trades:**
+  - LLY: entry $1,422.45 (Dec 7), exit $1,320.21 (Dec 16), **-7.2% (about -$716)**. Catalyst (retatrutide beat Zepbound in a Phase 3 trial) was wrong for the stock: good science news was already priced in and healthcare drifted lower.
+- **Win rate:** this week 0 of 1. All time 0 of 2 (0%). Average win: n/a. Average loss: -7.65% (GOOGL -8.1%, LLY -7.2%).
+- **Open trades:** META +9.8%, APP +7.8%, SNPS +6.6%, HUM +0.8%, AMGN -1.5%, MA -2.7%. All six have 10% GTC trailing stops. None at +15% yet (META closest, ~4.8% away).
+- **Rules broken / REFUSED messages:** none. LLY was cut at -7.2%, very close to the -7% line, so the cut rule worked well this time. Every position kept its stop all week.
+- **Invested:** about 60% (target 75-85%). 6 of 6 positions, so we are capped by position count.
+- **Sector losing streaks:** Healthcare 1 loss (LLY), Communication 1 loss (GOOGL). No sector has 2 in a row, so nothing is paused. A loss on AMGN or HUM would pause Healthcare; a loss on META would pause Communication.
+- **Sector mix:** back to max two per sector (Healthcare: AMGN, HUM; Tech: SNPS, APP; Communication: META; Financials: MA). Last week's lesson was followed.
+- **Buys used:** 1 of 5. Resets Monday.
+
+**Lessons:**
+1. Winners need room. META, SNPS and APP were all red at some point and are now +7-10%. The 10% trailing stops let them recover; don't cut early just because a stock is slightly down.
+2. Good news is not always a good trade. LLY's strong trial data did not lift the stock; when news is great but the stock doesn't react in the first day or two, treat that as a warning.
+3. Cash cuts both ways. It protected us last week, but cost us about 1 point vs SPY in this week's rally. Keep the target in mind, but only add on real catalysts.
+
 ## 2026-12-11 weekly-review
 **Busy week, hard market.** 4 buys (LLY, MA, SNPS, HUM), 1 sell (GOOGL cut at a loss). Fed hike Wed and a broad sell-off Thu.
 

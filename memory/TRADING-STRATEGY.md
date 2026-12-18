@@ -24,3 +24,8 @@ The hard rules live in CLAUDE.md and scripts/alpaca.py. This file only records l
 - Cash protects in a falling market. ~45% cash kept a -3.1% SPY week to -0.9% for us. Don't rush to fill the invested target when the market is weak.
 - Hold max two names per sector. Three healthcare names (AMGN, LLY, HUM) put half the portfolio in one sector; pick the next buys from other sectors.
 - The -7% cut can slip on fast drops (GOOGL exited at -8.1%). If a stock is within ~2% of its cut before a big news day (Fed, CPI), consider cutting at the open check.
+
+### 2026-12-18
+- Winners need room. META, SNPS and APP were all red at some point and are now +7-10%; the 10% trailing stop let them recover.
+- Good news is not always a good trade. If great news gets no lift in a day or two (LLY), treat it as a warning.
+- Cash cuts both ways: it protected us in a down week but cost ~1 point vs SPY in a rally. Add on real catalysts, never force it.
