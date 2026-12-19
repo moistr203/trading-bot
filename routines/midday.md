@@ -20,6 +20,9 @@ Do not create a .env file. Do not use curl. Do not work around it.
 5. Do NOT open new positions at midday unless a BUY-AT-OPEN idea from today's research log could not be
    bought at open and still passes the full checklist.
 6. Log any action in TRADE-LOG.md. If nothing needed doing, write one line saying so.
+7. Opening-range box log (signals only): `python3 .claude/skills/orb-box/orb.py run --log`. It adds this
+   morning's result to memory/ORB-LOG.md. Never place, size or change an order because of it. If it fails,
+   write one line in TRADE-LOG.md and carry on.
 
 Notify: only if you closed a position or tightened a stop, send `bash scripts/notify.sh "<what and why>"`.
 Keep messages short and plain English. Notification problems never stop the run.
