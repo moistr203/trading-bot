@@ -1,6 +1,26 @@
 # Research Log
 (newest at top)
 
+## 2026-12-21 pre-market
+**Market mood:** Futures firmer after last week's rally; tech/AI leading pre-bell and Asian/European chip stocks up ("Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up", "Global chip stocks climb as Asian gains spark hopes for AI rebound", Yahoo headlines via the news tool). Overnight: S&P 500 and Nasdaq futures up, Dow futures slightly down (https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu ). Holiday-shortened week (Christmas Fri Dec 25), so trading may be thin. A web search found no exact futures numbers or data calendar for today. **SPY $727.31 above its 20-day average ($718.13).** XLK (tech) $168.30 above its 20-day ($159.36). XLV (healthcare) $178.08 below its 20-day ($181.24).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, APP $446.90, HUM $392.31, MA $613.38, META $644.74, SNPS $436.61). No downgrades, lawsuits or near-term earnings found for any holding (SEC 8-K check on holdings ran OK, nothing flagged).
+- **META** ~$731 pre-market (**+12.6%**): opinion pieces on AI capex and Meta's bond spreads; Muse chats to be used for ad targeting (positive). **+15% tighten level $746.84 is only ~2% away**: market-open/midday should tighten the trail to 7% if it gets there (7% trail would sit ~7% below price, fine vs the 3% rule).
+- **APP** ~$499 pre-market (+10.0%): valuation opinion piece only. +15% tighten level $522.10.
+- **SNPS** ~$483 (+7.0%), **HUM** ~$430 (+0.6%), **AMGN** ~$473 (-1.9%): nothing new.
+- **MA** ~$654 (-2.8%, cut $625.70, ~4.3% away): Visa-vs-Mastercard opinion piece only. Still the weakest name.
+
+**Scanner:** universe refreshed (was 7 days old): 5,901 symbols. Daily scan (closes through 12/18): 2,059 scanned, 622 matched; 478 swing setups (261 breakout_20d, 31 bull_flag, 186 reclaim_ma20). Top 15 swing hits by dollar volume (held META, APP skipped): SPCX NVDA AVGO AMZN TSLA AMD GOOG BRK.B CSCO TXN PLTR V ORCL CRWV IBM.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5 (new week). Invested ~60%.
+- **AMZN:** agreement with Vistra and X-energy on a ~1 GW nuclear (SMR) project in Pennsylvania, plus a Zipline drone deal. Real company news but small for Amazon's size. **WATCH** only (no slot).
+- **PLTR, TSLA, CSCO, TXN, CRWV:** moved +4-8% Friday on a broad tech/AI rally, not their own specific catalyst (PLTR headline is a CEO interview). **PASS.**
+- **NVDA, AVGO, AMD, GOOG, ORCL, IBM, SPCX, BRK.B, V:** opinion/sector pieces, AI-debt and index-inclusion noise. No fresh specific catalyst. **PASS.**
+- **MRNA** (watch from last week): no slot open. Still WATCH.
+
+**Today:** No BUY-AT-OPEN. Portfolio is full. Watch META near its +15% tighten level ($746.84) and MA near its $625.70 cut.
+**Tool notes:** Scanner OK. News tool on holdings OK; on the top 15 the SEC 8-K fetch timed out, so that run used headlines only (`--no-sec`). Facts and Congress tools not needed (no buy candidates). Web search found no exact futures numbers.
+
 ## 2026-12-18 pre-market
 **Market mood:** Futures slightly lower. Micron's results last night beat, but its revenue outlook fell short of some estimates; MU about -6% pre-market and chip stocks are dragging ("Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Rally", IBD via Yahoo: https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html ; https://investorshub.advfn.com/market-news/article/42162/micron-technology-shares-fall-6-as-second-quarter-revenue-outlook-falls-short-of-some-analyst-expectations ). Friday Dec 18 is a quarterly options-expiration day, so expect extra volume and swings. A web search found no exact futures numbers or data calendar for today. **SPY $719.07 is now just above its 20-day average ($717.56)** for the first time in a while. XLK (tech) $165.53 above its 20-day ($158.98). XLV (healthcare) $177.77 below its 20-day ($181.21).
 

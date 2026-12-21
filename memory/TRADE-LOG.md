@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-21 pre-market
+- 7:10 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $446.90), HUM 23 sh (stop $392.31), MA 14 sh (stop $613.38), META 15 sh (stop $644.74) and SNPS 22 sh (stop $436.61) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-18 midday
 - 1:02 PM ET: market open. AMGN 20 @ $475.07 (-1.4% from $482.01), APP 21 @ $482.40 (**+6.3%** from $454.00, up 7.2% today), HUM 23 @ $430.41 (+0.7% from $427.40), MA 14 @ $658.06 (-2.2% from $672.80, up 1.9% today), META 15 @ $715.19 (**+10.1%** from $649.43), SNPS 22 @ $480.55 (+6.6% from $450.98). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, SNPS $518.63, APP $522.10). All six 10% GTC trailing stops in place (AMGN $439.68, APP now $435.15, HUM $392.31, MA $613.38, META now $644.74, SNPS now $436.61). No stops to fix.
 - News (last 6 hours): positive or opinion only. META: RBC names it a best idea for 2027 (https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-rbc-names-165047080.html ); UK Online Safety Act court loss is regulatory noise. APP: Needham sees 22% upside after the Criteo bid (https://www.tikr.com/blog/applovin-is-still-down-for-the-year-why-needham-sees-22-upside-after-the-criteo-bid ). AMGN: Oppenheimer positive on pipeline. No fraud, guidance cut or major downgrade. No closes.
