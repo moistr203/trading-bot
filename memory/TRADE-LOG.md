@@ -11,6 +11,12 @@
 ## Orders
 (newest at top)
 
+## 2026-12-21 midday
+- 1:02 PM ET: market open. AMGN 20 @ $472.28 (-2.0% from $482.01), APP 21 @ $497.92 (+9.7% from $454.00), HUM 23 @ $437.37 (+2.3% from $427.40), MA 14 @ $659.58 (-2.0% from $672.80), META 15 @ $725.15 (**+11.7%** from $649.43), SNPS 22 @ $482.29 (+6.9% from $450.98). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, APP $522.10, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP now $452.07, HUM now $394.29, MA $613.38, META now $662.29, SNPS $436.61). No stops to fix.
+- News (last 6 hours): opinion pieces only. APP "Model Change Disrupts Ad Targeting Engine in Q2" is a recap of the old Q2 report (https://finance.yahoo.com/media-advertising/articles/applovin-app-pressured-model-change-161418707.html ); APP is up 1.2% today. META: governance opinion piece (https://finance.yahoo.com/markets/stocks/articles/meta-meta-approved-stock-no-171603061.html ). SNPS on JPMorgan's 2027 chip list (positive). No fraud, guidance cut or major downgrade. No closes.
+- No midday buy: no BUY-AT-OPEN in today's research and the portfolio is full (6 of 6). Weekcount 0 of 5. Nothing needed doing; no orders placed.
+- ORB box log ran OK (signals only): no call-side signal today; IWM put-side signal skipped (options banned).
+
 ## 2026-12-21 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $473.47 (-1.8% from $482.01), APP 21 @ $494.95 (+9.0% from $454.00), HUM 23 @ $432.50 (+1.2% from $427.40), MA 14 @ $657.18 (-2.3% from $672.80), META 15 @ $723.20 (**+11.4%** from $649.43), SNPS 22 @ $481.50 (+6.8% from $450.98). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, APP $522.10, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP now $448.64, HUM $392.31, MA $613.38, META now $660.21, SNPS $436.61). No stops to fix.
 - No buys: today's research had no BUY-AT-OPEN idea and the portfolio is full (6 of 6). Weekcount 0 of 5. No orders placed.
