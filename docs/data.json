@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T12:02-06:00",
+ "generated_at": "2026-12-21T15:10-06:00",
  "account": {
-  "equity": "101084.05",
+  "equity": "100791.19",
   "last_equity": "100605.29",
   "cash": "40404.87",
-  "long_market_value": "60679.18",
-  "buying_power": "141488.92",
+  "long_market_value": "60386.32",
+  "buying_power": "141196.06",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "472.235",
-   "market_value": "9444.7",
-   "pl": "-195.5",
-   "pl_pct": -2.03,
+   "price": "470.79",
+   "market_value": "9415.8",
+   "pl": "-224.4",
+   "pl_pct": -2.33,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "APP",
    "qty": "21",
    "avg_entry": "454",
-   "price": "497.72",
-   "market_value": "10452.12",
-   "pl": "918.12",
-   "pl_pct": 9.63,
+   "price": "494.89",
+   "market_value": "10392.69",
+   "pl": "858.69",
+   "pl_pct": 9.01,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,24 +41,24 @@
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "437.435",
-   "market_value": "10061.005",
-   "pl": "230.805",
-   "pl_pct": 2.35,
+   "price": "439.91",
+   "market_value": "10117.93",
+   "pl": "287.73",
+   "pl_pct": 2.93,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "394.29"
+    "stop_price": "396.9"
    }
   },
   {
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "659.27",
-   "market_value": "9229.78",
-   "pl": "-189.380002",
-   "pl_pct": -2.01,
+   "price": "658.99",
+   "market_value": "9225.86",
+   "pl": "-193.300002",
+   "pl_pct": -2.05,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "725.105",
-   "market_value": "10876.575",
-   "pl": "1135.125",
-   "pl_pct": 11.65,
+   "price": "722.5",
+   "market_value": "10837.5",
+   "pl": "1096.05",
+   "pl_pct": 11.25,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -83,10 +83,10 @@
    "symbol": "SNPS",
    "qty": "22",
    "avg_entry": "450.98",
-   "price": "482.5",
-   "market_value": "10615",
-   "pl": "693.44",
-   "pl_pct": 6.99,
+   "price": "472.57",
+   "market_value": "10396.54",
+   "pl": "474.98",
+   "pl_pct": 4.79,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -111,7 +111,7 @@
    "type": "trailing_stop",
    "qty": "23",
    "trail_percent": "10",
-   "stop_price": "394.29",
+   "stop_price": "396.9",
    "status": "new",
    "submitted_at": "2026-12-11T14:36:49.590925Z"
   },
@@ -443,7 +443,7 @@
   },
   {
    "date": "2026-12-21",
-   "close": 730.92
+   "close": 731.55
   }
  ],
  "buys_this_week": 0,
@@ -453,7 +453,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-18 daily-summary\n- **Equity:** $100,560.43. Change today: +$1,362.53 (+1.37%). Since Day 0 ($100,000.00): **+$560.43 (+0.56%)**, back above the starting balance for the first time in a while.\n- **Cash:** $40,404.87 (about 40% cash, 60% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $473.00, P/L -1.87% (up 0.2% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **APP** 21 shares, entry $454.00, now $491.75, P/L **+8.31%** (up 9.3% today). 10% trailing stop (GTC) in place, stop level now $446.90.\n  - **HUM** 23 shares, entry $427.40, now $431.75, P/L +1.02% (up 0.6% today). 10% trailing stop (GTC) in place, stop level $392.31.\n  - **MA** 14 shares, entry $672.80, now $654.80, P/L -2.67% (up 1.4% today). 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $712.46, P/L **+9.71%** (up 1.2% today). 10% trailing stop (GTC) in place, stop level $644.74.\n  - **SNPS** 22 shares, entry $450.98, now $480.88, P/L **+6.63%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level now $436.61.\n- **What the bot did today:** No trades today. The portfolio is full (6 of 6), today's research had no buy-ready idea, and no position hit its -7% cut or the +15% level where the stop gets tightened. All six names rose; APP jumped 9% as analysts stayed positive on its Criteo bid.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 1 of 5 used (APP). The count resets Monday.\n- **Watch next (Mon Dec 21):** MA is still closest to its -7% cut ($625.70, about 4.4% below today's close), then AMGN ($448.27, about 5.2% below). Other cuts: APP $422.22, HUM $397.48, META $603.97, SNPS $419.41. Tighten levels (+15%): META $746.84 (4.8% away), APP $522.10 (6.2% away), SNPS $518.63. Holiday-shortened week ahead (Christmas Fri Dec 25), so trading may be thin.",
+  "daily_summary": "## 2026-12-21 daily-summary\n- **Equity:** $100,789.24. Change today: +$183.95 (+0.18%). Since Day 0 ($100,000.00): **+$789.24 (+0.79%)**.\n- **Cash:** $40,404.87 (about 40% cash, 60% invested).\n- **Positions:**\n  - **AMGN** 20 shares, entry $482.01, now $470.79, P/L -2.33% (down 1.0% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **APP** 21 shares, entry $454.00, now $494.89, P/L **+9.01%** (up 0.7% today). 10% trailing stop (GTC) in place, stop level now $452.07.\n  - **HUM** 23 shares, entry $427.40, now $439.91, P/L +2.93% (up 1.9% today). 10% trailing stop (GTC) in place, stop level now $396.90.\n  - **MA** 14 shares, entry $672.80, now $658.99, P/L -2.05% (up 0.6% today). 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $722.37, P/L **+11.23%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level now $662.29.\n  - **SNPS** 22 shares, entry $450.98, now $472.57, P/L +4.79% (down 1.7% today). 10% trailing stop (GTC) in place, stop level $436.61.\n- **What the bot did today:** No trades today. The portfolio is full (6 of 6), today's research had no buy-ready idea, and no position hit its -7% cut or the +15% level where the stop gets tightened. Gains in HUM and META outweighed drops in SNPS and AMGN.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used.\n- **Watch next (Tue Dec 22):** META is closest to its +15% tighten level ($746.84, about 3.4% above today's close); if it gets there, the trail goes from 10% to 7%. Then APP ($522.10, about 5.5% above). AMGN is now closest to its -7% cut ($448.27, about 4.8% below today's close), then MA ($625.70, about 5.1% below). Other cuts: APP $422.22, HUM $397.48, META $603.97, SNPS $419.41. Christmas week (closed Fri Dec 25), so trading may be thin.",
   "research": "## 2026-12-21 pre-market\n**Market mood:** Futures firmer after last week's rally; tech/AI leading pre-bell and Asian/European chip stocks up (\"Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up\", \"Global chip stocks climb as Asian gains spark hopes for AI rebound\", Yahoo headlines via the news tool). Overnight: S&P 500 and Nasdaq futures up, Dow futures slightly down (https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu ). Holiday-shortened week (Christmas Fri Dec 25), so trading may be thin. A web search found no exact futures numbers or data calendar for today. **SPY $727.31 above its 20-day average ($718.13).** XLK (tech) $168.30 above its 20-day ($159.36). XLV (healthcare) $178.08 below its 20-day ($181.24).\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, APP $446.90, HUM $392.31, MA $613.38, META $644.74, SNPS $436.61). No downgrades, lawsuits or near-term earnings found for any holding (SEC 8-K check on holdings ran OK, nothing flagged).\n- **META** ~$731 pre-market (**+12.6%**): opinion pieces on AI capex and Meta's bond spreads; Muse chats to be used for ad targeting (positive). **+15% tighten level $746.84 is only ~2% away**: market-open/midday should tighten the trail to 7% if it gets there (7% trail would sit ~7% below price, fine vs the 3% rule).\n- **APP** ~$499 pre-market (+10.0%): valuation opinion piece only. +15% tighten level $522.10.\n- **SNPS** ~$483 (+7.0%), **HUM** ~$430 (+0.6%), **AMGN** ~$473 (-1.9%): nothing new.\n- **MA** ~$654 (-2.8%, cut $625.70, ~4.3% away): Visa-vs-Mastercard opinion piece only. Still the weakest name.\n\n**Scanner:** universe refreshed (was 7 days old): 5,901 symbols. Daily scan (closes through 12/18): 2,059 scanned, 622 matched; 478 swing setups (261 breakout_20d, 31 bull_flag, 186 reclaim_ma20). Top 15 swing hits by dollar volume (held META, APP skipped): SPCX NVDA AVGO AMZN TSLA AMD GOOG BRK.B CSCO TXN PLTR V ORCL CRWV IBM.\n\n**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5 (new week). Invested ~60%.\n- **AMZN:** agreement with Vistra and X-energy on a ~1 GW nuclear (SMR) project in Pennsylvania, plus a Zipline drone deal. Real company news but small for Amazon's size. **WATCH** only (no slot).\n- **PLTR, TSLA, CSCO, TXN, CRWV:** moved +4-8% Friday on a broad tech/AI rally, not their own specific catalyst (PLTR headline is a CEO interview). **PASS.**\n- **NVDA, AVGO, AMD, GOOG, ORCL, IBM, SPCX, BRK.B, V:** opinion/sector pieces, AI-debt and index-inclusion noise. No fresh specific catalyst. **PASS.**\n- **MRNA** (watch from last week): no slot open. Still WATCH.\n\n**Today:** No BUY-AT-OPEN. Portfolio is full. Watch META near its +15% tighten level ($746.84) and MA near its $625.70 cut.\n**Tool notes:** Scanner OK. News tool on holdings OK; on the top 15 the SEC 8-K fetch timed out, so that run used headlines only (`--no-sec`). Facts and Congress tools not needed (no buy candidates). Web search found no exact futures numbers.",
   "weekly_review": "## 2026-12-18 weekly-review\n**Quiet week, good finish.** 1 buy (APP), 1 sell (LLY cut at a loss). Market fell Mon-Tue, then rallied hard Thu-Fri.\n\n- **Equity:** start of week $98,429.01 (Fri Dec 11 close), now $100,532.14. Change: **+$2,103.13 (+2.14%)**. Since Day 0: +0.53%, back above $100,000.\n- **SPY same week:** $705.35 (Dec 11 close) to $727.31 (Dec 18 close) = **+3.11%**. We lagged SPY by about 1 point, mainly because ~40% of the account sat in cash during the rally.\n- **Closed trades:**\n  - LLY: entry $1,422.45 (Dec 7), exit $1,320.21 (Dec 16), **-7.2% (about -$716)**. Catalyst (retatrutide beat Zepbound in a Phase 3 trial) was wrong for the stock: good science news was already priced in and healthcare drifted lower.\n- **Win rate:** this week 0 of 1. All time 0 of 2 (0%). Average win: n/a. Average loss: -7.65% (GOOGL -8.1%, LLY -7.2%).\n- **Open trades:** META +9.8%, APP +7.8%, SNPS +6.6%, HUM +0.8%, AMGN -1.5%, MA -2.7%. All six have 10% GTC trailing stops. None at +15% yet (META closest, ~4.8% away).\n- **Rules broken / REFUSED messages:** none. LLY was cut at -7.2%, very close to the -7% line, so the cut rule worked well this time. Every position kept its stop all week.\n- **Invested:** about 60% (target 75-85%). 6 of 6 positions, so we are capped by position count.\n- **Sector losing streaks:** Healthcare 1 loss (LLY), Communication 1 loss (GOOGL). No sector has 2 in a row, so nothing is paused. A loss on AMGN or HUM would pause Healthcare; a loss on META would pause Communication.\n- **Sector mix:** back to max two per sector (Healthcare: AMGN, HUM; Tech: SNPS, APP; Communication: META; Financials: MA). Last week's lesson was followed.\n- **Buys used:** 1 of 5. Resets Monday.\n\n**Lessons:**\n1. Winners need room. META, SNPS and APP were all red at some point and are now +7-10%. The 10% trailing stops let them recover; don't cut early just because a stock is slightly down.\n2. Good news is not always a good trade. LLY's strong trial data did not lift the stock; when news is great but the stock doesn't react in the first day or two, treat that as a warning.\n3. Cash cuts both ways. It protected us last week, but cost us about 1 point vs SPY in this week's rally. Keep the target in mind, but only add on real catalysts."
  }

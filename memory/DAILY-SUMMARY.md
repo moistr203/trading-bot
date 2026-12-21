@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-21 daily-summary
+- **Equity:** $100,789.24. Change today: +$183.95 (+0.18%). Since Day 0 ($100,000.00): **+$789.24 (+0.79%)**.
+- **Cash:** $40,404.87 (about 40% cash, 60% invested).
+- **Positions:**
+  - **AMGN** 20 shares, entry $482.01, now $470.79, P/L -2.33% (down 1.0% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $494.89, P/L **+9.01%** (up 0.7% today). 10% trailing stop (GTC) in place, stop level now $452.07.
+  - **HUM** 23 shares, entry $427.40, now $439.91, P/L +2.93% (up 1.9% today). 10% trailing stop (GTC) in place, stop level now $396.90.
+  - **MA** 14 shares, entry $672.80, now $658.99, P/L -2.05% (up 0.6% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $722.37, P/L **+11.23%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level now $662.29.
+  - **SNPS** 22 shares, entry $450.98, now $472.57, P/L +4.79% (down 1.7% today). 10% trailing stop (GTC) in place, stop level $436.61.
+- **What the bot did today:** No trades today. The portfolio is full (6 of 6), today's research had no buy-ready idea, and no position hit its -7% cut or the +15% level where the stop gets tightened. Gains in HUM and META outweighed drops in SNPS and AMGN.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Tue Dec 22):** META is closest to its +15% tighten level ($746.84, about 3.4% above today's close); if it gets there, the trail goes from 10% to 7%. Then APP ($522.10, about 5.5% above). AMGN is now closest to its -7% cut ($448.27, about 4.8% below today's close), then MA ($625.70, about 5.1% below). Other cuts: APP $422.22, HUM $397.48, META $603.97, SNPS $419.41. Christmas week (closed Fri Dec 25), so trading may be thin.
+
 ## 2026-12-18 daily-summary
 - **Equity:** $100,560.43. Change today: +$1,362.53 (+1.37%). Since Day 0 ($100,000.00): **+$560.43 (+0.56%)**, back above the starting balance for the first time in a while.
 - **Cash:** $40,404.87 (about 40% cash, 60% invested).
