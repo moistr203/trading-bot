@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-22 pre-market
+- 7:12 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $452.07), HUM 23 sh (stop $396.90), MA 14 sh (stop $613.38), META 15 sh (stop $662.29) and SNPS 22 sh (stop $436.61) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-21 midday
 - 1:02 PM ET: market open. AMGN 20 @ $472.28 (-2.0% from $482.01), APP 21 @ $497.92 (+9.7% from $454.00), HUM 23 @ $437.37 (+2.3% from $427.40), MA 14 @ $659.58 (-2.0% from $672.80), META 15 @ $725.15 (**+11.7%** from $649.43), SNPS 22 @ $482.29 (+6.9% from $450.98). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, APP $522.10, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP now $452.07, HUM now $394.29, MA $613.38, META now $662.29, SNPS $436.61). No stops to fix.
 - News (last 6 hours): opinion pieces only. APP "Model Change Disrupts Ad Targeting Engine in Q2" is a recap of the old Q2 report (https://finance.yahoo.com/media-advertising/articles/applovin-app-pressured-model-change-161418707.html ); APP is up 1.2% today. META: governance opinion piece (https://finance.yahoo.com/markets/stocks/articles/meta-meta-approved-stock-no-171603061.html ). SNPS on JPMorgan's 2027 chip list (positive). No fraud, guidance cut or major downgrade. No closes.

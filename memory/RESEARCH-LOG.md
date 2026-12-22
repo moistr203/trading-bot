@@ -1,6 +1,32 @@
 # Research Log
 (newest at top)
 
+## 2026-12-22 pre-market
+**Market mood:** Futures mixed to lower after a four-day rally, with chip stocks the main drag. Congress passed a package tightening chip and chip-equipment exports to China (House 331-0 on Monday); it now needs Trump's signature (https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847 ). One preview had S&P 500 futures about -0.3% and Nasdaq-100 about -1% (from a search summary, not checked against a live quote; https://investrade.com/morning-preview-december-22-2026/ ). Data today: consumer confidence and Richmond Fed index, listed for 10:00 AM ET (https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/ ). Q3 GDP (final) and PCE inflation are expected Wed 8:30 AM ET. Christmas week (closed Fri), so trading may be thin. **SPY $731.55 above its 20-day average ($720.17).** XLK (tech) $168.52 above its 20-day ($160.33). XLV (healthcare) $178.05 below its 20-day ($181.28).
+
+**Risks to current positions:** Nothing urgent, one to watch (SNPS). **No stops to fix** (all 6 have 10% GTC trailing stops: AMGN $439.68, APP $452.07, HUM $396.90, MA $613.38, META $662.29, SNPS $436.61).
+- **SNPS** ~$461 pre-market (-2.4% today, **+2.2%** from entry): fell Monday with Autodesk after Anthropic launched AI models that do 3D modeling and physics simulation (https://www.investing.com/news/stock-market-news/anthropic-latest-launch-hits-autodesk-synopsys-shares-monday-5098818 ). The chip export package may add pressure; no report found says it covers chip-design software (what SNPS sells), but that is not ruled out. About 5% above its stop ($436.61), which sits above the -7% cut ($419.41).
+- **META** ~$727 (**+12.0%**): India is looking at WhatsApp's ban on rival AI agents (regulatory noise). +15% tighten level $746.84, ~2.7% away.
+- **APP** ~$494 (+8.9%): Needham raised its target to $550 on the Criteo deal (positive). Tighten level $522.10.
+- **AMGN** ~$474 (-1.7%, cut $448.27): signed an RNA-drug deal with Souffle Therapeutics: $500M upfront, up to $7.1B in total if everything works. Needs antitrust clearance. 8-K: https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-20261219.htm . Stock is up slightly today.
+- **MA** ~$665 (-1.1%, cut $625.70) and **HUM** ~$441 (+3.2%): nothing important.
+
+**Scanner:** universe 1 day old (kept, 5,901 symbols). Daily scan (closes through 12/21): 1,488 scanned, 379 matched; 301 swing setups (212 breakout_20d, 12 bull_flag, 87 reclaim_ma20; some match two). Top 15 swing hits by dollar volume (held META, APP skipped): AMZN AVGO PLTR CSCO SHOP PANW ORCL NFLX BAC ASTS NET ANET RKLB GE RBLX.
+
+**Ideas:** We hold **6 of 6 positions (full)**, so nothing can be bought unless something is sold. Weekcount 0 of 5. Invested ~60%.
+- **ASTS (breakout_20d):** the AT&T/Verizon/T-Mobile joint venture picked it as its first satellite partner (https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-becomes-first-181149796.html ; headlines from several outlets, story page could not be opened). But it jumped 16.8% Monday and ~43% in four days, and it loses money (Q3 net loss $132M on $42M revenue). **WATCH** for a calmer entry.
+- **NET (breakout_20d):** real catalyst, a 7-year, $8.6B+ computing deal (Dec 14 release: https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm ). Q3 revenue +39%, but still losing money. The news is 8 days old and the price ($397.56) is ~17% above its 20-day average. **WATCH.**
+- **RKLB (breakout_20d):** closed its Iridium purchase (https://www.manufacturingdive.com/news/airbus-cerberus-rocket-lab-iridium-communications-mda-space-acquisitions/886409/ ). Already-known deal; Q3 loss widened. **PASS.**
+- **RBLX:** the FTC sued it over child safety (https://finance.yahoo.com/technology/articles/roblox-faces-ftc-lawsuit-over-115053826.html ). **PASS.**
+- **AMZN, AVGO, PLTR, CSCO, SHOP, PANW, ORCL, NFLX, BAC, ANET, GE:** opinion pieces, analyst lists or sector moves; no fresh specific catalyst found. **PASS.**
+
+**Buy checklist (best two, no order planned):**
+- ASTS: catalyst yes; sector/SPY noted above (SPY up); not up >8% today: recheck at the open (it was +16.8% Monday); stop/target not set because no entry is planned; weekcount has room (0 of 5) but no open slot. **Not buyable.**
+- NET: catalyst yes but old; same notes; no entry planned, no open slot. **Not buyable.**
+
+**Today:** No BUY-AT-OPEN. Portfolio is full. Watch SNPS for further weakness and META near its +15% tighten level ($746.84).
+**Tool notes:** Scanner, news and facts tools OK. Yahoo, Investing.com and Investrade pages could not be opened from this session, so those items rest on headlines and search summaries. Next earnings dates for ASTS/NET/RKLB were not looked up (no buy planned; all last reported in early November). Congress tool skipped (optional).
+
 ## 2026-12-21 pre-market
 **Market mood:** Futures firmer after last week's rally; tech/AI leading pre-bell and Asian/European chip stocks up ("Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up", "Global chip stocks climb as Asian gains spark hopes for AI rebound", Yahoo headlines via the news tool). Overnight: S&P 500 and Nasdaq futures up, Dow futures slightly down (https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu ). Holiday-shortened week (Christmas Fri Dec 25), so trading may be thin. A web search found no exact futures numbers or data calendar for today. **SPY $727.31 above its 20-day average ($718.13).** XLK (tech) $168.30 above its 20-day ($159.36). XLV (healthcare) $178.08 below its 20-day ($181.24).
 
