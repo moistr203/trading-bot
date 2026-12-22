@@ -11,6 +11,11 @@
 ## Orders
 (newest at top)
 
+## 2026-12-22 market-open
+- 9:35 AM ET: market open. AMGN 20 @ $475.94 (-1.3% from $482.01), APP 21 @ $496.75 (+9.4% from $454.00), HUM 23 @ $442.07 (+3.4% from $427.40), MA 14 @ $665.99 (-1.0% from $672.80), META 15 @ $726.44 (**+11.9%** from $649.43), SNPS 22 @ $453.38 (+0.5% from $450.98, **down 4.1% today**). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, APP $522.10, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP $452.07, HUM now $397.86, MA $613.38, META $662.29, SNPS $436.61). No stops to fix.
+- Watch SNPS: it is about 3.7% above its stop ($436.61), which would trigger before the -7% cut.
+- No buys: today's research had no BUY-AT-OPEN idea and the portfolio is full (6 of 6). Weekcount 0 of 5. No orders placed.
+
 ## 2026-12-22 pre-market
 - 7:12 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $452.07), HUM 23 sh (stop $396.90), MA 14 sh (stop $613.38), META 15 sh (stop $662.29) and SNPS 22 sh (stop $436.61) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
