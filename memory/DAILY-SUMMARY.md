@@ -1,6 +1,20 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-22 daily-summary
+- **Equity:** $99,866.68. Change today: -$937.83 (-0.93%). Since Day 0 ($100,000.00): **-$133.32 (-0.13%)**, just back below the starting balance.
+- **Cash:** $49,997.59 (about 50% cash, 50% invested).
+- **Positions (5 of 6):**
+  - **AMGN** 20 shares, entry $482.01, now $466.96, P/L -3.12% (down 0.7% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $497.07, P/L **+9.49%** (up 0.2% today). 10% trailing stop (GTC) in place, stop level now $453.29.
+  - **HUM** 23 shares, entry $427.40, now $422.90, P/L -1.05% (down 3.9% today). 10% trailing stop (GTC) in place, stop level now $398.71.
+  - **MA** 14 shares, entry $672.80, now $669.88, P/L -0.43% (up 1.7% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $732.43, P/L **+12.78%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level $662.29.
+- **What the bot did today:** SNPS (22 shares) was sold automatically by its trailing stop in the morning at an average of $436.03, a loss of about $329 (-3.3% from the $450.98 entry). It kept falling after that and closed near $422 (about -11% on the day), so the stop saved us from a bigger loss. We found no confirmed company news behind the drop. No buys: today's research had no buy-ready idea. SNPS and HUM caused most of today's loss; gains in META and MA covered part of it.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used. One position slot is now open.
+- **Watch next (Wed Dec 23):** META is only about 2% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 5% above). AMGN is closest to its -7% cut ($448.27, about 4% below today's close), then HUM ($397.48, about 6% below; its stop at $398.71 would trigger first). Other cuts: MA $625.70, APP $422.22, META $603.97. Losing streaks: Tech has 1 loss (SNPS) and Healthcare has 1 (LLY), so a losing exit in APP, AMGN or HUM would pause that sector for 2 weeks. Q3 GDP and PCE inflation are expected at 8:30 AM ET. Christmas week (closed Fri Dec 25), so trading may be thin.
+
 ## 2026-12-21 daily-summary
 - **Equity:** $100,789.24. Change today: +$183.95 (+0.18%). Since Day 0 ($100,000.00): **+$789.24 (+0.79%)**.
 - **Cash:** $40,404.87 (about 40% cash, 60% invested).
