@@ -11,6 +11,16 @@
 ## Orders
 (newest at top)
 
+## 2026-12-22 midday
+- 1:02 PM ET: market open. **SNPS was sold by its own trailing stop this morning**: 22 shares filled at an average of $436.03 (stop $436.61; the order record shows 10:35 AM ET). Entry $450.98, so **-3.3% (about -$329)**. The stop worked as planned; SNPS kept falling to $424.40 (about -10% today).
+  Why it fell: no confirmed company-specific news found today. Pre-market research noted worries about new AI design tools and the chip export package; that link is a guess, not confirmed.
+- Holdings (5 of 6): AMGN 20 @ $468.56 (-2.8% from $482.01), APP 21 @ $494.05 (+8.8% from $454.00), HUM 23 @ $427.48 (+0.0% from $427.40, down 2.8% today), MA 14 @ $667.50 (-0.8% from $672.80), META 15 @ $735.35 (**+13.2%** from $649.43). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, about 1.6% away; APP $522.10).
+- All five 10% GTC trailing stops in place (AMGN $439.68, APP now $453.29, HUM now $398.71, MA $613.38, META $662.29). No stops to fix.
+- News (last 6 hours): no fraud, guidance cut or major downgrade found. META: India scrutiny over WhatsApp's ban on rival AI assistants (https://finance.yahoo.com/technology/ai/articles/meta-meta-draws-india-antitrust-170923281.html ) and a judge let a "scam ads" suit proceed (https://www.mediapost.com/publications/article/420268/judge-advocates-can-proceed-with-scam-ads-suit.html ); regulatory/legal noise, stock is up 1.8%. HUM: no news found that explains today's drop. AMGN: Souffle deal already known. MA: strong holiday sales data. No closes.
+- Sector streak: Tech now has 1 loss in a row (SNPS). If APP is also sold at a loss next, Tech pauses for 2 weeks.
+- No midday buy: one slot is open, but today's research had no BUY-AT-OPEN idea. Weekcount 0 of 5. No orders placed by this run.
+- ORB box log ran OK (signals only): no call-side signal; put-side signals in QQQ, SPY and IWM skipped (options banned).
+
 ## 2026-12-22 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $475.94 (-1.3% from $482.01), APP 21 @ $496.75 (+9.4% from $454.00), HUM 23 @ $442.07 (+3.4% from $427.40), MA 14 @ $665.99 (-1.0% from $672.80), META 15 @ $726.44 (**+11.9%** from $649.43), SNPS 22 @ $453.38 (+0.5% from $450.98, **down 4.1% today**). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97, SNPS $419.41) or the +15% tighten level (META $746.84, APP $522.10, SNPS $518.63). All six 10% GTC trailing stops in place (AMGN $439.68, APP $452.07, HUM now $397.86, MA $613.38, META $662.29, SNPS $436.61). No stops to fix.
 - Watch SNPS: it is about 3.7% above its stop ($436.61), which would trigger before the -7% cut.
