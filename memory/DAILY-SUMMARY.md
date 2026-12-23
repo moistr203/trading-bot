@@ -1,6 +1,20 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-23 daily-summary
+- **Equity:** $100,277.63. Change today: +$405.83 (+0.41%). Since Day 0 ($100,000.00): **+$277.63 (+0.28%)**, back above the starting balance.
+- **Cash:** $49,997.38 (about 50% cash, 50% invested).
+- **Positions (5 of 6):**
+  - **AMGN** 20 shares, entry $482.01, now $473.88, P/L -1.69% (up 1.5% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $496.49, P/L **+9.36%** (down 0.2% today). 10% trailing stop (GTC) in place, stop level $453.29.
+  - **HUM** 23 shares, entry $427.40, now $434.76, P/L +1.72% (up 2.8% today). 10% trailing stop (GTC) in place, stop level $398.71.
+  - **MA** 14 shares, entry $672.80, now $673.37, P/L +0.08% (up 0.5% today). 10% trailing stop (GTC) in place, stop level $613.38.
+  - **META** 15 shares, entry $649.43, now $729.98, P/L **+12.40%** (down 0.3% today). 10% trailing stop (GTC) in place, stop level now $663.28.
+- **What the bot did today:** No trades today. One slot is open, but today's research had no buy-ready idea (GM and BAC are watch only), and no position hit its -7% cut or the +15% level where the stop gets tightened. HUM (about +$272) and AMGN (about +$138) made most of today's gain.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Thu Dec 24):** **Short day: the market closes at 1:00 PM ET** (Christmas Eve), then stays closed Fri Dec 25. The midday check usually runs just after 1:00 PM ET, so it will probably find the market closed; the 9:35 AM check may be the only chance to act. META is about 2.3% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 5.2% above). AMGN is closest to its -7% cut ($448.27, about 5.4% below today's close). Other cuts: MA $625.70, HUM $397.48, APP $422.22, META $603.97 (for HUM, APP and META the trailing stop would trigger first). Losing streaks: Tech has 1 loss (SNPS) and Healthcare has 1 (LLY), so a losing exit in APP, AMGN or HUM would pause that sector for 2 weeks.
+
 ## 2026-12-22 daily-summary
 - **Equity:** $99,866.68. Change today: -$937.83 (-0.93%). Since Day 0 ($100,000.00): **-$133.32 (-0.13%)**, just back below the starting balance.
 - **Cash:** $49,997.59 (about 50% cash, 50% invested).

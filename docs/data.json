@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T12:03-06:00",
+ "generated_at": "2026-12-23T15:10-06:00",
  "account": {
-  "equity": "100238.26",
+  "equity": "100277.63",
   "last_equity": "99871.8",
   "cash": "49997.38",
-  "long_market_value": "50240.88",
-  "buying_power": "150235.64",
+  "long_market_value": "50280.25",
+  "buying_power": "150275.01",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "472.01",
-   "market_value": "9440.2",
-   "pl": "-200",
-   "pl_pct": -2.08,
+   "price": "473.88",
+   "market_value": "9477.6",
+   "pl": "-162.6",
+   "pl_pct": -1.69,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,9 +27,9 @@
    "symbol": "APP",
    "qty": "21",
    "avg_entry": "454",
-   "price": "496.5",
-   "market_value": "10426.5",
-   "pl": "892.5",
+   "price": "496.49",
+   "market_value": "10426.29",
+   "pl": "892.29",
    "pl_pct": 9.36,
    "stop": {
     "type": "trailing_stop",
@@ -41,10 +41,10 @@
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "434.31",
-   "market_value": "9989.13",
-   "pl": "158.93",
-   "pl_pct": 1.62,
+   "price": "434.76",
+   "market_value": "9999.48",
+   "pl": "169.28",
+   "pl_pct": 1.72,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +55,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "672.705",
-   "market_value": "9417.87",
-   "pl": "-1.290002",
-   "pl_pct": -0.01,
+   "price": "673.37",
+   "market_value": "9427.18",
+   "pl": "8.019998",
+   "pl_pct": 0.08,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "731.145",
-   "market_value": "10967.175",
-   "pl": "1225.725",
-   "pl_pct": 12.58,
+   "price": "729.98",
+   "market_value": "10949.7",
+   "pl": "1208.25",
+   "pl_pct": 12.4,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -446,7 +446,7 @@
   },
   {
    "date": "2026-12-23",
-   "close": 731.495
+   "close": 734.48
   }
  ],
  "buys_this_week": 0,
@@ -456,7 +456,7 @@
   "max_buys_per_week": 5
  },
  "latest": {
-  "daily_summary": "## 2026-12-22 daily-summary\n- **Equity:** $99,866.68. Change today: -$937.83 (-0.93%). Since Day 0 ($100,000.00): **-$133.32 (-0.13%)**, just back below the starting balance.\n- **Cash:** $49,997.59 (about 50% cash, 50% invested).\n- **Positions (5 of 6):**\n  - **AMGN** 20 shares, entry $482.01, now $466.96, P/L -3.12% (down 0.7% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **APP** 21 shares, entry $454.00, now $497.07, P/L **+9.49%** (up 0.2% today). 10% trailing stop (GTC) in place, stop level now $453.29.\n  - **HUM** 23 shares, entry $427.40, now $422.90, P/L -1.05% (down 3.9% today). 10% trailing stop (GTC) in place, stop level now $398.71.\n  - **MA** 14 shares, entry $672.80, now $669.88, P/L -0.43% (up 1.7% today). 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $732.43, P/L **+12.78%** (up 1.4% today). 10% trailing stop (GTC) in place, stop level $662.29.\n- **What the bot did today:** SNPS (22 shares) was sold automatically by its trailing stop in the morning at an average of $436.03, a loss of about $329 (-3.3% from the $450.98 entry). It kept falling after that and closed near $422 (about -11% on the day), so the stop saved us from a bigger loss. We found no confirmed company news behind the drop. No buys: today's research had no buy-ready idea. SNPS and HUM caused most of today's loss; gains in META and MA covered part of it.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used. One position slot is now open.\n- **Watch next (Wed Dec 23):** META is only about 2% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 5% above). AMGN is closest to its -7% cut ($448.27, about 4% below today's close), then HUM ($397.48, about 6% below; its stop at $398.71 would trigger first). Other cuts: MA $625.70, APP $422.22, META $603.97. Losing streaks: Tech has 1 loss (SNPS) and Healthcare has 1 (LLY), so a losing exit in APP, AMGN or HUM would pause that sector for 2 weeks. Q3 GDP and PCE inflation are expected at 8:30 AM ET. Christmas week (closed Fri Dec 25), so trading may be thin.",
+  "daily_summary": "## 2026-12-23 daily-summary\n- **Equity:** $100,277.63. Change today: +$405.83 (+0.41%). Since Day 0 ($100,000.00): **+$277.63 (+0.28%)**, back above the starting balance.\n- **Cash:** $49,997.38 (about 50% cash, 50% invested).\n- **Positions (5 of 6):**\n  - **AMGN** 20 shares, entry $482.01, now $473.88, P/L -1.69% (up 1.5% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **APP** 21 shares, entry $454.00, now $496.49, P/L **+9.36%** (down 0.2% today). 10% trailing stop (GTC) in place, stop level $453.29.\n  - **HUM** 23 shares, entry $427.40, now $434.76, P/L +1.72% (up 2.8% today). 10% trailing stop (GTC) in place, stop level $398.71.\n  - **MA** 14 shares, entry $672.80, now $673.37, P/L +0.08% (up 0.5% today). 10% trailing stop (GTC) in place, stop level $613.38.\n  - **META** 15 shares, entry $649.43, now $729.98, P/L **+12.40%** (down 0.3% today). 10% trailing stop (GTC) in place, stop level now $663.28.\n- **What the bot did today:** No trades today. One slot is open, but today's research had no buy-ready idea (GM and BAC are watch only), and no position hit its -7% cut or the +15% level where the stop gets tightened. HUM (about +$272) and AMGN (about +$138) made most of today's gain.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used.\n- **Watch next (Thu Dec 24):** **Short day: the market closes at 1:00 PM ET** (Christmas Eve), then stays closed Fri Dec 25. The midday check usually runs just after 1:00 PM ET, so it will probably find the market closed; the 9:35 AM check may be the only chance to act. META is about 2.3% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 5.2% above). AMGN is closest to its -7% cut ($448.27, about 5.4% below today's close). Other cuts: MA $625.70, HUM $397.48, APP $422.22, META $603.97 (for HUM, APP and META the trailing stop would trigger first). Losing streaks: Tech has 1 loss (SNPS) and Healthcare has 1 (LLY), so a losing exit in APP, AMGN or HUM would pause that sector for 2 weeks.",
   "research": "## 2026-12-23 pre-market\n**Market mood:** Cautious. Around 5:42 AM ET futures were about flat to slightly up (Dow +0.3%, S&P 500 +0.1%, Nasdaq-100 about flat), but another report showed them falling, so treat direction as unclear (search summaries, pages not opened: https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report ; https://blockonomi.com/stock-market-today-futures-slip-as-traders-wait-for-key-pce-inflation-data/ ). Chip stocks sold off Tuesday after Congress passed tighter chip-export rules. **Big data at 8:30 AM ET:** November PCE inflation (core forecast 3.4%, was 3.3%) and Q3 GDP (forecast 4.3%). Not out yet when this was written. A hot number would hurt, because traders already expect a January rate hike. Normal 4:00 PM ET close today; thin Christmas-week trading. Tuesday closes: **SPY $728.62 above its 20-day average ($720.48).** XLK (tech) $164.77 above ($160.45). XLC (communication) $116.24 above ($110.02). XLY (consumer) $118.05 just above ($117.53). XLV (healthcare) $178.56 below ($181.23). XLF (financials) $55.23 just below ($55.52).\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops: AMGN $439.68, APP $453.29, HUM $398.71, MA $613.38, META $662.29).\n- **META** ~$732 pre-market (**+12.8%**): tighten level $746.84 is ~2% away. The $16.8B teen-safety settlement in today's headlines dates from August, not new (https://www.usnews.com/news/top-news/articles/2026-12-21/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens ). KeyBanc trimmed its target to $880 but still rates it Overweight. India's WhatsApp AI probe continues.\n- **HUM** ~$424 (-0.8%): fell 3.9% Tuesday. No new company news found; one report points to the known Medicare audit and star-rating proposals (https://tickeron.com/blogs/why-is-humana-hum-stock-down-3-87-today-73543/ ). Stop $398.71 is ~6% away.\n- **AMGN** ~$467 (-3.2%): no new headlines. Closest to its -7% cut ($448.27, ~4% away).\n- **APP** ~$497 (+9.5%, tighten level $522.10) and **MA** ~$672 (-0.0%): nothing negative. Mastercard reported US holiday sales up 5.7%.\n\n**Scanner:** universe 2 days old (kept, 5,901 symbols). Daily scan: 1,364 scanned, 322 matched; 266 swing signals (182 breakout_20d, 15 bull_flag, 69 reclaim_ma20; some stocks match two). **The scan data stopped at Monday's close (12/21)**, so it misses Tuesday's drop; Tuesday prices were checked separately. Top 15 swing hits by dollar volume (held META, APP skipped): AMZN AVGO SHOP PLTR CSCO ORCL PANW NFLX ANET BAC NET ARM GM RKLB TMO.\n\n**Ideas:** 5 of 6 positions, so **one slot is open**. Weekcount 0 of 5. ~50% invested, ~$50.0k cash. Best to add outside Healthcare (already two names).\n- **GM (breakout_20d) $89.28: WATCH.** Congress passed a ban of about 15 years on Chinese-linked cars, final House vote 405-7 on Dec 17; signing not confirmed (https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers ). Its defense arm will also make Tomahawk missile parts, value not disclosed (https://news.bgov.com/federal-contracting/gm-to-make-tomahawk-cruise-missile-parts-to-help-rtx-lift-output ). Q3 revenue +3.3%, EPS +176%. But most reports tie Monday's +7.4% jump mainly to joining the Nasdaq-100 (https://www.gurufocus.com/news/9266234/gm-shares-rise-5-after-nasdaq100-index-addition ), a one-time boost that has passed. It gave back 2.3% Tuesday and sits ~6% above its 20-day average ($84.11). Would look again near $85-87 or on a new catalyst. Next earnings: third-party sites say Jan 19 or Jan 27, not confirmed.\n- **BAC (reclaim_ma20) $46.54: WATCH.** The Fed kept its extra capital charge at 3% through 2027 instead of 3.5%, about $9.1B less capital needed (https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html ). But the stock fell 0.8% Tuesday and slipped back under its 20-day average ($46.79), and Q3 EPS was d",
   "weekly_review": "## 2026-12-18 weekly-review\n**Quiet week, good finish.** 1 buy (APP), 1 sell (LLY cut at a loss). Market fell Mon-Tue, then rallied hard Thu-Fri.\n\n- **Equity:** start of week $98,429.01 (Fri Dec 11 close), now $100,532.14. Change: **+$2,103.13 (+2.14%)**. Since Day 0: +0.53%, back above $100,000.\n- **SPY same week:** $705.35 (Dec 11 close) to $727.31 (Dec 18 close) = **+3.11%**. We lagged SPY by about 1 point, mainly because ~40% of the account sat in cash during the rally.\n- **Closed trades:**\n  - LLY: entry $1,422.45 (Dec 7), exit $1,320.21 (Dec 16), **-7.2% (about -$716)**. Catalyst (retatrutide beat Zepbound in a Phase 3 trial) was wrong for the stock: good science news was already priced in and healthcare drifted lower.\n- **Win rate:** this week 0 of 1. All time 0 of 2 (0%). Average win: n/a. Average loss: -7.65% (GOOGL -8.1%, LLY -7.2%).\n- **Open trades:** META +9.8%, APP +7.8%, SNPS +6.6%, HUM +0.8%, AMGN -1.5%, MA -2.7%. All six have 10% GTC trailing stops. None at +15% yet (META closest, ~4.8% away).\n- **Rules broken / REFUSED messages:** none. LLY was cut at -7.2%, very close to the -7% line, so the cut rule worked well this time. Every position kept its stop all week.\n- **Invested:** about 60% (target 75-85%). 6 of 6 positions, so we are capped by position count.\n- **Sector losing streaks:** Healthcare 1 loss (LLY), Communication 1 loss (GOOGL). No sector has 2 in a row, so nothing is paused. A loss on AMGN or HUM would pause Healthcare; a loss on META would pause Communication.\n- **Sector mix:** back to max two per sector (Healthcare: AMGN, HUM; Tech: SNPS, APP; Communication: META; Financials: MA). Last week's lesson was followed.\n- **Buys used:** 1 of 5. Resets Monday.\n\n**Lessons:**\n1. Winners need room. META, SNPS and APP were all red at some point and are now +7-10%. The 10% trailing stops let them recover; don't cut early just because a stock is slightly down.\n2. Good news is not always a good trade. LLY's strong trial data did not lift the stock; when news is great but the stock doesn't react in the first day or two, treat that as a warning.\n3. Cash cuts both ways. It protected us last week, but cost us about 1 point vs SPY in this week's rally. Keep the target in mind, but only add on real catalysts."
  }
