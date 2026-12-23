@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-23 midday
+- 1:02 PM ET: market open. Nothing needed doing; no orders placed. AMGN 20 @ $471.96 (-2.1% from $482.01), APP 21 @ $496.81 (+9.4% from $454.00), HUM 23 @ $434.31 (+1.6% from $427.40, up 2.7% today), MA 14 @ $672.63 (-0.0% from $672.80), META 15 @ $731.10 (**+12.6%** from $649.43). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
+- All five 10% GTC trailing stops in place (AMGN $439.68, APP $453.29, HUM $398.71, MA $613.38, META $663.28). No stops to fix.
+- News (last 6 hours, headlines and search summaries, stories not opened): no fraud, guidance cut or major downgrade found. META: a headline says its smart glasses may face a ban in the Netherlands (https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-biogen-novartis-170447558.html ). Dutch groups had already asked a court to halt sales (https://cybernews.com/tech/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales/ ); no ruling found, and the stock is about flat today. APP: the $1.5B Criteo deal is already known. No closes.
+- No midday buy: one slot is open, but today's research had no BUY-AT-OPEN idea. Weekcount 0 of 5.
+- ORB box log ran OK (signals only): QQQ call-side signal would have lost 0.33R; IWM put-side signal skipped (options banned).
+
 ## 2026-12-23 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $471.50 (-2.2% from $482.01), APP 21 @ $495.22 (+9.1% from $454.00), HUM 23 @ $429.74 (+0.5% from $427.40), MA 14 @ $672.30 (-0.1% from $672.80), META 15 @ $731.14 (**+12.6%** from $649.43). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10). All five 10% GTC trailing stops in place (AMGN $439.68, APP $453.29, HUM $398.71, MA $613.38, META now $663.28). No stops to fix.
 - No buys: one slot is open, but today's research had no BUY-AT-OPEN idea (GM and BAC are watch only). Weekcount 0 of 5. No orders placed.
