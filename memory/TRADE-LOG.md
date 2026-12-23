@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-23 pre-market
+- 7:08 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $453.29), HUM 23 sh (stop $398.71), MA 14 sh (stop $613.38) and META 15 sh (stop $662.29) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-22 midday
 - 1:02 PM ET: market open. **SNPS was sold by its own trailing stop this morning**: 22 shares filled at an average of $436.03 (stop $436.61; the order record shows 10:35 AM ET). Entry $450.98, so **-3.3% (about -$329)**. The stop worked as planned; SNPS kept falling to $424.40 (about -10% today).
   Why it fell: no confirmed company-specific news found today. Pre-market research noted worries about new AI design tools and the chip export package; that link is a guess, not confirmed.
