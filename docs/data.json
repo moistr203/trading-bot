@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T06:13-06:00",
+ "generated_at": "2026-12-24T08:36-06:00",
  "account": {
-  "equity": "100392.59",
+  "equity": "100686.52",
   "last_equity": "100281.23",
-  "cash": "49997.38",
-  "long_market_value": "50395.21",
-  "buying_power": "150389.97",
+  "cash": "38045.7",
+  "long_market_value": "62640.82",
+  "buying_power": "138732.22",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "474.49",
-   "market_value": "9489.8",
-   "pl": "-150.4",
-   "pl_pct": -1.56,
+   "price": "475.9",
+   "market_value": "9518",
+   "pl": "-122.2",
+   "pl_pct": -1.27,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,24 +27,38 @@
    "symbol": "APP",
    "qty": "21",
    "avg_entry": "454",
-   "price": "500",
-   "market_value": "10500",
-   "pl": "966",
-   "pl_pct": 10.13,
+   "price": "505",
+   "market_value": "10605",
+   "pl": "1071",
+   "pl_pct": 11.23,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "453.29283"
+    "stop_price": "454.401"
+   }
+  },
+  {
+   "symbol": "DIS",
+   "qty": "88",
+   "avg_entry": "135.814545",
+   "price": "135.7999",
+   "market_value": "11950.3912",
+   "pl": "-1.28876",
+   "pl_pct": -0.01,
+   "stop": {
+    "type": "trailing_stop",
+    "trail_percent": "10",
+    "stop_price": "122.21991"
    }
   },
   {
    "symbol": "HUM",
    "qty": "23",
    "avg_entry": "427.4",
-   "price": "435",
-   "market_value": "10005",
-   "pl": "174.8",
-   "pl_pct": 1.78,
+   "price": "434.59",
+   "market_value": "9995.57",
+   "pl": "165.37",
+   "pl_pct": 1.68,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -55,10 +69,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "675",
-   "market_value": "9450",
-   "pl": "30.839998",
-   "pl_pct": 0.33,
+   "price": "678.49",
+   "market_value": "9498.86",
+   "pl": "79.699998",
+   "pl_pct": 0.85,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,25 +83,35 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "730.0276",
-   "market_value": "10950.414",
-   "pl": "1208.964",
-   "pl_pct": 12.41,
+   "price": "738.2",
+   "market_value": "11073",
+   "pl": "1331.55",
+   "pl_pct": 13.67,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
-    "stop_price": "663.282"
+    "stop_price": "664.695"
    }
   }
  ],
  "open_orders": [
+  {
+   "symbol": "DIS",
+   "side": "sell",
+   "type": "trailing_stop",
+   "qty": "88",
+   "trail_percent": "10",
+   "stop_price": "122.21991",
+   "status": "new",
+   "submitted_at": "2026-12-24T14:36:29.620708Z"
+  },
   {
    "symbol": "APP",
    "side": "sell",
    "type": "trailing_stop",
    "qty": "21",
    "trail_percent": "10",
-   "stop_price": "453.29283",
+   "stop_price": "454.401",
    "status": "new",
    "submitted_at": "2026-12-17T14:37:01.500872Z"
   },
@@ -127,12 +151,23 @@
    "type": "trailing_stop",
    "qty": "15",
    "trail_percent": "10",
-   "stop_price": "663.282",
+   "stop_price": "664.695",
    "status": "new",
    "submitted_at": "2026-12-02T14:36:15.835898Z"
   }
  ],
  "recent_orders": [
+  {
+   "symbol": "DIS",
+   "side": "buy",
+   "type": "market",
+   "qty": "88",
+   "filled_qty": "88",
+   "filled_avg_price": "135.814545",
+   "status": "filled",
+   "filled_at": "2026-12-24T14:35:54.173062Z",
+   "submitted_at": "2026-12-24T14:35:46.411933Z"
+  },
   {
    "symbol": "SNPS",
    "side": "sell",
@@ -451,9 +486,13 @@
   {
    "date": "2026-12-23",
    "close": 734.48
+  },
+  {
+   "date": "2026-12-24",
+   "close": 737.355
   }
  ],
- "buys_this_week": 0,
+ "buys_this_week": 1,
  "limits": {
   "max_positions": 6,
   "max_position_pct": 20.0,

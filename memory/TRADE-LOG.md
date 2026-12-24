@@ -11,6 +11,15 @@
 ## Orders
 (newest at top)
 
+## 2026-12-24 market-open
+- 9:35 AM ET: market open (short day, closes 1:00 PM ET). **BOUGHT DIS (Disney) 88 shares, filled at an average of $135.81** (about $11,952, 11.9% of equity).
+  Why: three firms raised price targets on Dec 23 (Needham $160, Goldman $155, Guggenheim $145) plus the record "Avengers: Doomsday" opening (sources in today's research log). Re-check at the open: $135.69, up 0.5% today, inside the $132 to $139 plan, no bad news in the headlines. All checklist items still true.
+  Planned stop $124.95 (-8%), target $157.54 (+16%) = 2:1. The -7% cut is $126.31. Tighten level (+15%) is $156.19.
+- 9:36 AM ET: placed DIS 10% GTC trailing stop, 88 shares, first stop level $122.13. Accepted.
+- Other holdings: AMGN 20 @ $475.90 (-1.3% from $482.01), APP 21 @ $503.83 (+11.0% from $454.00), HUM 23 @ $433.90 (+1.5% from $427.40), MA 14 @ $678.52 (+0.9% from $672.80), META 15 @ $738.25 (**+13.7%** from $649.43). None at the -7% cut (AMGN $448.27, APP $422.22, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, about 1.2% away; APP $522.10).
+- All six positions have 10% GTC trailing stops (AMGN $439.68, APP $453.49, HUM $398.71, MA $613.38, META $663.63, DIS $122.13). No stops to fix.
+- Portfolio is now full (6 of 6). Weekcount 1 of 5. About $38.0k cash.
+
 ## 2026-12-24 pre-market
 - 7:08 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $453.29), HUM 23 sh (stop $398.71), MA 14 sh (stop $613.38) and META 15 sh (stop $663.28) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
 
