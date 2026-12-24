@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-24 daily-summary
+- **Equity:** $100,839.30. Change today: +$558.07 (+0.56%). Since Day 0 ($100,000.00): **+$839.30 (+0.84%)**. For comparison, SPY rose about 0.8% today.
+- **Cash:** $38,045.70 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full):**
+  - **AMGN** 20 shares, entry $482.01, now $477.81, P/L -0.87% (up 0.8% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $505.17, P/L **+11.27%** (up 1.8% today). 10% trailing stop (GTC) in place, stop level now $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $136.27, P/L +0.34% (bought today). 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $435.11, P/L +1.80% (up 0.1% today). 10% trailing stop (GTC) in place, stop level $398.71.
+  - **MA** 14 shares, entry $672.80, now $685.49, P/L +1.89% (up 1.8% today). 10% trailing stop (GTC) in place, stop level now $616.88.
+  - **META** 15 shares, entry $649.43, now $735.52, P/L **+13.26%** (up 0.7% today). 10% trailing stop (GTC) in place, stop level now $670.18 (above our entry).
+- **What the bot did today:** Bought 88 shares of Disney (DIS) at $135.81, about 12% of the account, because three firms raised their price targets on Dec 23 and "Avengers: Doomsday" had a record opening. A 10% trailing stop was placed about a minute later. Nothing was sold: no position hit its -7% cut or the +15% level where the stop gets tightened. The midday check found the market already closed (short day, ended 1:00 PM ET). APP (about +$182) and MA (about +$170) made most of today's gain.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used.
+- **Watch next (Mon Dec 28):** The market is **closed Fri Dec 25** (Christmas) and reopens Mon Dec 28, 9:30 AM ET. Stops can't trigger while it is closed, so bad news over the long weekend could make a stock open below its stop. META is about 1.5% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 3.4% above). AMGN is closest to its -7% cut ($448.27, about 6.2% below), then DIS ($126.31, about 7.3% below). Other cuts: MA $625.70; HUM, APP and META would hit their trailing stops first. Losing streaks: Tech has 1 loss (SNPS), Healthcare has 1 (LLY) and Communication has 1 (GOOGL), so a losing exit in APP, AMGN, HUM, DIS or META would pause that sector for 2 weeks.
+
 ## 2026-12-23 daily-summary
 - **Equity:** $100,277.63. Change today: +$405.83 (+0.41%). Since Day 0 ($100,000.00): **+$277.63 (+0.28%)**, back above the starting balance.
 - **Cash:** $49,997.38 (about 50% cash, 50% invested).
