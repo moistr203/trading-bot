@@ -11,6 +11,11 @@
 ## Orders
 (newest at top)
 
+## 2026-12-24 midday
+- 1:02 PM ET: market already closed (short day ended 1:00 PM ET). Nothing needed doing; no orders placed. AMGN 20 @ $476.44 (-1.2% from entry), APP 21 @ $505.50 (+11.3%), DIS 88 @ $136.22 (+0.3%), HUM 23 @ $435.11 (+1.8%), MA 14 @ $685.49 (+1.9%), META 15 @ $736.95 (**+13.5%**). None at the -7% cut or the +15% tighten level (META $746.84, about 1.3% away).
+- All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $398.71, MA $616.88, META $670.18). No stops to fix.
+- News check and ORB box log skipped because the market was closed. Next open Mon Dec 28, 9:30 AM ET.
+
 ## 2026-12-24 market-open
 - 9:35 AM ET: market open (short day, closes 1:00 PM ET). **BOUGHT DIS (Disney) 88 shares, filled at an average of $135.81** (about $11,952, 11.9% of equity).
   Why: three firms raised price targets on Dec 23 (Needham $160, Goldman $155, Guggenheim $145) plus the record "Avengers: Doomsday" opening (sources in today's research log). Re-check at the open: $135.69, up 0.5% today, inside the $132 to $139 plan, no bad news in the headlines. All checklist items still true.
