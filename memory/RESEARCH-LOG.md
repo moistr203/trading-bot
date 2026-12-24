@@ -1,6 +1,41 @@
 # Research Log
 (newest at top)
 
+## 2026-12-24 pre-market
+**Short day: the market closes at 1:00 PM ET** and stays closed Friday (Christmas). Thin trading, so prices can jump around.
+
+**Market mood:** Mildly positive. Search summaries showed futures up slightly (S&P 500 about +0.2%, Nasdaq-100 +0.1% to +0.3%; https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs ). Stocks rose Wednesday after the US and China extended their trade truce to July 10 (https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html ). November core PCE inflation was 3.4%, as expected but a three-year high; Q3 GDP was 4.3% (https://financefeeds.com/dow-jones-today-gdp-pce-before-christmas/ ). Traders still expect a January rate hike. Today: weekly jobless claims at 8:30 AM ET (last: 181,000).
+Wednesday closes: **SPY $734.48 above its 20-day average ($721.25).** XLK (tech) $166.84 above ($160.93). XLC (communication) $116.58 above ($110.62). XLY (consumer) $118.41 above ($117.57). XLF (financials) $55.51 about level ($55.49). XLV (healthcare) $179.75 below ($180.98).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 5 have 10% GTC trailing stops: AMGN $439.68, APP $453.29, HUM $398.71, MA $613.38, META $663.28).
+- **META** ~$730 (**+12.4%**): an Amsterdam court today ordered it to stop selling smart glasses in the Netherlands and to stop using recordings of Dutch residents for AI training. Fines are EUR 100,000 a day per order (one headline says capped at EUR 30M). Meta plans to appeal (https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks ). Tiny money for Meta, and the stock is flat pre-market. The risk is other countries copying it. Tighten level $746.84 is ~2.3% away.
+- **APP** ~$500 (+10.1%, tighten level $522.10), **HUM** ~$435 (+1.8%), **MA** ~$675 (+0.3%): no bad news in the headlines.
+- **AMGN** ~$474 (-1.6%): no bad news. Closest to its -7% cut ($448.27, ~5.5% away).
+
+**Scanner:** universe 3 days old (kept, 5,901 symbols). Daily scan (closes through 12/23, up to date): 1,239 scanned, 271 matched; that includes 126 breakout_20d, 12 bull_flag and 89 reclaim_ma20. Top 15 swing hits by dollar volume: NVDA SPCX AMZN MSFT CSCO PLTR TSM CRWV NFLX PANW BRK.B V COHR DIS SHOP.
+
+**Ideas:** 5 of 6 positions, so **one slot is open**. Weekcount 0 of 5. ~50% invested, ~$50.0k cash.
+- **DIS (Disney, breakout_20d) $134.94: BUY-AT-OPEN (12% of equity).** Two fresh reasons. (1) On Dec 23 three firms raised price targets: Needham to $160 (top media pick for 2027), Goldman Sachs to $155, Guggenheim to $145 (https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html ; https://www.gurufocus.com/news/9268942/dis-maintained-at-buy-by-needham-pt-raised-to-160 ). (2) "Avengers: Doomsday" had the biggest US opening weekend ever ($365M) and second-biggest worldwide ($977M) (https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/ ). Unlike LLY, the good news IS lifting the stock: up four days in a row to a four-year high.
+  Last quarter: revenue +15.5%, EPS +110% (both worked out from the 10-K; that quarter may have had an extra week, and the prior-year EPS was low, so growth looks better than it is). Next earnings: not announced, expected early February.
+  Risks: these are target raises, not upgrades from Hold to Buy. Some of the good news is already in the price (+6.9% in a week). The market is shut Friday, so bad news over the long weekend could cause a gap. DIS would be our second Communication name with META (max two), and that sector already has 1 loss (GOOGL), so a loss here would pause it for 2 weeks.
+- **NVDA (reclaim_ma20) $140.67: WATCH.** Rose 4.4% Wednesday on a New York Times report (one unnamed source, unconfirmed) that SpaceX may buy ~$250B of its chips in 2027, and on Trump's doubts about the chip export bill (https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/ ). Revenue +103%, EPS +108%. But Trump must decide on that bill around Jan 1-2, which could swing the stock hard either way, and S&P just cut its credit rating to AA-. Look again after the decision.
+- **SPCX (SpaceX, breakout_20d) $155.15: PASS.** Same unconfirmed chip report, and that is a huge cost for SpaceX. ~9% above its 20-day average.
+- **PANW (breakout_20d) $496.37: PASS.** Buying Terra Security, but the stock is ~12% above its 20-day average.
+- **CRWV:** +6.6% because a fund manager bought it, not company news. **PASS.**
+- **AMZN, MSFT, CSCO, PLTR, TSM, NFLX, BRK.B, V, COHR, SHOP:** no fresh, specific company catalyst in the headlines. **PASS.**
+
+**Buy checklist, DIS:**
+1. Catalyst: three target raises on Dec 23 plus a record film opening, sources above. **Yes.**
+2. Trend (note only): XLC above its 20-day, SPY above its 20-day.
+3. Not up more than 8%: +2.1% Wednesday, flat pre-market. **Yes.** (re-check at the open)
+4. Entry ~$134.94, planned stop **$124.14 (-8%)**, target **$156.53 (+16%)** = 2:1. **Yes.** The target sits between Goldman's and Needham's. In practice the -7% cut (~$125.49) comes first when the bot is checking, and the Alpaca 10% trailing stop (~$121.45) is the backup.
+5. Weekcount 0 of 5. **Yes.**
+
+**Plan for market-open:** buy about 89 shares (~$12.0k, 12% of equity; smaller than the 20% max because of the short day and long weekend). **Skip if** DIS is above $139.00 (+3%, too far from the plan) or below $132.00 (gives back Wednesday's gain). Place the 10% trailing stop right after the fill; the market closes at 1:00 PM ET, so don't leave it for midday.
+
+**Today:** BUY-AT-OPEN DIS (12%, only between $132 and $139). Watch META near $746.84 and AMGN near $448.27.
+**Tool notes:** Scanner, news and facts tools worked, except one SEC filing check (NVDA) that was rate-limited. News websites could not be opened from this session, so articles were read through search summaries, not in full. Congress tool skipped (optional).
+
 ## 2026-12-23 pre-market
 **Market mood:** Cautious. Around 5:42 AM ET futures were about flat to slightly up (Dow +0.3%, S&P 500 +0.1%, Nasdaq-100 about flat), but another report showed them falling, so treat direction as unclear (search summaries, pages not opened: https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report ; https://blockonomi.com/stock-market-today-futures-slip-as-traders-wait-for-key-pce-inflation-data/ ). Chip stocks sold off Tuesday after Congress passed tighter chip-export rules. **Big data at 8:30 AM ET:** November PCE inflation (core forecast 3.4%, was 3.3%) and Q3 GDP (forecast 4.3%). Not out yet when this was written. A hot number would hurt, because traders already expect a January rate hike. Normal 4:00 PM ET close today; thin Christmas-week trading. Tuesday closes: **SPY $728.62 above its 20-day average ($720.48).** XLK (tech) $164.77 above ($160.45). XLC (communication) $116.24 above ($110.02). XLY (consumer) $118.05 just above ($117.53). XLV (healthcare) $178.56 below ($181.23). XLF (financials) $55.23 just below ($55.52).
 
