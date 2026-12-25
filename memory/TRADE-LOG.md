@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-25 midday
+- 1:02 PM ET: market closed (Christmas). Nothing needed doing; no orders placed. All six 10% GTC trailing stops in place. News check and ORB box log skipped because the market was closed. Next open Mon Dec 28, 9:30 AM ET.
+
 ## 2026-12-25 market-open
 - 9:35 AM ET: market closed (Christmas). No orders placed. All six 10% GTC trailing stops in place. Next open Mon Dec 28, 9:30 AM ET.
 
