@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-25 daily-summary
+- **Equity:** $100,842.64. Change today: $0.00 (0.00%), because the market was closed for Christmas. Since Day 0 ($100,000.00): **+$842.64 (+0.84%)**. (This is $3.34 more than last night's entry because Thursday's final closing prices came in slightly different.)
+- **Cash:** $38,045.69 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full; prices are Thursday's close):**
+  - **AMGN** 20 shares, entry $482.01, now $476.44, P/L -1.16%. 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $505.65, P/L **+11.38%**. 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $136.27, P/L +0.34%. 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $435.11, P/L +1.80%. 10% trailing stop (GTC) in place, stop level $398.71.
+  - **MA** 14 shares, entry $672.80, now $685.49, P/L +1.89%. 10% trailing stop (GTC) in place, stop level $616.88.
+  - **META** 15 shares, entry $649.43, now $736.89, P/L **+13.47%**. 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).
+- **What the bot did today:** No trades today. The market was closed for Christmas, so nothing could be bought or sold.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 1 of 5 used (DIS). The count resets Monday.
+- **Watch next (Mon Dec 28, opens 9:30 AM ET):** Stops can't trigger while the market is closed, so bad weekend news could make a stock open below its stop. META is about 1.4% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 3.3% above). AMGN is closest to its -7% cut ($448.27, about 5.9% below), then DIS ($126.31, about 7.3% below).
+
 ## 2026-12-24 daily-summary
 - **Equity:** $100,839.30. Change today: +$558.07 (+0.56%). Since Day 0 ($100,000.00): **+$839.30 (+0.84%)**. For comparison, SPY rose about 0.8% today.
 - **Cash:** $38,045.70 (about 38% cash, 62% invested).
