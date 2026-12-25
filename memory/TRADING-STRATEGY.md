@@ -29,3 +29,8 @@ The hard rules live in CLAUDE.md and scripts/alpaca.py. This file only records l
 - Winners need room. META, SNPS and APP were all red at some point and are now +7-10%; the 10% trailing stop let them recover.
 - Good news is not always a good trade. If great news gets no lift in a day or two (LLY), treat it as a warning.
 - Cash cuts both ways: it protected us in a down week but cost ~1 point vs SPY in a rally. Add on real catalysts, never force it.
+
+### 2026-12-25
+- A gain under about 11% is not protected: a 10% trailing stop only reaches break-even once the stock has risen about 11% from entry. SNPS went from +7.6% to a -3.3% loss.
+- Six positions of about 10% can only reach about 60% invested. For ideas that pass every check with no big doubts, consider 12-15%; keep 10% for rumors and unsure ideas. Never force it.
+- On early-close days the 9:35 AM check is the only one while the market is open, so do everything then.

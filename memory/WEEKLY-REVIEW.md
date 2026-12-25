@@ -1,6 +1,28 @@
 # Weekly Review
 (newest at top)
 
+## 2026-12-25 weekly-review
+**Small gain, but well behind the market.** Short Christmas week: early close Thu, closed Fri. 1 buy (DIS), 1 sell (SNPS, by its trailing stop).
+
+- **Equity:** start of week $100,605.29 (Fri Dec 18 final close), now $100,842.64. Change: **+$237.35 (+0.24%)**. Since Day 0: +0.84%. (Last week's review said $100,532.14. That was read before Friday's final prices settled; the figure here comes from Monday's day-change number.)
+- **SPY same week:** $727.31 (Dec 18 close) to $740.08 (Dec 24 close) = **+1.76%**. We lagged by about 1.5 points. SNPS alone cost about 1 point (roughly -$985 from last Friday's price to its exit). Holding 38-50% cash in a rising market explains much of the rest.
+- **Closed trades:**
+  - SNPS: entry $450.98 (Dec 10), exit $436.03 (Dec 22), **-3.3% (about -$329)**. Was the catalyst right? At first: strong earnings took it as high as $485 (+7.6%). Then it dropped about 11% in one day. We never confirmed why; worries about new AI design tools and chip export limits are guesses. The stop helped: SNPS closed Thursday at $425.39, below our exit.
+- **Win rate:** this week 0 of 1. All time **0 of 3 (0%)**. Average win: n/a. Average loss: -6.2% (GOOGL -8.1%, LLY -7.2%, SNPS -3.3%), about -$1,837 in total. The account is still up because of gains on stocks we hold, and those are not locked in yet.
+- **Open trades:** META +13.5%, APP +11.4%, MA +1.9%, HUM +1.8%, DIS +0.3%, AMGN -1.2%. All six have 10% GTC trailing stops. The META ($670.18) and APP ($458.71) stops are now above our entry prices. META is about 1.4% below its +15% tighten level ($746.84).
+- **Rules broken / REFUSED messages:** none found. DIS was bought inside its planned price range and got its stop about a minute later.
+- **Gap to know about:** on Thursday the midday check ran at 1:02 PM ET, just after the 1:00 PM early close. Nobody checked the -7% cut after 9:35 AM that day; only the Alpaca stops were working. No harm done.
+- **Invested:** about 62% (target 75-85%). 6 of 6 positions, so no room for a new name.
+- **Sector losing streaks:** Tech 1 (SNPS), Healthcare 1 (LLY), Communication 1 (GOOGL). No sector has 2 in a row, so nothing is paused. The next losing exit in any of these three would pause that sector for 2 weeks.
+- **Sector mix:** max two per sector, as planned (Healthcare: AMGN, HUM; Communication: META, DIS; Tech: APP; Financials: MA).
+- **Buys used:** 1 of 5. Resets Monday.
+- **ORB box log (signals only, no orders):** 3 days logged, 1 call-side signal (QQQ, Dec 23), would have lost 0.33R. Far too few to judge.
+
+**Lessons:**
+1. A small gain is not protected yet. With a 10% trailing stop, a stock must first rise about 11% above our entry before the stop reaches break-even. SNPS peaked at +7.6%, so it could still end as a loss. Don't count gains under 11% as safe.
+2. Position size is what keeps us under-invested. Six positions of about 10% each can only reach about 60%. When a slot opens and the idea passes every check with no big doubts, consider 12-15% (the rules allow up to 20%). Keep 10% for rumors and unsure ideas.
+3. On early-close days, the 9:35 AM check is the only one while the market is open. Do everything needed then, and don't leave anything for midday.
+
 ## 2026-12-18 weekly-review
 **Quiet week, good finish.** 1 buy (APP), 1 sell (LLY cut at a loss). Market fell Mon-Tue, then rallied hard Thu-Fri.
 
