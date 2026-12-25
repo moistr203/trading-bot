@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2026-12-25 pre-market
+Market closed today (Christmas), so no research or scan; all 6 positions still have their 10% GTC trailing stops, and the market reopens Mon Dec 28 at 9:30 AM ET.
+
 ## 2026-12-24 pre-market
 **Short day: the market closes at 1:00 PM ET** and stays closed Friday (Christmas). Thin trading, so prices can jump around.
 
