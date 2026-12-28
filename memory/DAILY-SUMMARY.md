@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-28 daily-summary
+- **Equity:** $100,515.30. Change today: -$327.34 (-0.32%). Since Day 0 ($100,000.00): **+$515.30 (+0.52%)**. For comparison, SPY fell about 0.2% today.
+- **Cash:** $38,045.69 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full):**
+  - **AMGN** 20 shares, entry $482.01, now $474.81, P/L -1.49% (down 0.3% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $499.07, P/L **+9.93%** (down 1.3% today). 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $135.30, P/L -0.38% (down 0.7% today). 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $439.91, P/L +2.93% (up 1.1% today). 10% trailing stop (GTC) in place, stop level $398.71.
+  - **MA** 14 shares, entry $672.80, now $682.01, P/L +1.37% (down 0.5% today). 10% trailing stop (GTC) in place, stop level now $617.40.
+  - **META** 15 shares, entry $649.43, now $728.03, P/L **+12.10%** (down 1.2% today). 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).
+- **What the bot did today:** No trades today. All 6 slots are full, so nothing could be bought, and no position hit its -7% cut or the +15% level where the stop gets tightened. APP (about -$138) and META (about -$133) caused most of today's drop; HUM (about +$110) was the only gainer.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Tue Dec 29, opens 9:30 AM ET):** META is about 2.6% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 4.6% above). AMGN is closest to its -7% cut ($448.27, about 5.6% below), then DIS ($126.31, about 6.6% below). Also watch for an FDA decision on Amgen's drug Tavneos, and whether tech keeps slipping on the chip export bill. The market is closed Fri Jan 1. Losing streaks: Tech, Healthcare and Communication have 1 loss each, so a losing exit in one of those sectors would pause it for 2 weeks.
+
 ## 2026-12-25 daily-summary
 - **Equity:** $100,842.64. Change today: $0.00 (0.00%), because the market was closed for Christmas. Since Day 0 ($100,000.00): **+$842.64 (+0.84%)**. (This is $3.34 more than last night's entry because Thursday's final closing prices came in slightly different.)
 - **Cash:** $38,045.69 (about 38% cash, 62% invested).
