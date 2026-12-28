@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-28 midday
+- 1:02 PM ET: market open. Nothing needed doing; no orders placed. AMGN 20 @ $476.85 (-1.1% from $482.01), APP 21 @ $497.12 (+9.5% from $454.00, down 1.7% today), DIS 88 @ $135.60 (-0.2% from $135.81), HUM 23 @ $438.31 (+2.6% from $427.40), MA 14 @ $684.36 (+1.7% from $672.80), META 15 @ $729.25 (**+12.3%** from $649.43, down 1.0% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
+- All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $398.71, MA $617.40, META $670.18). No stops to fix. Equity about $100,555 (-0.28% today).
+- News (last 6 hours, headlines and search summaries, stories not opened): no fraud, guidance cut or major downgrade found. DIS: linked with sports streamer DAZN, which is exploring a sale; reports describe partnership talks, no deal confirmed (https://thenextweb.com/news/dazn-explores-sale-merger-disney-talks ). A headline also says bets against Disney stock are the highest since 2019; I could not confirm that (https://247wallst.com/investing/2026/12/28/short-sellers-havent-bet-this-much-against-disney-stock-since-2019/ ). AMGN: no final FDA decision on Tavneos found. No closes.
+- No midday buy: the portfolio is full (6 of 6) and today's research had no BUY-AT-OPEN idea. Weekcount 0 of 5.
+- ORB box log ran OK (signals only): no signal on QQQ, SPY or IWM.
+
 ## 2026-12-28 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $477.24 (-1.0% from $482.01), APP 21 @ $497.69 (+9.6% from $454.00, down 1.6% today), DIS 88 @ $135.46 (-0.3% from $135.81), HUM 23 @ $437.03 (+2.3% from $427.40), MA 14 @ $685.06 (+1.8% from $672.80), META 15 @ $725.36 (**+11.7%** from $649.43, down 1.6% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
 - All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $398.71, MA now $617.40, META $670.18). No stops to fix.
