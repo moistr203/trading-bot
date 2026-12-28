@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-28 pre-market
+- 7:08 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $458.71), DIS 88 sh (stop $122.97), HUM 23 sh (stop $398.71), MA 14 sh (stop $616.88) and META 15 sh (stop $670.18) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-25 midday
 - 1:02 PM ET: market closed (Christmas). Nothing needed doing; no orders placed. All six 10% GTC trailing stops in place. News check and ORB box log skipped because the market was closed. Next open Mon Dec 28, 9:30 AM ET.
 

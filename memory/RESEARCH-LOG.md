@@ -1,6 +1,41 @@
 # Research Log
 (newest at top)
 
+## 2026-12-28 pre-market
+**Market mood:** Nervous. Around 5:40 AM ET futures were lower: S&P 500 -0.5%, Nasdaq-100 -0.9%, Dow -0.3% (https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins ). Two reasons:
+- Trump said he will let the tougher China chip-export bill become law without signing it, around Jan 1 (https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html ). Chip stocks are falling; one site has NVDA -2.7% pre-market.
+- The US launched strikes on Cuba (https://www.wcvb.com/article/stocks-us-cuba-strike/74801357 ). Oil is up only a little so far (reports range from +0.4% to +1.3%).
+
+**This week:** I found no big US data for today. Fed minutes are due Wednesday 2:00 PM ET and jobless claims Thursday (https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027 ). Market closed Friday, Jan 1. Holiday trading is thin, so moves can be exaggerated.
+Thursday closes, all above their 20-day averages: **SPY $740.08 ($722.42)**, XLK (tech) $167.52 ($161.52), XLC (communication) $118.00 ($111.26), XLY (consumer) $119.07 ($117.65), XLF (financials) $56.08 ($55.47), XLV (healthcare) $181.48 ($180.87), XLI (industrials) $169.68 ($166.35).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account is about -0.3% pre-market. Prices below are pre-market, from Alpaca positions around 7:08 AM ET.
+- **META** ~$727.36 (+12.0%, down 1.3%): no new company news found that explains the dip; it is falling along with tech. The Dutch smart-glasses ruling is already known. Stop $670.18. Tighten level $746.84 is ~2.7% away.
+- **APP** ~$496.52 (+9.4%, down 1.8%): no new bad news found. Stop $458.71 is just above our entry.
+- **AMGN** ~$479.39 (-0.5%, up 0.6%): the FDA said this month it is preparing a proposed order on whether to withdraw Amgen's drug Tavneos (one secondary source: https://kalshi.com/markets/kxamgnrev/kxamgnrev-26q4 ). The dispute dates from April (https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos ). An FDA answer on its Opdivo copycat drug is also expected by year-end. Watch for headlines. -7% cut $448.27 is ~6.5% away.
+- **DIS** ~$135.71 (-0.1%): no bad news. -7% cut $126.31 is ~6.9% away.
+- **HUM** ~$435.99 (+2.0%) and **MA** ~$685.49 (+1.9%): no bad news in the headlines.
+
+**Scanner:** universe 7 days old (kept, 5,901 symbols; due for a refresh tomorrow). Daily scan (closes through 12/24): 652 scanned, 196 matched, including 106 breakout_20d, 19 bull_flag, 65 reclaim_ma20. Fewer passed the volume filter because Thursday was a short day. Top 15 swing hits by dollar volume (held META, APP skipped): SPCX AAPL AVGO AMZN WMT PLTR CRWV PANW CSCO NFLX HOOD ORCL SHOP WDC V.
+
+**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.
+- **RTX (breakout_20d, further down the scan list) $211.38: WATCH.** Defense stocks are rising after the Cuba strikes (Yahoo headline 7:05 AM ET, story not opened). Last quarter: revenue +11.1%, EPS +34.0% (https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm ). It would add a sector we don't own (Industrials). Doubts: war headlines can fade in a day, and this is not company news.
+- **AVGO (bull_flag) $398.38: WATCH.** Erste Group upgraded it to Buy (https://ca.investing.com/news/stock-market-news/erste-group-upgrades-broadcom-stock-rating-to-buy-on-ai-growth-93CH-5029280 ), but chip stocks are falling on the export bill. Let that settle first.
+- **CRWV, ORCL: PASS.** A headline says OpenAI suppliers are plunging pre-market after OpenAI reportedly missed an internal Q4 target. The matching reports I found date from early December, so it is unclear what is new.
+- **HOOD: PASS.** Falling with Bitcoin (headline).
+- **SPCX, AAPL, AMZN, WMT, PLTR, PANW, CSCO, NFLX, SHOP, WDC, V:** no fresh, specific company catalyst in the headlines. **PASS.**
+
+**Buy checklist, RTX (not a buy today):**
+1. Catalyst: sector news only, story not opened. **Weak, not confirmed.**
+2. Trend (note only): XLI and SPY both above their 20-day averages.
+3. Not up more than 8%: +1.0% Thursday; pre-market move not known. **Re-check.**
+4. From $211.38: stop **$194.47 (-8%)**, target **$245.20 (+16%)** = 2:1. **Yes.**
+5. Weekcount 0 of 5. **Yes**, but there is no open slot.
+Next earnings date not checked. Check it before any buy.
+
+**Today:** No BUY-AT-OPEN ideas. If a stop sells something today, do not refill the slot automatically; research it fresh tomorrow. Watch META and APP if tech keeps sliding.
+**Tool notes:** Scanner and facts tools worked. SEC 8-K checks were rate-limited (HTTP 429) for at least SHOP, SPCX, V, WDC and WMT. News websites are blocked from this session, so articles were read through search summaries, not in full. Congress tool skipped (optional).
+
 ## 2026-12-25 pre-market
 Market closed today (Christmas), so no research or scan; all 6 positions still have their 10% GTC trailing stops, and the market reopens Mon Dec 28 at 9:30 AM ET.
 
