@@ -11,6 +11,13 @@
 ## Orders
 (newest at top)
 
+## 2026-12-29 midday
+- 1:02 PM ET: market open. Nothing needed doing; no orders placed. AMGN 20 @ $475.91 (-1.3% from $482.01), APP 21 @ $496.98 (+9.5% from $454.00, down 0.4% today), DIS 88 @ $135.18 (-0.5% from $135.81), HUM 23 @ $441.55 (+3.3% from $427.40), MA 14 @ $682.91 (+1.5% from $672.80), META 15 @ $724.52 (**+11.6%** from $649.43, down 0.6% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
+- All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $398.93, MA $617.40, META $670.18). No stops to fix. Equity about $100,480 (-0.05% today).
+- News (last 6 hours, headlines and search summaries, stories not opened): no fraud, guidance cut or major downgrade found. DIS: "Avengers: Doomsday" fell about 68% in its second weekend, the steepest drop for an Avengers film (https://www.darkhorizons.com/doomsday-has-a-68-box-office-drop/ ). That weakens part of why we bought, but the stock is flat today, so it is a watch item. META: an opinion headline says its 2026 legal bill could reach $45.8B (https://247wallst.com/investing/2026/12/29/metas-2026-legal-bill-could-reach-45-8-billion/ ); the site is blocked here, so I could not read it. AMGN: no final FDA decision on Tavneos found; one tracker page (via search summary) says the FDA said on Dec 14 it was preparing a proposed order on withdrawing approval. No closes.
+- No midday buy: the portfolio is full (6 of 6) and today's research had no BUY-AT-OPEN idea. Weekcount 0 of 5.
+- ORB box log ran OK (signals only): no signal on QQQ; SPY and IWM put-side signals skipped (options banned).
+
 ## 2026-12-29 market-open
 - 9:35 AM ET: market open. AMGN 20 @ $475.68 (-1.3% from $482.01), APP 21 @ $492.06 (+8.4% from $454.00, down 1.4% today), DIS 88 @ $135.13 (-0.5% from $135.81), HUM 23 @ $441.81 (+3.4% from $427.40), MA 14 @ $683.46 (+1.6% from $672.80), META 15 @ $723.93 (**+11.5%** from $649.43, down 0.7% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
 - All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM now $398.93, MA $617.40, META $670.18). No stops to fix.
