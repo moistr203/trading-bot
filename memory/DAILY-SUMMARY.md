@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-29 daily-summary
+- **Equity:** $100,518.50. Change today: -$13.17 (-0.01%), basically flat. Since Day 0 ($100,000.00): **+$518.50 (+0.52%)**. For comparison, SPY fell about 0.3% today. (Today's change is measured from Monday's final $100,531.67, which came in $16.37 above last night's entry because closing prices settled slightly differently.)
+- **Cash:** $38,045.69 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full):**
+  - **AMGN** 20 shares, entry $482.01, now $476.59, P/L -1.12% (up 0.4% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $494.32, P/L **+8.88%** (down 1.0% today). 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $135.50, P/L -0.23% (up 0.2% today). 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $445.49, P/L +4.23% (up 1.3% today). 10% trailing stop (GTC) in place, stop level now $401.44.
+  - **MA** 14 shares, entry $672.80, now $683.18, P/L +1.54% (up 0.2% today). 10% trailing stop (GTC) in place, stop level $617.40.
+  - **META** 15 shares, entry $649.43, now $721.70, P/L **+11.13%** (down 1.0% today). 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).
+- **What the bot did today:** No trades today. All 6 slots are full, so nothing could be bought, and no position hit its -7% cut or the +15% level where the stop gets tightened. HUM (about +$129) and AMGN (about +$35) nearly cancelled out the drops in META (about -$112) and APP (about -$100).
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Wed Dec 30, opens 9:30 AM ET):** Fed minutes are due at 2:00 PM ET, after our midday check, and can move the whole market. META is about 3.5% below its +15% tighten level ($746.84); APP's level is $522.10 (about 5.6% above). AMGN is closest to its -7% cut ($448.27, about 5.9% below), then DIS ($126.31, about 6.8% below). Also watch for an FDA decision on Amgen's drug Tavneos, and Disney after a report that "Avengers: Doomsday" ticket sales fell about 68% in its second weekend. The market is closed Fri Jan 1. Losing streaks: Tech, Healthcare and Communication have 1 loss each, so a losing exit in one of those sectors would pause it for 2 weeks.
+
 ## 2026-12-28 daily-summary
 - **Equity:** $100,515.30. Change today: -$327.34 (-0.32%). Since Day 0 ($100,000.00): **+$515.30 (+0.52%)**. For comparison, SPY fell about 0.2% today.
 - **Cash:** $38,045.69 (about 38% cash, 62% invested).
