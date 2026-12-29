@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2026-12-29 pre-market
+- 7:08 AM ET: AMGN 20 sh (stop $439.68), APP 21 sh (stop $458.71), DIS 88 sh (stop $122.97), HUM 23 sh (stop $398.71), MA 14 sh (stop $617.40) and META 15 sh (stop $670.18) all have 10% GTC trailing stops. No stops to fix. No orders placed (pre-market never trades).
+
 ## 2026-12-28 midday
 - 1:02 PM ET: market open. Nothing needed doing; no orders placed. AMGN 20 @ $476.85 (-1.1% from $482.01), APP 21 @ $497.12 (+9.5% from $454.00, down 1.7% today), DIS 88 @ $135.60 (-0.2% from $135.81), HUM 23 @ $438.31 (+2.6% from $427.40), MA 14 @ $684.36 (+1.7% from $672.80), META 15 @ $729.25 (**+12.3%** from $649.43, down 1.0% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
 - All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $398.71, MA $617.40, META $670.18). No stops to fix. Equity about $100,555 (-0.28% today).

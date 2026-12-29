@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T15:10-06:00",
+ "generated_at": "2026-12-29T06:12-06:00",
  "account": {
-  "equity": "100515.3",
-  "last_equity": "100842.64",
+  "equity": "100450.98",
+  "last_equity": "100531.67",
   "cash": "38045.69",
-  "long_market_value": "62469.61",
-  "buying_power": "138560.99",
+  "long_market_value": "62405.29",
+  "buying_power": "138496.67",
   "daytrade_count": null
  },
  "positions": [
@@ -13,10 +13,10 @@
    "symbol": "AMGN",
    "qty": "20",
    "avg_entry": "482.01",
-   "price": "474.81",
-   "market_value": "9496.2",
-   "pl": "-144",
-   "pl_pct": -1.49,
+   "price": "474",
+   "market_value": "9480",
+   "pl": "-160.2",
+   "pl_pct": -1.66,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -27,10 +27,10 @@
    "symbol": "APP",
    "qty": "21",
    "avg_entry": "454",
-   "price": "499.07",
-   "market_value": "10480.47",
-   "pl": "946.47",
-   "pl_pct": 9.93,
+   "price": "498.52",
+   "market_value": "10468.92",
+   "pl": "934.92",
+   "pl_pct": 9.81,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -41,10 +41,10 @@
    "symbol": "DIS",
    "qty": "88",
    "avg_entry": "135.814545",
-   "price": "135.3",
-   "market_value": "11906.4",
-   "pl": "-45.27996",
-   "pl_pct": -0.38,
+   "price": "135.1",
+   "market_value": "11888.8",
+   "pl": "-62.87996",
+   "pl_pct": -0.53,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -69,10 +69,10 @@
    "symbol": "MA",
    "qty": "14",
    "avg_entry": "672.797143",
-   "price": "682.01",
-   "market_value": "9548.14",
-   "pl": "128.979998",
-   "pl_pct": 1.37,
+   "price": "681.76",
+   "market_value": "9544.64",
+   "pl": "125.479998",
+   "pl_pct": 1.33,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -83,10 +83,10 @@
    "symbol": "META",
    "qty": "15",
    "avg_entry": "649.43",
-   "price": "728.0312",
-   "market_value": "10920.468",
-   "pl": "1179.018",
-   "pl_pct": 12.1,
+   "price": "727",
+   "market_value": "10905",
+   "pl": "1163.55",
+   "pl_pct": 11.94,
    "stop": {
     "type": "trailing_stop",
     "trail_percent": "10",
@@ -404,6 +404,10 @@
   {
    "date": "2026-12-24",
    "equity": 100842.64
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 100531.67
   }
  ],
  "spy_history": [
@@ -508,7 +512,7 @@
  },
  "latest": {
   "daily_summary": "## 2026-12-28 daily-summary\n- **Equity:** $100,515.30. Change today: -$327.34 (-0.32%). Since Day 0 ($100,000.00): **+$515.30 (+0.52%)**. For comparison, SPY fell about 0.2% today.\n- **Cash:** $38,045.69 (about 38% cash, 62% invested).\n- **Positions (6 of 6, full):**\n  - **AMGN** 20 shares, entry $482.01, now $474.81, P/L -1.49% (down 0.3% today). 10% trailing stop (GTC) in place, stop level $439.68.\n  - **APP** 21 shares, entry $454.00, now $499.07, P/L **+9.93%** (down 1.3% today). 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).\n  - **DIS** 88 shares, entry $135.81, now $135.30, P/L -0.38% (down 0.7% today). 10% trailing stop (GTC) in place, stop level $122.97.\n  - **HUM** 23 shares, entry $427.40, now $439.91, P/L +2.93% (up 1.1% today). 10% trailing stop (GTC) in place, stop level $398.71.\n  - **MA** 14 shares, entry $672.80, now $682.01, P/L +1.37% (down 0.5% today). 10% trailing stop (GTC) in place, stop level now $617.40.\n  - **META** 15 shares, entry $649.43, now $728.03, P/L **+12.10%** (down 1.2% today). 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).\n- **What the bot did today:** No trades today. All 6 slots are full, so nothing could be bought, and no position hit its -7% cut or the +15% level where the stop gets tightened. APP (about -$138) and META (about -$133) caused most of today's drop; HUM (about +$110) was the only gainer.\n- **Stops check:** every position has a stop. Nothing to fix.\n- **Buys this week:** 0 of 5 used.\n- **Watch next (Tue Dec 29, opens 9:30 AM ET):** META is about 2.6% below its +15% tighten level ($746.84); if it gets there, the trail goes from 10% to 7%. APP's level is $522.10 (about 4.6% above). AMGN is closest to its -7% cut ($448.27, about 5.6% below), then DIS ($126.31, about 6.6% below). Also watch for an FDA decision on Amgen's drug Tavneos, and whether tech keeps slipping on the chip export bill. The market is closed Fri Jan 1. Losing streaks: Tech, Healthcare and Communication have 1 loss each, so a losing exit in one of those sectors would pause it for 2 weeks.",
-  "research": "## 2026-12-28 pre-market\n**Market mood:** Nervous. Around 5:40 AM ET futures were lower: S&P 500 -0.5%, Nasdaq-100 -0.9%, Dow -0.3% (https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins ). Two reasons:\n- Trump said he will let the tougher China chip-export bill become law without signing it, around Jan 1 (https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html ). Chip stocks are falling; one site has NVDA -2.7% pre-market.\n- The US launched strikes on Cuba (https://www.wcvb.com/article/stocks-us-cuba-strike/74801357 ). Oil is up only a little so far (reports range from +0.4% to +1.3%).\n\n**This week:** I found no big US data for today. Fed minutes are due Wednesday 2:00 PM ET and jobless claims Thursday (https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027 ). Market closed Friday, Jan 1. Holiday trading is thin, so moves can be exaggerated.\nThursday closes, all above their 20-day averages: **SPY $740.08 ($722.42)**, XLK (tech) $167.52 ($161.52), XLC (communication) $118.00 ($111.26), XLY (consumer) $119.07 ($117.65), XLF (financials) $56.08 ($55.47), XLV (healthcare) $181.48 ($180.87), XLI (industrials) $169.68 ($166.35).\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account is about -0.3% pre-market. Prices below are pre-market, from Alpaca positions around 7:08 AM ET.\n- **META** ~$727.36 (+12.0%, down 1.3%): no new company news found that explains the dip; it is falling along with tech. The Dutch smart-glasses ruling is already known. Stop $670.18. Tighten level $746.84 is ~2.7% away.\n- **APP** ~$496.52 (+9.4%, down 1.8%): no new bad news found. Stop $458.71 is just above our entry.\n- **AMGN** ~$479.39 (-0.5%, up 0.6%): the FDA said this month it is preparing a proposed order on whether to withdraw Amgen's drug Tavneos (one secondary source: https://kalshi.com/markets/kxamgnrev/kxamgnrev-26q4 ). The dispute dates from April (https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos ). An FDA answer on its Opdivo copycat drug is also expected by year-end. Watch for headlines. -7% cut $448.27 is ~6.5% away.\n- **DIS** ~$135.71 (-0.1%): no bad news. -7% cut $126.31 is ~6.9% away.\n- **HUM** ~$435.99 (+2.0%) and **MA** ~$685.49 (+1.9%): no bad news in the headlines.\n\n**Scanner:** universe 7 days old (kept, 5,901 symbols; due for a refresh tomorrow). Daily scan (closes through 12/24): 652 scanned, 196 matched, including 106 breakout_20d, 19 bull_flag, 65 reclaim_ma20. Fewer passed the volume filter because Thursday was a short day. Top 15 swing hits by dollar volume (held META, APP skipped): SPCX AAPL AVGO AMZN WMT PLTR CRWV PANW CSCO NFLX HOOD ORCL SHOP WDC V.\n\n**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.\n- **RTX (breakout_20d, further down the scan list) $211.38: WATCH.** Defense stocks are rising after the Cuba strikes (Yahoo headline 7:05 AM ET, story not opened). Last quarter: revenue +11.1%, EPS +34.0% (https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm ). It would add a sector we don't own (Industrials). Doubts: war headlines can fade in a day, and this is not company news.\n- **AVGO (bull_flag) $398.38: WATCH.** Erste Group upgraded it to Buy (https://ca.investing.com/news/stock-market-news/erste-group-upgrades-broadcom-stock-rating-to-buy-on-ai-growth-93CH-5029280 ), but chip stocks are falling on the export bill. Let that settle first.\n- **CRWV, ORCL: PASS.** A headline says OpenAI suppliers are plunging pre-market after OpenAI reportedly missed an internal Q4 target. The matching reports I found date from early December, so it is unclear what is new.\n- **HOOD: PASS.** Falling with Bitcoin (headline).\n- **SPCX, AAPL, AMZN, WMT, PLTR, PANW, CSCO, NFLX, SHOP, WDC,",
+  "research": "## 2026-12-29 pre-market\n**Market mood:** Flat to slightly lower. Early futures: S&P 500 about -0.1% (https://www.cnbc.com/markets/pre-markets/ ); sources disagree on whether the Nasdaq-100 is slightly up or down. Monday SPY slipped 0.2%. Two stories still hang over the market: the China chip-export bill (becoming law without Trump's signature) and the US strikes on Cuba.\n\n**Today's data:** one calendar lists December consumer confidence at 10:00 AM ET, date not confirmed (https://www.financecalendar.com/event/us-consumer-confidence-december-2026/ ). October home prices are also listed; I did not confirm the time. Fed minutes are due Wednesday 2:00 PM ET (from Monday's research). Market closed Fri, Jan 1. Holiday trading is thin.\nMonday closes vs 20-day averages. Above: **SPY $738.63 ($722.91)**, XLK (tech) $167.36 ($161.88), XLC (communication) $116.96 ($111.73), XLY (consumer) $118.53 ($117.58), XLF (financials) $56.00 ($55.41), XLV (healthcare) $181.34 ($180.73), XLI (industrials) $169.67 ($166.56). Below: XLB (materials) $49.88 ($50.16).\n\n**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account about -0.1% pre-market. Prices from Alpaca, 7:08 AM ET.\n- **META** ~$726.98 (+11.9%, down 0.3%): it says it will appeal the Dutch ban on its smart glasses. The headline puts that unit at under 1% of revenue, so this looks small (https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html ). Stop $670.18. Tighten level $746.84 is ~2.7% away.\n- **APP** ~$499.00 (+9.9%): no company news in the headlines. Stop $458.71 is just above our entry. Tighten level $522.10 is ~4.6% away.\n- **AMGN** ~$474.00 (-1.7%, down 0.2%): no final FDA decision on its drug Tavneos found; still pending. -7% cut $448.27 is ~5.4% away.\n- **DIS** ~$135.13 (-0.5%, down 0.1%): headlines are positive (Morgan Stanley says it is safe from AI, https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high ). One headline says travel stocks fell after the Cuba strikes; Disney runs cruises, so keep an eye on it. -7% cut $126.31 is ~6.5% away.\n- **HUM** ~$439.91 (+2.9%) and **MA** ~$681.75 (+1.3%): no headlines in the last 24 hours.\n\n**Scanner:** universe refreshed (5,894 symbols). Daily scan (closes through 12/28): 1,121 scanned, 186 matched, including 85 breakout_20d, 41 bull_flag, 49 reclaim_ma20 (a stock can match more than one). Top 15 swing hits by dollar volume (held META, APP and oversold CRM skipped): SPCX AVGO INTC CSCO PLTR CRWV BRK.B ORCL STX WDC MP ANET SHOP UNH ABBV.\n\n**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.\n- **MP (MP Materials, breakout_20d) $42.10: WATCH (rumor).** Reuters reported Dec 23 that China is weighing a rare-earth export ban in reply to the chip bill (https://ca.finance.yahoo.com/news/china-reportedly-weighs-rare-earth-104557064.html ). China has not decided anything. MP digs rare earths in the US, so a ban could help it. Last quarter: revenue +175.7%, but still losing money (EPS -$0.12 vs -$0.24) (https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm ). Doubts: already up ~20% in 5 trading days, and Monday's jump faded ($43.21 in the morning, closed +1.2%). It could drop fast if the US and China calm down. A dip that holds would be a better entry.\n- **AVGO (breakout_20d + bull_flag) $404.24: WATCH.** Strong numbers: last quarter revenue +96.7%, EPS +84.0% (https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm ). It rose 1.4% Monday despite the chip bill. But no fresh catalyst today: the Erste upgrade was already in Monday's log. It is also ~14% above its 20-day average, which is stretched.\n- **UNH (reclaim_ma20) $355.15: PASS.** Its offer of $28 a share (up to $30 with a delay fee) for Surgery Partners may beat a rival d",
   "weekly_review": "## 2026-12-25 weekly-review\n**Small gain, but well behind the market.** Short Christmas week: early close Thu, closed Fri. 1 buy (DIS), 1 sell (SNPS, by its trailing stop).\n\n- **Equity:** start of week $100,605.29 (Fri Dec 18 final close), now $100,842.64. Change: **+$237.35 (+0.24%)**. Since Day 0: +0.84%. (Last week's review said $100,532.14. That was read before Friday's final prices settled; the figure here comes from Monday's day-change number.)\n- **SPY same week:** $727.31 (Dec 18 close) to $740.08 (Dec 24 close) = **+1.76%**. We lagged by about 1.5 points. SNPS alone cost about 1 point (roughly -$985 from last Friday's price to its exit). Holding 38-50% cash in a rising market explains much of the rest.\n- **Closed trades:**\n  - SNPS: entry $450.98 (Dec 10), exit $436.03 (Dec 22), **-3.3% (about -$329)**. Was the catalyst right? At first: strong earnings took it as high as $485 (+7.6%). Then it dropped about 11% in one day. We never confirmed why; worries about new AI design tools and chip export limits are guesses. The stop helped: SNPS closed Thursday at $425.39, below our exit.\n- **Win rate:** this week 0 of 1. All time **0 of 3 (0%)**. Average win: n/a. Average loss: -6.2% (GOOGL -8.1%, LLY -7.2%, SNPS -3.3%), about -$1,837 in total. The account is still up because of gains on stocks we hold, and those are not locked in yet.\n- **Open trades:** META +13.5%, APP +11.4%, MA +1.9%, HUM +1.8%, DIS +0.3%, AMGN -1.2%. All six have 10% GTC trailing stops. The META ($670.18) and APP ($458.71) stops are now above our entry prices. META is about 1.4% below its +15% tighten level ($746.84).\n- **Rules broken / REFUSED messages:** none found. DIS was bought inside its planned price range and got its stop about a minute later.\n- **Gap to know about:** on Thursday the midday check ran at 1:02 PM ET, just after the 1:00 PM early close. Nobody checked the -7% cut after 9:35 AM that day; only the Alpaca stops were working. No harm done.\n- **Invested:** about 62% (target 75-85%). 6 of 6 positions, so no room for a new name.\n- **Sector losing streaks:** Tech 1 (SNPS), Healthcare 1 (LLY), Communication 1 (GOOGL). No sector has 2 in a row, so nothing is paused. The next losing exit in any of these three would pause that sector for 2 weeks.\n- **Sector mix:** max two per sector, as planned (Healthcare: AMGN, HUM; Communication: META, DIS; Tech: APP; Financials: MA).\n- **Buys used:** 1 of 5. Resets Monday.\n- **ORB box log (signals only, no orders):** 3 days logged, 1 call-side signal (QQQ, Dec 23), would have lost 0.33R. Far too few to judge.\n\n**Lessons:**\n1. A small gain is not protected yet. With a 10% trailing stop, a stock must first rise about 11% above our entry before the stop reaches break-even. SNPS peaked at +7.6%, so it could still end as a loss. Don't count gains under 11% as safe.\n2. Position size is what keeps us under-invested. Six positions of about 10% each can only reach about 60%. When a slot opens and the idea passes every check with no big doubts, consider 12-15% (the rules allow up to 20%). Keep 10% for rumors and unsure ideas.\n3. On early-close days, the 9:35 AM check is the only one while the market is open. Do everything needed then, and don't leave anything for midday."
  }
 }

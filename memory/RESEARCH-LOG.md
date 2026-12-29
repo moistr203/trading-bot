@@ -1,6 +1,40 @@
 # Research Log
 (newest at top)
 
+## 2026-12-29 pre-market
+**Market mood:** Flat to slightly lower. Early futures: S&P 500 about -0.1% (https://www.cnbc.com/markets/pre-markets/ ); sources disagree on whether the Nasdaq-100 is slightly up or down. Monday SPY slipped 0.2%. Two stories still hang over the market: the China chip-export bill (becoming law without Trump's signature) and the US strikes on Cuba.
+
+**Today's data:** one calendar lists December consumer confidence at 10:00 AM ET, date not confirmed (https://www.financecalendar.com/event/us-consumer-confidence-december-2026/ ). October home prices are also listed; I did not confirm the time. Fed minutes are due Wednesday 2:00 PM ET (from Monday's research). Market closed Fri, Jan 1. Holiday trading is thin.
+Monday closes vs 20-day averages. Above: **SPY $738.63 ($722.91)**, XLK (tech) $167.36 ($161.88), XLC (communication) $116.96 ($111.73), XLY (consumer) $118.53 ($117.58), XLF (financials) $56.00 ($55.41), XLV (healthcare) $181.34 ($180.73), XLI (industrials) $169.67 ($166.56). Below: XLB (materials) $49.88 ($50.16).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account about -0.1% pre-market. Prices from Alpaca, 7:08 AM ET.
+- **META** ~$726.98 (+11.9%, down 0.3%): it says it will appeal the Dutch ban on its smart glasses. The headline puts that unit at under 1% of revenue, so this looks small (https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html ). Stop $670.18. Tighten level $746.84 is ~2.7% away.
+- **APP** ~$499.00 (+9.9%): no company news in the headlines. Stop $458.71 is just above our entry. Tighten level $522.10 is ~4.6% away.
+- **AMGN** ~$474.00 (-1.7%, down 0.2%): no final FDA decision on its drug Tavneos found; still pending. -7% cut $448.27 is ~5.4% away.
+- **DIS** ~$135.13 (-0.5%, down 0.1%): headlines are positive (Morgan Stanley says it is safe from AI, https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high ). One headline says travel stocks fell after the Cuba strikes; Disney runs cruises, so keep an eye on it. -7% cut $126.31 is ~6.5% away.
+- **HUM** ~$439.91 (+2.9%) and **MA** ~$681.75 (+1.3%): no headlines in the last 24 hours.
+
+**Scanner:** universe refreshed (5,894 symbols). Daily scan (closes through 12/28): 1,121 scanned, 186 matched, including 85 breakout_20d, 41 bull_flag, 49 reclaim_ma20 (a stock can match more than one). Top 15 swing hits by dollar volume (held META, APP and oversold CRM skipped): SPCX AVGO INTC CSCO PLTR CRWV BRK.B ORCL STX WDC MP ANET SHOP UNH ABBV.
+
+**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.
+- **MP (MP Materials, breakout_20d) $42.10: WATCH (rumor).** Reuters reported Dec 23 that China is weighing a rare-earth export ban in reply to the chip bill (https://ca.finance.yahoo.com/news/china-reportedly-weighs-rare-earth-104557064.html ). China has not decided anything. MP digs rare earths in the US, so a ban could help it. Last quarter: revenue +175.7%, but still losing money (EPS -$0.12 vs -$0.24) (https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm ). Doubts: already up ~20% in 5 trading days, and Monday's jump faded ($43.21 in the morning, closed +1.2%). It could drop fast if the US and China calm down. A dip that holds would be a better entry.
+- **AVGO (breakout_20d + bull_flag) $404.24: WATCH.** Strong numbers: last quarter revenue +96.7%, EPS +84.0% (https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm ). It rose 1.4% Monday despite the chip bill. But no fresh catalyst today: the Erste upgrade was already in Monday's log. It is also ~14% above its 20-day average, which is stretched.
+- **UNH (reclaim_ma20) $355.15: PASS.** Its offer of $28 a share (up to $30 with a delay fee) for Surgery Partners may beat a rival deal (https://www.sec.gov/Archives/edgar/data/0001638833/000110465926140804/tm2632781d1_ex99-1.htm ; the filing says "Party A", press reports name UNH). That mostly helps the company being bought, not UNH. Revenue was -0.4% last quarter. We also already own two healthcare names. Earnings Jan 15.
+- **ORCL, CRWV: PASS.** Worries about OpenAI missing its targets; a headline says CRWV was removed from the Nasdaq-100.
+- **SPCX, INTC, CSCO, PLTR, BRK.B, STX, WDC, ANET, SHOP, ABBV:** no fresh, specific company catalyst in the headlines. **PASS.**
+- RTX (Monday's WATCH) was not re-checked today.
+
+**Buy checklist, MP (not a buy today):**
+1. Catalyst: credible reported rumor (Reuters), 6 days old. **Yes, as "rumor"**, so 10% of equity max.
+2. Trend (note only): XLB is below its 20-day average, SPY is above.
+3. Not up more than 8% today: +1.2% Monday; pre-market move not known. **Re-check.**
+4. From $42.10: stop **$38.73 (-8%)**, target **$48.84 (+16%)** = 2:1. **Yes.**
+5. Weekcount 0 of 5. **Yes**, but there is no open slot.
+Next earnings expected in February, not confirmed by the company.
+
+**Today:** No BUY-AT-OPEN ideas. If a stop sells something today, do not refill the slot automatically; research it fresh tomorrow.
+**Tool notes:** Scanner, news and facts tools worked. Articles were read through search summaries, not opened in full. Congress tool skipped (optional).
+
 ## 2026-12-28 pre-market
 **Market mood:** Nervous. Around 5:40 AM ET futures were lower: S&P 500 -0.5%, Nasdaq-100 -0.9%, Dow -0.3% (https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins ). Two reasons:
 - Trump said he will let the tougher China chip-export bill become law without signing it, around Jan 1 (https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html ). Chip stocks are falling; one site has NVDA -2.7% pre-market.
