@@ -1,6 +1,21 @@
 # Daily Summary
 (newest at top)
 
+## 2026-12-30 daily-summary
+- **Equity:** $99,955.39. Change today: -$560.68 (-0.56%). Since Day 0 ($100,000.00): **-$44.61 (-0.04%)**, so we are just below the starting balance again. For comparison, SPY fell about 0.9% today. (Today's change is measured from Tuesday's final $100,516.07, which is $2.43 below last night's entry because closing prices settled slightly differently.)
+- **Cash:** $38,045.69 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full):**
+  - **AMGN** 20 shares, entry $482.01, now $472.53, P/L -1.97% (down 0.9% today). 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $494.00, P/L **+8.81%** (flat today). 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $134.86, P/L -0.70% (down 0.5% today). 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $442.23, P/L +3.47% (down 0.7% today). 10% trailing stop (GTC) in place, stop level now $402.50.
+  - **MA** 14 shares, entry $672.80, now $676.52, P/L +0.55% (down 1.0% today). 10% trailing stop (GTC) in place, stop level $617.40.
+  - **META** 15 shares, entry $649.43, now $704.99, P/L **+8.55%** (down 2.4% today). 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).
+- **What the bot did today:** No trades today. All 6 slots are full, so nothing could be bought, and no position hit its -7% cut or the +15% level where the stop gets tightened. META (about -$257) caused almost half of today's drop, followed by MA (about -$93), AMGN (about -$81), HUM (about -$75) and DIS (about -$56). We have not confirmed why META fell. The Fed minutes came out at 2:00 PM ET, but one web search tonight found no report on today's session, so we can't say how much they mattered.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used.
+- **Watch next (Thu Dec 31, 9:30 AM to 4:00 PM ET, a full day):** META is now about 4.9% above its trailing stop ($670.18). If it sells there, we keep a gain of about 3%. AMGN is closest to its -7% cut ($448.27, about 5.1% below), then DIS ($126.31, about 6.3% below). The +15% tighten levels are further away: APP $522.10 (about 5.7% above), META $746.84 (about 5.9% above). Also watch for jobless claims, news on what the Fed minutes said, and an FDA decision on Amgen's drug Tavneos. The market is closed Fri Jan 1, so stops can't trigger from Thursday's close until Monday Jan 4. Losing streaks: Tech, Healthcare and Communication have 1 loss each, so a losing exit in one of those sectors would pause it for 2 weeks.
+
 ## 2026-12-29 daily-summary
 - **Equity:** $100,518.50. Change today: -$13.17 (-0.01%), basically flat. Since Day 0 ($100,000.00): **+$518.50 (+0.52%)**. For comparison, SPY fell about 0.3% today. (Today's change is measured from Monday's final $100,531.67, which came in $16.37 above last night's entry because closing prices settled slightly differently.)
 - **Cash:** $38,045.69 (about 38% cash, 62% invested).
