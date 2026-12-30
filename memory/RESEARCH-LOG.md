@@ -1,6 +1,42 @@
 # Research Log
 (newest at top)
 
+## 2026-12-30 pre-market
+**Market mood:** Calm but cautious. Early futures: S&P 500 about +0.1%, Nasdaq-100 about +0.4%, Dow flat (https://in.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5775592 ). Tuesday SPY slipped 0.3%, led by chip stocks. The 10-year Treasury yield is above 5%, which weighs on stocks (https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/ ).
+
+**Today's data:** Fed minutes at 2:00 PM ET, after our midday check. The same source as the yield says traders see about an 85% chance of another rate hike in January, so the minutes could move the market. Chicago PMI (a factory survey) also seems to be due; date and time not confirmed (https://actionforex.com/economic-calendar/665169-summary-12-28-1-1 ). Jobless claims Thursday. Market closed Fri, Jan 1.
+Tuesday closes vs 20-day averages. Above: **SPY $736.21 ($723.11)**, XLK (tech) $166.29 ($162.10), XLC (communication) $115.99 ($112.07), XLY (consumer) $118.45 ($117.49), XLF (financials) $55.95 ($55.37), XLV (healthcare) $181.71 ($180.65), XLI (industrials) $169.13 ($166.67). Just below: XLB (materials) $49.99 ($50.07).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account about flat pre-market. Prices from Alpaca, 7:08 AM ET.
+- **META** ~$720.72 (+11.0%, down 0.2%): its AI chief apologized for leaked remarks (https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html ), and a headline puts its possible legal bill at $45.8B, 2.3 times what it has set aside (https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html ). The legal story is worth watching. Stop $670.18. Tighten level $746.84 is ~3.6% away.
+- **APP** ~$495.00 (+9.0%): only opinion pieces. Stop $458.71. Tighten level $522.10 is ~5.5% away.
+- **AMGN** ~$476.39 (-1.2%): no final FDA decision on Tavneos found; the drug stays on sale meanwhile (https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos ). -7% cut $448.27 is ~5.9% away.
+- **DIS** ~$135.16 (-0.5%, down 0.2%): a headline says Needham named it a top pick for 2027 (https://www.barchart.com/story/news/9470049/needham-just-named-disney-a-top-pick-for-2027-why-dis-stock-looks-set-to-outperform ). -7% cut $126.31 is ~6.5% away.
+- **HUM** ~$446.00 (+4.4%) and **MA** ~$682.96 (+1.5%): no threatening headlines.
+
+**Scanner:** universe is 1 day old, not refreshed. Daily scan (closes through 12/29): 1,175 scanned, 223 matched, including 84 breakout_20d, 87 bull_flag, 44 reclaim_ma20 (a stock can match more than one). Top 15 swing hits by dollar volume (held META, APP and oversold CRM skipped): SPCX AVGO AMD CSCO PANW ORCL PLTR IONQ MRNA MRVL LITE STX GEV BRK.B WDC.
+
+**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.
+- **MRNA (Moderna, reclaim_ma20) $250.88: WATCH.** Fresh, specific news: on Dec 29 a US appeals court ruled for Moderna in a vaccine patent case, so a $1.3B payment is off the table for now (https://www.morningstar.com/news/accesswire/1566328msn/moderna-prevails-in-federal-circuit-appeal-in-arbutusgenevant-patent-litigation ). The other side may ask for a rehearing or go to the Supreme Court (https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-biopharma-and-genevant-sciences-provide-update-federal ). Last quarter: revenue +29.2%, EPS $0.38 vs -$0.51 (https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm ), but it lost about $2.8B over the last 4 quarters. Doubts: the +6.9% jump only won back Monday's drop, it swings a lot, and it would be a third healthcare name (our lesson: max two per sector).
+- **PANW (Palo Alto Networks, breakout_20d) $507.63: WATCH.** Cybersecurity stocks rose after Google disclosed a hack of its AI code (https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/ , about its rival Fortinet). Last quarter: revenue +39.2%, EPS +21.3% (https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm ). Doubts: the news helps the whole group, not PANW itself, and the price is ~10% above its 20-day average.
+- **FTNT (Fortinet, breakout_20d, outside the top 15) $208.08: PASS for now.** Strong numbers (revenue +20.5%, EPS +38.7%), same hack story, but ~16% above its 20-day average. Too stretched.
+- **CSCO (breakout_20d + bull_flag) $134.95: PASS.** Record high and strong numbers (revenue +24.4%, EPS +58.3%), but no new company news found, and ~12% above its 20-day average.
+- **IONQ (reclaim_ma20) $32.05: PASS.** It is joining the S&P MidCap 400, so index funds must buy it by about Jan 4. That is a one-time boost, and it already jumped 8.4% Tuesday.
+- **MP (breakout_20d) $42.77: still WATCH (rumor).** No China decision on a rare-earth export ban found. The rumor is now a week old and the price is ~13% above its 20-day average.
+- **ORCL: PASS.** Reported to be seeking a $16B loan to buy chips for OpenAI. **AVGO: PASS**, the Erste upgrade is old news.
+- **SPCX, AMD, PLTR, MRVL, LITE, STX, GEV, BRK.B, WDC:** no fresh, specific company catalyst in the headlines. **PASS.**
+
+**Buy checklist, MRNA (not a buy today):**
+1. Catalyst: court win on Dec 29, confirmed by both companies' press releases (read through search summaries). **Yes.**
+2. Trend (note only): XLV and SPY are both above their 20-day averages.
+3. Not up more than 8% today: +6.9% Tuesday; pre-market move not known. **Re-check.**
+4. From $250.88: stop **$230.81 (-8%)**, target **$291.02 (+16%)** = 2:1. **Yes.**
+5. Weekcount 0 of 5. **Yes**, but there is no open slot.
+Next earnings date not checked; must be confirmed before any buy.
+
+**Today:** No BUY-AT-OPEN ideas. If a stop sells something today, do not refill the slot automatically; research it fresh tomorrow.
+**Tool notes:** Scanner, news and facts tools worked. Articles were read through headlines and search summaries, not opened in full. Congress tool skipped (optional).
+
 ## 2026-12-29 pre-market
 **Market mood:** Flat to slightly lower. Early futures: S&P 500 about -0.1% (https://www.cnbc.com/markets/pre-markets/ ); sources disagree on whether the Nasdaq-100 is slightly up or down. Monday SPY slipped 0.2%. Two stories still hang over the market: the China chip-export bill (becoming law without Trump's signature) and the US strikes on Cuba.
 
