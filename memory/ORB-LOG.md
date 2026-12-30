@@ -2,6 +2,12 @@
 
 Signals only. No orders are placed. Newest first.
 
+## 2026-12-30 orb-box
+- QQQ: box 674.95-677.35; prior day high 679.33, prior day low 673.29, premarket high 679.01, premarket low 674.21. Signal: PUT side at 10:35 near 673.69 (logged and skipped: options are banned).
+- SPY: box 735.76-736.87; prior day high 738.67, prior day low 734.55, premarket high 738.01, premarket low 736.09. Signal: PUT side at 10:35 near 734.44 (logged and skipped: options are banned).
+- IWM: box 265.65-266.84; prior day high 267.69, prior day low 265.70, premarket high 267.33, premarket low 266.55. Signal: PUT side at 09:55 near 265.39 (logged and skipped: options are banned).
+- **No call-side trade.**
+
 ## 2026-12-29 orb-box
 - QQQ: box 676.38-679.33; prior day high 679.38, prior day low 672.19, premarket high 679.48, premarket low 675.80. Signal: none.
 - SPY: box 737.50-738.67; prior day high 739.12, prior day low 734.78, premarket high 738.80, premarket low 737.43. Signal: PUT side at 10:15 near 736.94 (logged and skipped: options are banned).
