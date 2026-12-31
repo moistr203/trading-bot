@@ -1,6 +1,44 @@
 # Research Log
 (newest at top)
 
+## 2026-12-31 pre-market
+**Market mood:** Nervous. Futures were about 0.3-0.5% lower early today; sources differ on the exact number (https://thecompanychronicle.com/story/before-the-bell-december-31-2026 , https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus ). Wednesday SPY fell 0.9%, the third down day in a row. Two reasons for the mood:
+- Oil is up 5-6% on a report that Trump is weighing new strikes on Iran. No final decision has been made (https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html ).
+- Wednesday's Fed minutes pointed to more rate hikes in 2027 (https://benzinga.com/opinion/26/12/64522950/almost-all-fed-officials-see-more-rate-hikes-ahead ).
+
+**Today's data:** Weekly jobless claims at 8:30 AM ET; forecasts range from 185,000 to 190,000, last week was 181,000 (https://www.tipranks.com/news/investors-close-out-2026-on-edge-after-fed-minutes-as-jobless-claims-and-mortgage-rates-arrive-on-new-years-eve ). Stocks trade a full day to 4:00 PM ET. Closed Fri, Jan 1, so our stops can't trigger until Monday, and Iran news over the long weekend could move Monday's open.
+Wednesday closes vs 20-day averages. Above: **SPY $729.58 ($722.63)**, XLK (tech) $165.35 ($162.09), XLC (communication) $114.52 ($112.25), XLY (consumer) $117.74 ($117.30), XLF (financials) $55.43 ($55.30), XLI (industrials) $167.91 ($166.56). XLV (healthcare) $180.63 is right at its average ($180.65). Below: XLB (materials) $49.15 ($49.94).
+
+**Risks to current positions:** Nothing urgent. **No stops to fix** (all 6 have 10% GTC trailing stops). Account about -0.2% pre-market. Prices from Alpaca, about 7:08-7:13 AM ET.
+- **META** ~$700.77 (+7.9%, down 0.6%): **the one to watch.** On Dec 30 a judge refused to block California's law limiting addictive feeds for users under 16. Reports disagree on whether it starts Jan 1 or can be enforced from Jan 5. Google plans to appeal (https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html ). The cost to Meta is not known. Stop $670.18 is ~4.4% below the price and above our entry.
+- **APP** ~$490.70 (+8.1%, down 0.9%): only opinion pieces. Stop $458.71 (above our entry). Tighten level $522.10 is ~6.4% away.
+- **AMGN** ~$472.87 (-1.9%): no final FDA decision on Tavneos found (https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos ). -7% cut $448.27 is ~5.2% away.
+- **DIS** ~$134.44 (-1.0%, down 0.3%): no threatening headlines. -7% cut $126.31 is ~6.0% away.
+- **HUM** ~$440.00 (+3.0%, down 0.5%): no headlines. **MA** ~$677.99 (+0.8%): raised its quarterly dividend to $1 from $0.87, a small plus (https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-sets-1-quarterly-193425719.html ).
+
+**Scanner:** universe is 2 days old, not refreshed. Daily scan (closes through 12/30): 1,184 scanned, 164 matched, including 61 breakout_20d, 60 bull_flag, 16 reclaim_ma20 (a stock can match more than one). Top 15 swing hits by dollar volume (held META and APP skipped): SPCX AVGO AMD PLTR PANW CSCO CRWD MRVL NET MRNA STX BRK.B OKTA LITE WDC.
+
+**Ideas:** Portfolio is **full (6 of 6)**, so **no buys today**. Weekcount 0 of 5. ~62% invested, ~$38.0k cash. The names below are for when a slot opens.
+Cybersecurity stocks rose again Wednesday after the theft of Google's Gemini AI code and a cyber emergency in Wyoming (https://startupfortune.com/cybersecurity-stocks-jump-again-as-google-code-theft-feeds-ai-fear/ ). It is real news, but it lifts the whole group, not one company.
+- **CRWD (CrowdStrike, breakout_20d) $272.05: WATCH.** The least stretched of the group, ~9% above its 20-day average. A headline says it already guards 127 Wyoming agencies. Last quarter: revenue +28.3%, EPS $0.02 vs -$0.03 (https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm ). Doubts: almost no profit, no company-specific news confirmed, and we already hold APP in tech.
+- **MRNA (Moderna, breakout_20d) $259.81: WATCH, but weaker.** The Dec 29 court win is now two days old and the stock has risen about 10% on it. BofA and UBS both stay neutral, with targets of $254 and $225, below the price (https://investing.com/news/analyst-ratings/moderna-stock-rating-maintained-by-bofa-after-favorable-patent-ruling-93CH-5107176 , https://investing.com/news/analyst-ratings/moderna-stock-rating-reiterated-by-ubs-amid-rcc-trial-interim-analysis-timing-93CH-5107103 ). It would also be a third healthcare name.
+- **PANW (Palo Alto, breakout_20d) $522.99: PASS (was WATCH).** StoneX downgraded it (https://finance.yahoo.com/markets/stocks/articles/stonex-downgrades-palo-alto-networks-221524542.html ), and it is ~11% above its 20-day average.
+- **OKTA (breakout_20d) $254.07: PASS.** Good numbers (revenue +12.4%, EPS +179%), but ~16% above its 20-day average.
+- **NET (Cloudflare, breakout_20d) $416.95: PASS.** Revenue +39.2% but still losing money, and ~13% above its 20-day average.
+- **LITE, MRVL: PASS.** Headlines mention a Marvell buyout offer for Lumentum; I did not check the terms.
+- **PLTR, CSCO:** at or near record highs with no new company catalyst found. **SPCX, AVGO, AMD, STX, BRK.B, WDC:** no fresh, specific catalyst in the headlines. **PASS.**
+
+**Buy checklist, CRWD (not a buy today):**
+1. Catalyst: group news only, nothing specific to CRWD confirmed. **No.**
+2. Trend (note only): XLK and SPY are both above their 20-day averages.
+3. Not up more than 8% today: +3.4% Wednesday; pre-market move not known. **Re-check.**
+4. From $272.05: stop **$250.29 (-8%)**, target **$315.58 (+16%)** = 2:1. **Yes.**
+5. Weekcount 0 of 5. **Yes**, but there is no open slot.
+Next earnings date not checked; must be confirmed before any buy.
+
+**Today:** No BUY-AT-OPEN ideas. If a stop sells something today, do not refill the slot automatically; research it fresh on Monday.
+**Tool notes:** The news tool crashed once on a slow SEC connection, then worked on a second try. Articles were read through headlines and search summaries; the three story pages I tried to open are blocked here. Congress tool skipped (optional).
+
 ## 2026-12-30 pre-market
 **Market mood:** Calm but cautious. Early futures: S&P 500 about +0.1%, Nasdaq-100 about +0.4%, Dow flat (https://in.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5775592 ). Tuesday SPY slipped 0.3%, led by chip stocks. The 10-year Treasury yield is above 5%, which weighs on stocks (https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/ ).
 
