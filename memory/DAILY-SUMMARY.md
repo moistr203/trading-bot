@@ -1,6 +1,22 @@
 # Daily Summary
 (newest at top)
 
+## 2027-01-01 daily-summary
+- **Market closed today (New Year's Day).** Prices below are Thursday's final closes.
+- **Equity:** $99,473.04. Change today: $0.00 (0.00%). Since Day 0 ($100,000.00): **-$526.96 (-0.53%)**. (This is $19.20 above last night's entry because closing prices settled slightly differently. That makes Thursday's final change -$516.49, or -0.52%.)
+- **Cash:** $38,045.69 (about 38% cash, 62% invested).
+- **Positions (6 of 6, full):**
+  - **AMGN** 20 shares, entry $482.01, now $470.33, P/L -2.42%. 10% trailing stop (GTC) in place, stop level $439.68.
+  - **APP** 21 shares, entry $454.00, now $493.24, P/L **+8.64%**. 10% trailing stop (GTC) in place, stop level $458.71 (above our entry).
+  - **DIS** 88 shares, entry $135.81, now $133.12, P/L -1.98%. 10% trailing stop (GTC) in place, stop level $122.97.
+  - **HUM** 23 shares, entry $427.40, now $439.60, P/L +2.85%. 10% trailing stop (GTC) in place, stop level $402.50.
+  - **MA** 14 shares, entry $672.80, now $663.60, P/L -1.37%. 10% trailing stop (GTC) in place, stop level $617.40.
+  - **META** 15 shares, entry $649.43, now $703.13, P/L **+8.27%**. 10% trailing stop (GTC) in place, stop level $670.18 (above our entry).
+- **What the bot did today:** No trades today, because the market was closed. No news search was done tonight.
+- **Stops check:** every position has a stop. Nothing to fix.
+- **Buys this week:** 0 of 5 used. The count resets Monday.
+- **Watch next (Mon Jan 4, opens 9:30 AM ET):** Stops can't trigger until then. Iran or oil news over the weekend could make prices jump at the open, and a stop can then sell below its level. META is about 4.7% above its trailing stop; if it sells there, we keep a gain of about 3%. AMGN is closest to its -7% cut ($448.27, about 4.7% below), then DIS ($126.31, about 5.1% below) and MA ($625.70, about 5.7% below). The +15% tighten levels: APP $522.10 (about 5.9% above), META $746.84 (about 6.2% above). Also watch for news on the California social media law (META) and an FDA decision on Amgen's drug Tavneos. Losing streaks: Tech, Healthcare and Communication have 1 loss each, so a losing exit in one of those sectors would pause it for 2 weeks.
+
 ## 2026-12-31 daily-summary
 - **Equity:** $99,453.84. Change today: -$535.69 (-0.54%). Since Day 0 ($100,000.00): **-$546.16 (-0.55%)**. For comparison, SPY fell about 0.9% today, its fourth down day in a row. (Today's change is measured from Wednesday's final $99,989.53, which is $34.14 above last night's entry because closing prices settled slightly differently.)
 - **Cash:** $38,045.69 (about 38% cash, 62% invested).
