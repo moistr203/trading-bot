@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2027-01-01 market-open
+- 9:35 AM ET: market closed (New Year's Day; next open Mon Jan 4, 9:30 AM ET). No orders placed; all 6 positions have their 10% GTC trailing stops in place, no stops to fix.
+
 ## 2026-12-31 midday
 - 1:02 PM ET: market open. Nothing needed doing; no orders placed. AMGN 20 @ $469.79 (-2.5% from $482.01), APP 21 @ $487.40 (+7.4% from $454.00, down 1.6% today), DIS 88 @ $132.25 (-2.6% from $135.81, down 1.9% today), HUM 23 @ $438.87 (+2.7% from $427.40), MA 14 @ $664.66 (-1.2% from $672.80, down 1.8% today), META 15 @ $694.60 (**+7.0%** from $649.43, down 1.5% today). None at the -7% cut (AMGN $448.27, APP $422.22, DIS $126.31, HUM $397.48, MA $625.70, META $603.97) or the +15% tighten level (META $746.84, APP $522.10).
 - All six 10% GTC trailing stops in place (AMGN $439.68, APP $458.71, DIS $122.97, HUM $402.50, MA $617.40, META $670.18). No stops to fix. Equity about $99,133 (-0.86% today). Closest to its stop: META, about 3.5% below the price and still above our entry.
