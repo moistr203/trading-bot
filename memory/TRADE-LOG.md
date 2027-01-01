@@ -11,6 +11,9 @@
 ## Orders
 (newest at top)
 
+## 2027-01-01 midday
+- 1:02 PM ET: market closed (New Year's Day). Nothing needed doing; no orders placed. All six 10% GTC trailing stops in place. News check and ORB box log skipped because the market was closed. Next open Mon Jan 4, 9:30 AM ET.
+
 ## 2027-01-01 market-open
 - 9:35 AM ET: market closed (New Year's Day; next open Mon Jan 4, 9:30 AM ET). No orders placed; all 6 positions have their 10% GTC trailing stops in place, no stops to fix.
 
