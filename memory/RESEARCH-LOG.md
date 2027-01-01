@@ -1,6 +1,9 @@
 # Research Log
 (newest at top)
 
+## 2027-01-01 pre-market
+Market closed today (New Year's Day; next open Mon Jan 4, 9:30 AM ET), so no research or orders; all 6 positions have their 10% GTC trailing stops in place.
+
 ## 2026-12-31 pre-market
 **Market mood:** Nervous. Futures were about 0.3-0.5% lower early today; sources differ on the exact number (https://thecompanychronicle.com/story/before-the-bell-december-31-2026 , https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus ). Wednesday SPY fell 0.9%, the third down day in a row. Two reasons for the mood:
 - Oil is up 5-6% on a report that Trump is weighing new strikes on Iran. No final decision has been made (https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html ).
