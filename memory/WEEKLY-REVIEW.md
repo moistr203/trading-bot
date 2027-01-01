@@ -1,6 +1,29 @@
 # Weekly Review
 (newest at top)
 
+## 2027-01-01 weekly-review
+**A down week, but we lost less than the market.** Short New Year's week: four trading days, closed Friday. 0 buys, 0 sells.
+
+- **Equity:** start of week $100,842.64 (Thu Dec 24 final close), now $99,473.04. Change: **-$1,369.60 (-1.36%)**. Since Day 0: -0.53%, back below $100,000.
+- **SPY same week:** $740.08 (Dec 24 close) to $723.07 (Dec 31 close) = **-2.30%**. SPY fell all four days. We did better by about 0.9 points, but that came from holding about 38% cash, not from our stock picks: our six stocks together fell about 2.2%, nearly the same as SPY.
+- **What moved us (approximate, Dec 24 close to now):** META -$517 (-4.7%), MA -$299 (-3.1%), DIS -$272 (-2.3%), APP -$267 (-2.5%), AMGN -$122 (-1.3%), HUM +$95 (+1.0%).
+- **Closed trades:** none this week.
+- **Win rate:** this week n/a (0 closed). All time still **0 of 3 (0%)**. Average win: n/a. Average loss: -6.2% (GOOGL -8.1%, LLY -7.2%, SNPS -3.3%), about -$1,837 in total.
+- **Check on last week's exit:** SNPS closed Thursday at $405.42, about 7% below where our stop sold it ($436.03). The stop saved us from a bigger loss.
+- **Open trades:** APP +8.6%, META +8.3%, HUM +2.9%, MA -1.4%, DIS -2.0%, AMGN -2.4%. All six have 10% GTC trailing stops. Only META (stop $670.18, about +3.2%) and APP (stop $458.71, about +1.0%) have stops above our entry, and a price jump at the open could still fill below those levels.
+- **Rules broken / REFUSED messages:** none found in the logs. No position reached its -7% cut or the +15% tighten level. META's best price was about $744.64 (+14.7%), just short of $746.84.
+- **Invested:** about 62% (target 75-85%). 6 of 6 positions, so no room for a new name.
+- **Sector losing streaks:** Tech 1 (SNPS), Healthcare 1 (LLY), Communication 1 (GOOGL). Nothing is paused. The next losing exit in any of these three would pause that sector for 2 weeks.
+- **Sector mix:** max two per sector (Healthcare: AMGN, HUM; Communication: META, DIS; Tech: APP; Financials: MA).
+- **Buys used:** 0 of 5. Resets Monday.
+- **ORB box log (signals only, no orders):** 4 days logged this week, no call-side signals. Since it started: 7 days, 1 call-side signal (-0.33R). Still far too few to judge.
+- **Next week:** Monday is the first chance for stops to work since Thursday's close, so Iran or oil news could cause a jump at the open. AMGN is closest to its -7% cut ($448.27, about 4.7% below). January also brings earnings reports; we have not yet checked the dates for our six holdings.
+
+**Lessons:**
+1. Beating the market is not the same as picking well. Cash made the difference this week; our stocks fell about as much as SPY. Compare the stocks alone with SPY each week to judge the picks honestly.
+2. A paper gain can shrink fast. META went from about +14.7% at its best to +8.3%, and its stop protects only about +3%. Until a stop is tightened at +15%, count the gain at the stop level, not today's price.
+3. Know the earnings dates of what we already own. Our rule covers new buys only, but a report can push a stock past its stop overnight. Look up and log the dates for all six holdings in Monday's pre-market run.
+
 ## 2026-12-25 weekly-review
 **Small gain, but well behind the market.** Short Christmas week: early close Thu, closed Fri. 1 buy (DIS), 1 sell (SNPS, by its trailing stop).
 
